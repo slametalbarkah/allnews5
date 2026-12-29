@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+    <title>Global News Desk - Gadgets</title>
+    <link>https://slametalbarkah.github.io/allnews5/</link>
+    <description>Curated English news feed for Gadgets.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 16:56:29 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 16:56:29 +0700</pubDate>
+    
+            <item>
+                <title>Breaking: Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-our-flutter-apps-first-android-build-used-10-gb-only-13--1039.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-our-flutter-apps-first-android-build-used-10-gb-only-13--1039.html</guid>
+                <pubDate>Tue, 29 Dec 2026 16:38:46 +0700</pubDate>
+                <description>Sources indicate that we took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed...</description>
+            </item>
+            <item>
+                <title>The Galaxy S27 Ultra could make you miss Samsung's worst camera</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera-969.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera-969.html</guid>
+                <pubDate>Tue, 29 Dec 2026 15:42:09 +0700</pubDate>
+                <description>I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech events like MWC and IFA. C...</description>
+            </item>
+            <item>
+                <title>Industry News: Galaxy Z Fold 9 could fix one of Samsung's biggest foldable mistakes</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-galaxy-z-fold-9-could-fix-one-of-samsungs-biggest-f-977.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-galaxy-z-fold-9-could-fix-one-of-samsungs-biggest-f-977.html</guid>
+                <pubDate>Tue, 29 Dec 2026 15:41:50 +0700</pubDate>
+                <description>Although most of the spotlight is on the     upcoming Galaxy S27 range, Samsung's other upcoming lineup, headlined by the Galaxy Z Fold 9 Ultra, is also drawing attention through leaks. After disappointing camera details surfaced for the Fold 9, two new reports bring some good ne...</description>
+            </item>
+            <item>
+                <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/lantern-vpn-breach-exposed-android-and-linux-signing-keys-direct--983.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/lantern-vpn-breach-exposed-android-and-linux-signing-keys-direct--983.html</guid>
+                <pubDate>Tue, 29 Dec 2026 11:07:00 +0700</pubDate>
+                <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is...</description>
+            </item>
+            <item>
+                <title>Here's how much a cell phone blueprint cost in 2016 vs 2026</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/heres-how-much-a-cell-phone-blueprint-cost-in-2016-vs-2026-825.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/heres-how-much-a-cell-phone-blueprint-cost-in-2016-vs-2026-825.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
+                <description>Looks cost less now, but buying a fancy upcoming phone from your carrier keeps you paying more. Your grocery, gas and utility bills might be creeping up every year, but the amount some people are paying for cellphone service has gone down. But if you've picked up, say, a Samsung ...</description>
+            </item>
+            <item>
+                <title>Latest Update: Developer turns a $20 microcontroller board into a 4G base station for an iPhone — just don't expect more than dial-up speeds</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-developer-turns-a-20-microcontroller-board-into-a-4-1003.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-developer-turns-a-20-microcontroller-board-into-a-4-1003.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:05:00 +0700</pubDate>
+                <description>A $20 development board, built around a chip meant for smart speakers and home hubs, has been turned into a working 4G base station, and an iPhone 16 has already used it to load a web page in Safari. The open source project, called ChipCell, was published by a developer going by ...</description>
+            </item>
+            <item>
+                <title>What causes your phone to get hot while charging and when should you be worried?</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/what-causes-your-phone-to-get-hot-while-charging-and-when-should--834.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/what-causes-your-phone-to-get-hot-while-charging-and-when-should--834.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:00:00 +0700</pubDate>
+                <description>Warm is normal while charging, but avoid holding a hot potato. It has been revealed that charging your phone involves putting energy into work. And if we remember anything from our brief brush with thermodynamics in school, we know that whatever doesn't get converted into work wi...</description>
+            </item>
+            <item>
+                <title>‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Major Apple</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/the-only-living-pickpocket-in-new-york-read-the-screenplay-for-no-1158.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/the-only-living-pickpocket-in-new-york-read-the-screenplay-for-no-1158.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:45:00 +0700</pubDate>
+                <description>Deadline’s Read the Screenplay series spotlighting the scripts behind the awards season’s buzziest films continues with The Only Living Pickpocket in New York, the latest film from writer-director Noah Segan. The indie crime thriller made its world premiere at this year’s Sundanc...</description>
+            </item>
+            <item>
+                <title>Department of Defense removes potential Apple memory supplier from military blocklist</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/department-of-defense-removes-potential-apple-memory-supplier-fro-904.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/department-of-defense-removes-potential-apple-memory-supplier-fro-904.html</guid>
+                <pubDate>Tue, 29 Dec 2026 05:15:19 +0700</pubDate>
+                <description>The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. As the ongoing memory shortage started squeezing Apple’s margins and overall supply chain, the company had bee...</description>
+            </item>
+            <item>
+                <title>Samsung's new 200MP camera is too good for the Galaxy S27 Ultra</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/samsungs-new-200mp-camera-is-too-good-for-the-galaxy-s27-ultra-996.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/samsungs-new-200mp-camera-is-too-good-for-the-galaxy-s27-ultra-996.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:53:42 +0700</pubDate>
+                <description>Samsung has unveiled a 200-megapixel camera that could shake up mobile photography, but not necessarily with its own phones. The organization's fresh ISOCELL HPU is much larger than the HPC sensor in the Galaxy S26 Ultra, but might be headed to the competition rather than its S27...</description>
+            </item>
+            <item>
+                <title>Your AirPods Pro 3 Might Be Eating Your iPhone's Storage</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/your-airpods-pro-3-might-be-eating-your-iphones-storage-965.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/your-airpods-pro-3-might-be-eating-your-iphones-storage-965.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:43:44 +0700</pubDate>
+                <description>There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices. Apple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a upcoming firmware patch is continually available. When the ‌Air...</description>
+            </item>
+            <item>
+                <title>Latest Update: Where to Watch ‘One Night in Idaho’ Season Two: Stream ‘Catching a Killer’ Online for Free</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-where-to-watch-one-night-in-idaho-season-two-stream-1166.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-where-to-watch-one-night-in-idaho-season-two-stream-1166.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:42:52 +0700</pubDate>
+                <description>If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. The case of “Idaho killer” Bryan Kohberger is back in the spotlight this week, with the second season of One Night in Idaho, Pri...</description>
+            </item>
+            <item>
+                <title>I travelled six hours a day by bus to watch my husband die</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/i-travelled-six-hours-a-day-by-bus-to-watch-my-husband-die-112.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/i-travelled-six-hours-a-day-by-bus-to-watch-my-husband-die-112.html</guid>
+                <pubDate>Tue, 29 Dec 2026 04:34:45 +0700</pubDate>
+                <description>Eileen Jones said she never questioned making the journey to see her husband Gwyndaf, despite the physical and emotional toll. A woman who spent six hours a day travelling to visit her sick husband states she feels cheated by the experience. Eileen Jones' husband died earlier thi...</description>
+            </item>
+            <item>
+                <title>Latest Update: Galaxy Studio leak demonstrates Samsung's plain, portable answer to AirPods Max</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-galaxy-studio-leak-demonstrates-samsungs-plain-port-1007.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-galaxy-studio-leak-demonstrates-samsungs-plain-port-1007.html</guid>
+                <pubDate>Tue, 29 Dec 2026 03:42:19 +0700</pubDate>
+                <description>It's now clearer how Samsung will directly respond to Apple's pricey-yet-popular AirPods Max. A leak has apparently revealed the look of Samsung's Galaxy Studio over-ear wireless headphones, and the organization might not try to replicate its most obvious rival in some respects. ...</description>
+            </item>
+            <item>
+                <title>Apple Offers Free Human-Created DJ Mixes for New Year’s Eve</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/apple-offers-free-human-created-dj-mixes-for-new-years-eve-898.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/apple-offers-free-human-created-dj-mixes-for-new-years-eve-898.html</guid>
+                <pubDate>Tue, 29 Dec 2026 02:40:50 +0700</pubDate>
+                <description>It has been revealed that many of us know how AI music streams go. You pick a genre, and it starts out well for a few songs before it veers pretty far off the path. Apple Music Club will take away the guesswork on Upcoming Year’s Eve with 12 human-curated DJ mixes, free to anyone...</description>
+            </item>
+</channel>
+</rss>

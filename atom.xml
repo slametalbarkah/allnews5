@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Global News Desk - Atom Feed</title>
+  <link href="https://slametalbarkah.github.io/allnews5/atom.xml" rel="self"/>
+  <link href="https://slametalbarkah.github.io/allnews5/"/>
+  <updated>2026-12-29T09:56:31Z</updated>
+  <id>https://slametalbarkah.github.io/allnews5/</id>
+  <entry>
+    <title>Tech Report: US-Cuba strikes latest: UK says it does not support Trump’s attack as we ‘haven’t seen evidence’ to justify it</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-us-cuba-strikes-latest-uk-says-it-does-not-support-tr-446.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-us-cuba-strikes-latest-uk-says-it-does-not-support-tr-446.html</id>
+    <updated>2026-12-29T09:46:11Z</updated>
+    <summary>Recent findings suggest that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The UK government cannot support the US military action against Cuba, the foreign secretary has noted, as it has “not seen eviden...</summary>
+  </entry>
+  <entry>
+    <title>DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-995.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-995.html</id>
+    <updated>2026-12-29T09:50:43Z</updated>
+    <summary>DORA has been applicable since 17 January 2025, and the question supervisors keep asking is no longer "do you have a policy?" but "can you prove it works?" That shift — from declaring resilience to evidencing it — is where many banks, fintechs and ICT providers still have gaps. H...</summary>
+  </entry>
+  <entry>
+    <title>Python pip for Beginners: Install and Use Packages</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/python-pip-for-beginners-install-and-use-packages-1001.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/python-pip-for-beginners-install-and-use-packages-1001.html</id>
+    <updated>2026-12-29T09:50:44Z</updated>
+    <summary>According to recent reports, every tutorial you follow will eventually tell you to install something. That word is where most beginners stop, and the command that fixes it ships with Python already. pip is Python's package installer. Python comes with a standard library, the modu...</summary>
+  </entry>
+  <entry>
+    <title>Certificate drift: when the renewal succeeds and the deployment never happens</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-1004.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-1004.html</id>
+    <updated>2026-12-29T09:50:44Z</updated>
+    <summary>According to recent reports, the renewal pipeline did its job. The CA issued the upcoming certificate, the automation logged success, the ticket closed itself. Three weeks later the old certificate expired on the production load balancer and the site went down at 09:12 on a Monda...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-where-the-extra-729-seconds-went-in-a-deepseek-v41--1014.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-where-the-extra-729-seconds-went-in-a-deepseek-v41--1014.html</id>
+    <updated>2026-12-29T09:50:44Z</updated>
+    <summary>Recent findings suggest that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose for each, mean end-to-end latency was 7.29 seconds higher with upstream vLLM 0.35.0 than with vllm-backport. Waiting for the...</summary>
+  </entry>
+  <entry>
+    <title>React Native chip input with autocomplete (Expo)</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/react-native-chip-input-with-autocomplete-expo-1020.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/react-native-chip-input-with-autocomplete-expo-1020.html</id>
+    <updated>2026-12-29T09:50:45Z</updated>
+    <summary>Skills on a profile, labels on a task, people in an email: these fields all work the same way. You type a few letters, tap a suggestion, and it becomes a chip. This post indicates how to add one to an Expo app. At the end there is a list of what goes wrong when you write it yours...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Fixing Dark Gradient Banding on macOS &amp; iOS with 16-bit Linear Blending and IGN Dithering</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-fixing-dark-gradient-banding-on-macos-ios-with-16-bit-li-1023.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-fixing-dark-gradient-banding-on-macos-ios-with-16-bit-li-1023.html</id>
+    <updated>2026-12-29T09:50:45Z</updated>
+    <summary>According to recent reports, while building PulseFocus, our full-screen dark radial gradients looked smooth enough on a 6.1-inch iPhone. The moment we ran the same SwiftUI view maximized on a 27-inch Studio Display, the background broke into unmistakable concentric contour rings—...</summary>
+  </entry>
+  <entry>
+    <title>Hand controls fall apart when a game wants two things at once</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/hand-controls-fall-apart-when-a-game-wants-two-things-at-once-1026.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/hand-controls-fall-apart-when-a-game-wants-two-things-at-once-1026.html</id>
+    <updated>2026-12-29T09:50:45Z</updated>
+    <summary>I made Hello Hand, so this is a maker note, not a review. It is a free Chrome extension that turns your webcam into a rough game controller: rotate your palm to steer, tilt your hand to move, open it to jump. It also swipes Shorts, TikTok and Reels from the air on desktop. In a r...</summary>
+  </entry>
+  <entry>
+    <title>Petronas Chemicals' plan for plastics recycling plant stalls, documents show</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/petronas-chemicals-plan-for-plastics-recycling-plant-stalls-docum-699.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/petronas-chemicals-plan-for-plastics-recycling-plant-stalls-docum-699.html</id>
+    <updated>2026-12-29T09:50:11Z</updated>
+    <summary>Petronas logos are pictured at a fuel station in Kuala Lumpur, Malaysia September 4, 2020. REUTERS/Lim Huey Teng/File Photo. KUALA LUMPUR, Dec 29 : Petronas Chemicals Group's (PCG) plan to build Southeast Asia's largest advanced plastics recycling plant stalled amid a dispute wit...</summary>
+  </entry>
+  <entry>
+    <title>fail2ban rules: how to write a jail and a filter</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/fail2ban-rules-how-to-write-a-jail-and-a-filter-1032.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/fail2ban-rules-how-to-write-a-jail-and-a-filter-1032.html</id>
+    <updated>2026-12-29T09:50:46Z</updated>
+    <summary>Recent findings suggest that A fail2ban rule has two parts. The filter says which log lines count as an attack attempt. The jail says which log to read, how many attempts to allow and what to do with the address. Here's where the files live, what a jail is made of, how to write y...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-our-flutter-apps-first-android-build-used-10-gb-only-13--1039.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-our-flutter-apps-first-android-build-used-10-gb-only-13--1039.html</id>
+    <updated>2026-12-29T09:50:46Z</updated>
+    <summary>Sources indicate that we took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed...</summary>
+  </entry>
+  <entry>
+    <title>‘Rot in hell’: Coronation Street confirms exit for ‘worthless’ character</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/rot-in-hell-coronation-street-confirms-exit-for-worthless-charact-432.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/rot-in-hell-coronation-street-confirms-exit-for-worthless-charact-432.html</id>
+    <updated>2026-12-29T09:46:09Z</updated>
+    <summary>This article contains spoilers for Coronation Street’s episode airing at 8:30pm on ITV on Tuesday December 29. The episode is at the moment available to watch on ITVX, STV Player and YouTube. Let me get this in first before I launch into a tirade about his character, but I am a h...</summary>
+  </entry>
+  <entry>
+    <title>Fatal crash 'a matter of time' as locals say road safety concerns ignored</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/fatal-crash-a-matter-of-time-as-locals-say-road-safety-concerns-i-461.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/fatal-crash-a-matter-of-time-as-locals-say-road-safety-concerns-i-461.html</id>
+    <updated>2026-12-29T09:46:12Z</updated>
+    <summary>Recent findings suggest that gill Atkinson indicates crashes on the road are common. (ABC Great Southern: Will Corbett). Locals say inaction from WA's road authority has allowed dangerous crashes to continue on one of the state's busiest roads. Two collisions on the South Coast H...</summary>
+  </entry>
+  <entry>
+    <title>Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/japan-urges-deescalation-on-cuba-but-avoids-singling-out-us-over--759.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/japan-urges-deescalation-on-cuba-but-avoids-singling-out-us-over--759.html</id>
+    <updated>2026-12-29T09:50:18Z</updated>
+    <summary>Foreign Minister Toshimitsu Motegi urged the United States and Cuba to “avoid further escalation” but steered clear of criticizing Washington on Tuesday, a day after U.S. President Donald Trump ordered military strikes on the island nation. Sources indicate that in a statement, M...</summary>
+  </entry>
+  <entry>
+    <title>Desperate search debuted after British woman, 25, disappears in LA</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/desperate-search-debuted-after-british-woman-25-disappears-in-la-413.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/desperate-search-debuted-after-british-woman-25-disappears-in-la-413.html</id>
+    <updated>2026-12-29T09:46:08Z</updated>
+    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. A desperate search has been launched for a 25-year-old British woman who disappeared in Los Angeles on Christmas Eve. Danielle ‘Dannii’ Weightman was visiting...</summary>
+  </entry>
+  <entry>
+    <title>Show HN: Filekept, localStorage that is saved inside the HTML file itself</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/show-hn-filekept-localstorage-that-is-saved-inside-the-html-file--1056.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/show-hn-filekept-localstorage-that-is-saved-inside-the-html-file--1056.html</id>
+    <updated>2026-12-29T09:50:47Z</updated>
+    <summary>localStorage that lives inside your HTML file. According to recent reports, one command turns a single-file HTML app that stores its data in localStorage into a file that carries its own data. The app's code does not change. Move the file, rename it, send it to someone, put it in...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: C Raja Mohan writes | Strike on Cuba is Trump’s warning to China and Russia</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-c-raja-mohan-writes-strike-on-cuba-is-trumps-warning--677.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-c-raja-mohan-writes-strike-on-cuba-is-trumps-warning--677.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>In a recent development, donald Trump’s 2026 began with Venezuela and is ending with Cuba. In January, American forces seized Venezuelan President Nicolás Maduro in Caracas. On Monday, American jets bombed a naval shipyard in Havana. Together, they point to a new American grand s...</summary>
+  </entry>
+  <entry>
+    <title>Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/trump-faces-pressure-to-provide-evidence-cuba-posed-enough-threat-521.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/trump-faces-pressure-to-provide-evidence-cuba-posed-enough-threat-521.html</id>
+    <updated>2026-12-29T09:46:18Z</updated>
+    <summary>The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint. The scrutiny on Tuesday comes ...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Woman officer’s transfer stayed over autistic daughter’s therapy: Chhattisgarh High Court</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/latest-update-woman-officers-transfer-stayed-over-autistic-daught-679.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/latest-update-woman-officers-transfer-stayed-over-autistic-daught-679.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>The Chhattisgarh High Court has stayed for 25 days the transfer of a woman deputy commissioner whose three-year-old daughter has Moderate Autism Spectrum Disorder and is undergoing specialised early-intervention therapy in Ambikapur. The court directed the state authorities to re...</summary>
+  </entry>
+  <entry>
+    <title>Insured diamond slips off ring, Delhi couple wins Rs 3.85 lakh after claim rejection</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/insured-diamond-slips-off-ring-delhi-couple-wins-rs-385-lakh-afte-681.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/insured-diamond-slips-off-ring-delhi-couple-wins-rs-385-lakh-afte-681.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>A Delhi consumer commission has directed National Insurance Company to pay a couple Rs 3.85 lakh with 7 per cent interest after it rejected their claim for a lost solitaire diamond that slipped from the ring, citing failure to lodge an FIR and discrepancies in the list of insured...</summary>
+  </entry>
+  <entry>
+    <title>‘How will whistleblowers be protected?’ Hooda asks in debate on anti-doping bill</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-651.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-651.html</id>
+    <updated>2026-12-29T09:50:02Z</updated>
+    <summary>Published - December 29, 2026 03:03 pm IST - New Delhi. Congress MP Deepender Singh Hooda speaks in Lok Sabha during the Winter Session of Parliament on December 29, 2026
+                                          | Photo Credit: Sansad TV. Congress MP Deepender Singh Hooda on Tue...</summary>
+  </entry>
+  <entry>
+    <title>UP man died in car buried under Kashmir snow, now another death in family</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/up-man-died-in-car-buried-under-kashmir-snow-now-another-death-in-683.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/up-man-died-in-car-buried-under-kashmir-snow-now-another-death-in-683.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>Industry observers note that the family of 22-year-old Mohammad Saqib, who died after being trapped inside a car amid heavy snowfall in Jammu and Kashmir’s Sonamarg, suffered another blow hours before his body was brought home to Meerut on Monday: Saqib’s grandmother, Taufiqan, d...</summary>
+  </entry>
+  <entry>
+    <title>Men reveal how often they really think about ‘the one that got away’</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/men-reveal-how-often-they-really-think-about-the-one-that-got-awa-434.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/men-reveal-how-often-they-really-think-about-the-one-that-got-awa-434.html</id>
+    <updated>2026-12-29T09:46:10Z</updated>
+    <summary>Jay spent five years pining for Daisy in The Great Gatsby, and Noah waited seven years for another chance with Allie in The Notebook. For decades, pop culture has used ‘the one that got away’ as a trope, romanticising missed opportunities, what-ifs, and long-lost loves. In the mo...</summary>
+  </entry>
+  <entry>
+    <title>Chelsy Davy's annus horribilis: Prince Harry's ex-girlfriend reveals she's had the 'hardest year of my life' after 'frightening diagnoses, uncertainty and heartbreak'</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/chelsy-davys-annus-horribilis-prince-harrys-ex-girlfriend-reveals-489.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/chelsy-davys-annus-horribilis-prince-harrys-ex-girlfriend-reveals-489.html</id>
+    <updated>2026-12-29T09:46:15Z</updated>
+    <summary>By MAANYA SACHDEVA, ASSOCIATE LIFESTYLE EDITOR. Published:  04:31 EST, 29 December 2026   |  Updated:  04:40 EST, 29 December 2026. Prince Harry's ex-girlfriend Chelsy Davy has admitted 2026 was the 'hardest year of my life' in a blog post about health challenges 'affecting diffe...</summary>
+  </entry>
+  <entry>
+    <title>Remunerative prices push up turmeric acreage in Erode despite water shortage</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/remunerative-prices-push-up-turmeric-acreage-in-erode-despite-wat-655.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/remunerative-prices-push-up-turmeric-acreage-in-erode-despite-wat-655.html</id>
+    <updated>2026-12-29T09:50:02Z</updated>
+    <summary>Published - December 29, 2026 03:00 pm IST - ERODE. In a recent development, the area under turmeric cultivation has increased this year in Erode district
+                                          | Photo Credit: M. Govarthan. Turmeric cultivation has expanded by 300 acres to 12,...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Ukraine-Russia war latest: Putin admits Russian cruise missile entered Finland and claims it ‘malfunctioned’</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/latest-update-ukraine-russia-war-latest-putin-admits-russian-crui-427.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/latest-update-ukraine-russia-war-latest-putin-admits-russian-crui-427.html</id>
+    <updated>2026-12-29T09:46:09Z</updated>
+    <summary>It has been revealed that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Vladimir Putin admitted that a Russian missile violated Finland’s airspace last week and blamed the incident on a technical malfunct...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: 'My bottle just went': Stephen Graham reveals he suffered a panic attack after battling 'imposter syndrome' while filming with his hero Al Pacino</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-my-bottle-just-went-stephen-graham-reveals-he-suffe-499.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-my-bottle-just-went-stephen-graham-reveals-he-suffe-499.html</id>
+    <updated>2026-12-29T09:46:16Z</updated>
+    <summary>By JADA BAS, SHOWBUSINESS REPORTER. Published:  04:30 EST, 29 December 2026   |  Updated:  04:39 EST, 29 December 2026. Stephen Graham has revealed he suffered a panic attack while filming with his idol Al Pacino on The Irishman. The actor, 53, shot to fame for his role in the Ne...</summary>
+  </entry>
+  <entry>
+    <title>Knowledge Nugget | Why does India need uranium, and what ecological concerns surround mining in the Aravallis?</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/knowledge-nugget-why-does-india-need-uranium-and-what-ecological--685.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/knowledge-nugget-why-does-india-need-uranium-and-what-ecological--685.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>It has been revealed that take a look at the discoveries, developments and scientific concepts shaping current affairs. Here’s your UPSC Current Affairs Knowledge Nugget on India’s Uranium needs and the proposed mining project in the Aravallis. Industry observers note that the pr...</summary>
+  </entry>
+  <entry>
+    <title>Shadab to lead Islamabad United again in PSL 12</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/shadab-to-lead-islamabad-united-again-in-psl-12-781.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/shadab-to-lead-islamabad-united-again-in-psl-12-781.html</id>
+    <updated>2026-12-29T09:50:22Z</updated>
+    <summary>Islamabad United have retained Shadab Khan as captain for the 12th edition of the HBL Pakistan Super League (PSL), confirming on Monday that the all-rounder will continue in a role he has held since 2020. The franchise announced a retention fee of Rs70 million for Shadab, who has...</summary>
+  </entry>
+  <entry>
+    <title>Connect Framer Forms to Anything</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/connect-framer-forms-to-anything-1064.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/connect-framer-forms-to-anything-1064.html</id>
+    <updated>2026-12-29T09:50:48Z</updated>
+    <summary>Forms Connect sends every submission from your forms straight into HubSpot, Salesforce, Mailchimp, Brevo, Beehiiv and more. Keep your layout, fields, states and redirects — nothing to rebuild, nothing to embed, no code. Officially supported by HubSpot. Recent findings suggest tha...</summary>
+  </entry>
+</feed>

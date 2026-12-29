@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-29T16:56:29+07:00",
+  "total_articles": 1268,
+  "by_category": {
+    "Business & Policy": 107,
+    "General": 950,
+    "Hardware & Chips": 23,
+    "Gadgets": 35,
+    "EV & Auto": 32,
+    "AI & Tech": 121
+  },
+  "top_sources": {
+    "Co": 238,
+    "Abcnews": 87,
+    "Dailymail": 69,
+    "Cbc": 58,
+    "Dw": 48,
+    "CNBC": 47,
+    "Cbsnews": 44,
+    "Straitstimes": 39,
+    "Thehindu": 34,
+    "Channelnewsasia": 31,
+    "Npr": 23,
+    "Net": 17,
+    "Motor1": 15,
+    "Techradar": 15,
+    "Thehackernews": 15
+  }
+}
