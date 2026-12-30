@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread</title>
+    <meta name="description" content="By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Paw">
+    <meta name="keywords" content="keep, minecraft, paper, server, async, work">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread">
+    <meta property="og:description" content="By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Paw">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftq3nxgi126z2wn25vido.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T12:38:27+07:00">
+    <meta name="pubdate" content="2026-12-30T12:24:51+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftq3nxgi126z2wn25vido.png"], "datePublished": "2026-12-30T12:24:51+07:00", "dateModified": "2026-12-30T12:38:27+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread", "item": "https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main?", "acceptedAnswer": {"@type": "Answer", "text": "By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/\nAI disclosure: This post was drafted with AI assistance and reviewed before publishing."}}, {"@type": "Question", "name": "What are the key details about Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that every Minecraft server admin knows the number: 20 TPS. Twenty ticks per second, fifty milliseconds per tick. The moment your plugin spends more than its share of those fifty milliseconds, players feel it as rubber-banding, delayed block breaks, and mobs moving like a sli"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T12:24:51+07:00">
+    <meta property="article:modified_time" content="2026-12-30T12:38:27+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread">
+    <meta name="twitter:description" content="By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Paw">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftq3nxgi126z2wn25vido.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T12:24:51+07:00">30 Dec 2026, 12:24 (18 mins ago)</time> &bull; ⏱️ 2 min read (478 words, 📖 Standard, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread%20https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread&url=https://slametalbarkah.github.io/allnews5/artikel/keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India.</li><li style='margin-bottom:6px;'>Recent findings suggest that every Minecraft server admin knows the number: 20 TPS.</li><li style='margin-bottom:6px;'>The main thread is where the game lives.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftq3nxgi126z2wn25vido.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2264">By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub: https://github.com/Its2Pawan | Portfolio: https://its2pawan.us.ci/
+AI disclosure: This post was drafted with AI assistance and reviewed before publishing.</p>
+<p>Recent findings suggest that every Minecraft server admin knows the number: 20 TPS. Twenty ticks per second, fifty milliseconds per tick. The moment your plugin spends more than its share of those fifty milliseconds, players feel it as rubber-banding, delayed block breaks, and mobs moving like a slideshow.</p>
+<p>The main thread is where the game lives. Almost everything in the Bukkit/Paper API — blocks, entities, inventories, player state — is only safe to touch from that thread. So plugin developers face a constant tension: the work that is slow (database queries, HTTP calls, file reads, heavy maths) cannot run on the main thread, but the results usually have to be applied on it.</p>
+<p>Here is the pattern I use in my Paper plugins to keep both sides happy.</p>
+<p>It has been revealed that before optimising anything, measure. A timings report (Paper ships with spark built in on modern versions) tells you which plugin and which task is eating the tick. Guessing wastes hours; I have "optimised" the wrong method more than once before learning this.</p>
+<p>The usual suspects in small plugins:.</p>
+<p>None of these belong on the main thread.</p>
+<p id="sec-mid-2264">Paper's scheduler gives you both halves. Do the slow part asynchronously, then hop back to the main thread to touch the game:.</p>
+<p>Two details in that snippet matter more than they look:.</p>
+<p>According to recent reports, async helps, but the cheapest query is the one you never make. For data you read constantly — player balances, ranks, settings — load it once on join into a concurrent map, serve reads from memory, and write back on change or on quit:.</p>
+<p>Use a ConcurrentHashMap, not a plain HashMap, because async tasks and the main thread will touch it at the same time. And when you do write, batch: saving one row per coin pickup is wasteful; saving dirty entries every few minutes and on shutdown is plenty for most plugins.</p>
+<p>Sources indicate that some work genuinely has to happen on the main thread — placing blocks, spawning entities, updating inventories. If it is a lot of work, do not do it all in one tick. Split it into slices and process a slice per tick:.</p>
+<p>In a recent development, the job takes a few seconds instead of one frozen moment, and players never notice. This one trick fixes most "my plugin lags the server when someone runs the command" reports.</p>
+<p>Follow that, and your plugin can be feature-rich without being the reason an admin's TPS graph looks like a mountain range.</p>
+<p id="sec-end-2264">I publish my plugins and other tools on GitHub: https://github.com/Its2Pawan — more about my work at https://its2pawan.us.ci/.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="premium-build-atlas-eyrie-building-a-boutique-home-server-with-co-1706.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components</a></li><li><a href="mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose-ever-1013.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/its2pawan/keep-your-minecraft-paper-server-at-20-tps-async-work-without-breaking-the-main-thread-hg1" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-dwp-confirms-benefit-and-pension-payment-date-chang-1998.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1998. Latest Update: DWP confirms benefit and pension payment</a></div>
+        <div><a href="go-vs-nodejs-for-a-backend-api-how-to-choose-2268.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2268. Go vs Node.js for a backend API: how to choose &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-300-xcmg-autonomous-battery-swapping-haul-trucks-ge-2344.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2344. Industry News: 300 XCMG autonomous, battery-swapping haul trucks get trucks to work
+        </a>
+        
+        <a href="lindsey-vonn-barack-obama-and-tiaas-ceo-doubt-work-life-balance-r-2284.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2284. Lindsey Vonn, Barack Obama, and TIAA’s CEO doubt work-life balance. Research reveals they’re right
+        </a>
+        
+        <a href="a-26-year-old-glibc-bug-that-gives-you-root-without-a-password-2256.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2256. A 26-year-old glibc bug that gives you root without a password
+        </a>
+        
+        <a href="metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-2195.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2195. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="law-roach-reveals-he-hasnt-invoiced-zendaya-in-a-decade-a-true-pa-2302.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2302. Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”</a></li><li style="margin-bottom:5px;"><a href="baywatch-is-back-in-all-its-cheesy-glory-yes-including-the-slow-m-2046.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2046. Baywatch is back in all its cheesy glory – yes, including the slow-mo running</a></li><li style="margin-bottom:5px;"><a href="photos-cuba-between-conflict-and-daily-life-2183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2183. [PHOTOS] Cuba: Between conflict and daily life</a></li><li style="margin-bottom:5px;"><a href="boxing-day-test-live-updates-black-caps-v-australia-third-test-da-2055.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2055. Boxing Day test live updates: Black Caps v Australia – third test, day five from Melbourne</a></li><li style="margin-bottom:5px;"><a href="google-says-hacker-accessed-code-from-two-ai-models-2197.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2197. Google says hacker accessed code from two AI models</a></li><li style="margin-bottom:5px;"><a href="industry-news-rain-urged-to-cancel-myanmar-performance-as-un-expe-2187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2187. Industry News: Rain urged to cancel Myanmar performance as UN expert joins calls</a></li><li style="margin-bottom:5px;"><a href="industry-news-upcoming-2027-rates-for-universal-credit-state-pens-1993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1993. Industry News: Upcoming 2027 rates for Universal Credit, state pension and PIP shared by DWP</a></li><li style="margin-bottom:5px;"><a href="ixway-open-source-ai-gateway-for-coding-agents-apps-and-teams-in--2283.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2283. Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir</a></li><li style="margin-bottom:5px;"><a href="catching-multi-device-ui-regressions-on-garmin-connect-iq-with-mo-2261.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2261. Catching Multi-Device UI Regressions on Garmin Connect IQ with monkey-story, VRT, and AI</a></li><li style="margin-bottom:5px;"><a href="latest-update-us-cuba-strikes-latest-trump-indicates-washington-w-1995.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1995. Latest Update: US-Cuba strikes latest: Trump indicates Washington ‘will never apologise’ as Rubio holds ‘good talks’ with Havana</a></li><li style="margin-bottom:5px;"><a href="latest-update-dwp-confirms-benefit-and-pension-payment-date-chang-1998.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1998. Latest Update: DWP confirms benefit and pension payment date changes for New Year</a></li><li style="margin-bottom:5px;"><a href="keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2264. Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

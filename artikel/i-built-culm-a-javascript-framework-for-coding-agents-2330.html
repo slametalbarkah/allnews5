@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I built Culm, a JavaScript framework for coding agents</title>
+    <meta name="description" content="Open source · MIT · Node.js 22.18+ · beta on npm. It has been revealed that your agent edits one JSON document. Culm checks every change and compiles stati">
+    <meta name="keywords" content="built, culm, javascript, framework, coding, agents">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="I built Culm, a JavaScript framework for coding agents">
+    <meta property="og:description" content="Open source · MIT · Node.js 22.18+ · beta on npm. It has been revealed that your agent edits one JSON document. Culm checks every change and compiles stati">
+    <meta property="og:image" content="https://culm.dev/assets/social/home.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T12:38:36+07:00">
+    <meta name="pubdate" content="2026-12-30T12:13:21+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I built Culm, a JavaScript framework for coding agents", "image": ["https://culm.dev/assets/social/home.jpg"], "datePublished": "2026-12-30T12:13:21+07:00", "dateModified": "2026-12-30T12:38:36+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "I built Culm, a JavaScript framework for coding agents", "item": "https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I built Culm, a JavaScript framework for coding agents?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration."}}, {"@type": "Question", "name": "What are the key details about I built Culm, a JavaScript framework for coding agents?", "acceptedAnswer": {"@type": "Answer", "text": "The same briefs as Astro, passing the same functional checks."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T12:13:21+07:00">
+    <meta property="article:modified_time" content="2026-12-30T12:38:36+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I built Culm, a JavaScript framework for coding agents">
+    <meta name="twitter:description" content="Open source · MIT · Node.js 22.18+ · beta on npm. It has been revealed that your agent edits one JSON document. Culm checks every change and compiles stati">
+    <meta name="twitter:image" content="https://culm.dev/assets/social/home.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I built Culm, a JavaScript framework for coding agents</h1>
+        <div class="meta-line">🌐 Source: <strong>Culm</strong> &bull; 📅 <time datetime="2026-12-30T12:13:21+07:00">30 Dec 2026, 12:13 (30 mins ago)</time> &bull; ⏱️ 6 min read (1118 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I built Culm, a JavaScript framework for coding agents%20https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I built Culm, a JavaScript framework for coding agents&url=https://slametalbarkah.github.io/allnews5/artikel/i-built-culm-a-javascript-framework-for-coding-agents-2330.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that your agent edits one JSON document.</li><li style='margin-bottom:6px;'>The same briefs as Astro, passing the same functional checks.</li><li style='margin-bottom:6px;'>median agent session, against 119.8 s for Astro 7.4.13.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2330"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2330"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2330"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I built Culm, a JavaScript framework for coding agents" loading="lazy" src="https://culm.dev/assets/social/home.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2330">Open source · MIT · Node.js 22.18+ · beta on npm.</p>
+<p>It has been revealed that your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.</p>
+<p>Faster agents, fewer output tokens  →.</p>
+<p>The same briefs as Astro, passing the same functional checks.</p>
+<p>median agent session, against 119.8 s for Astro 7.4.13.</p>
+<p>Industry observers note that forms and buttons declared as tools for a visiting agent. Experimental.</p>
+<p>changed on any built page while tools are off.</p>
+<p>A product's model streams a page, checked line by line.</p>
+<p>code tokens per page, against 241.6 for A2UI · verdict and ruling below.</p>
+<p>Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page's inline script, motion host included, is 12,473 bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.</p>
+<p>64 examples, from a sleeper train to a radio telescope.</p>
+<p>01 · For the agent that builds your site.</p>
+<p>Median agent session per site, 4 briefs.</p>
+<p>Output tokens the agent wrote, total for 4 sites.</p>
+<p>What the agent wrote, not what it read.</p>
+<p>What the agent wrote, not what it read.</p>
+<p>Model cost for 4 sites, cache-aware rates.</p>
+<p>$1.00 fresh input, $0.05 cached, $5.00 output per 1M tokens.</p>
+<p>Not a difference to read anything into.</p>
+<p>Largest contentful paint, 390×844, 4× CPU, 150 ms RTT.</p>
+<p>JavaScript the built site ships, raw bytes, median.</p>
+<p>A static Astro site needs no script.</p>
+<p>What both arms passed, and how the designs were judged.</p>
+<p>Every site, desktop and phone, none repaired by hand.</p>
+<p>Blind-judged, out of 20 · 0 wins, 2 ties, 6 losses · not rerun.</p>
+<p>Recent findings suggest that four static and four motion briefs, built by gpt-6.1-terra at low reasoning. Culm rerun on main, one session per brief; the Astro and Astro + GSAP figures come from an earlier trial and were not rerun. The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking.</p>
+<p>changed on any built page while tools are off: pages and scripts are byte-identical with and without declarations.</p>
+<p>Sources indicate that tool classes: read, send and page. A form, a live load, a click, a link or an island act can be one.</p>
+<p>Sources indicate that turns tools on, typing the site's name at culm agents on. A remote caller never can.</p>
+<p>only, introduced with the WebMCP testing flags (HeadlessChrome 156, Chrome 158). Safari and Firefox not run.</p>
+<p>According to recent reports, experimental, and it needs the @culmjs/webmcp plug-in. A browser without document.modelContext gets an ordinary page. Nothing measures whether the tools help a visiting agent.</p>
+<p>code tokens per page, against 241.6 for A2UI and 614.2 for json-render.</p>
+<p>In a recent development, pages with a defect, against 14 of 90 for A2UI, all on one brief. json-render: also 0.</p>
+<p>renderer, Brotli, against 233,049 B for A2UI and 242,238 B for json-render.</p>
+<p>Sources indicate that one operation per line. Every applied line leaves a valid surface; a refused one changes nothing.</p>
+<p>Render comparison: 270 runs, gpt-6.1-terra. The protocol's verdict is "advantage not shown", because the defect half could not be measured; the project owner counts the result as favourable, a ruling made after the results were known.</p>
+<p>What a site can do now that it could not before. The changelog has every change, and what to look at before you upgrade.</p>
+<p>One page file builds an article, a product or a person for every row of your data.</p>
+<p>Questions that depend on others, steps that check themselves, hints and errors on the field, and dates that know today.</p>
+<p>Each page in its language and direction, with a sitemap, share cards and structured data for search engines.</p>
+<p>A declared tool brings back what the server said, asks a list its own questions, follows links and works in a list's row.</p>
+<p>Replace a whole tree in one operation, refuse answers that came too late, and let people move rows.</p>
+<p id="sec-mid-2330">A count, a limit, a file or a command for each area. Choose an area.</p>
+<p>An agent edits the site over MCP, and every write is checked before it is saved.</p>
+<p>MCP tools: describe, write, find, measure, render, build.</p>
+<p>edits in one write, saved whole or not at all.</p>
+<p>checks of the rendered layout at 1280, 834 and 390 px, light and dark.</p>
+<p>a text range the site enforces; a broken rule saves nothing.</p>
+<p>content cannot be removed, hidden or emptied.</p>
+<p>any revision as a newly introduced one, and diff two.</p>
+<p>imports HTML and CSS, literal JSX or JSONC.</p>
+<p>One JSON document, compiled to static HTML and CSS, the same bytes every time.</p>
+<p>for tablet, phone, print, dark mode, hover, focus and declared states on every node.</p>
+<p>one page for every row of a data source.</p>
+<p>the rows of a list, a table or a grid, with no server.</p>
+<p>lists, saving forms and sign-in, in the visitor's browser.</p>
+<p>in one folder, each page naming its translations.</p>
+<p>of CSS a page by default, 2,000 elements, 12 levels.</p>
+<p>Serve Culm's MCP server over your own transport and sign-in, with its guards.</p>
+<p>before any tool runs, with your own sign-in.</p>
+<p>person-only changes refused for every remote caller.</p>
+<p>no remote caller can turn tools on.</p>
+<p>Forms, loads, clicks, links and island acts declared as tools for a visiting agent. Experimental.</p>
+<p>origins, from a form to a link and a button in a list's row.</p>
+<p>a person, typing the site's name.</p>
+<p>Chromium with the testing flag only.</p>
+<p>A product's model streams a page, and each line is checked before it reaches the screen.</p>
+<p>lines a stream; a refused line changes nothing and the stream goes on.</p>
+<p>characters of surface description for the model.</p>
+<p>tool, culm_surface_event, all an MCP Apps view calls.</p>
+<p>A reader with no browser fetches Markdown, not HTML.</p>
+<p>a Markdown twin beside every page.</p>
+<p>one setting, on for new projects.</p>
+<p>Motion is a field on the node; GPU regions and graphics are opt-in nodes too.</p>
+<p>triggers: load, enter-view, hover, press, scroll, pointer-x and a state.</p>
+<p>motions on one node, each with its own trigger.</p>
+<p>of motion script for a native scroll effect.</p>
+<p>at most for a WebAssembly field, no imports.</p>
+<p>Safe output by construction, and the limits written down beside it.</p>
+<p>writer and one escape for every byte of HTML.</p>
+<p>policy: scripts allowed by hash only.</p>
+<p>kinds of island: declarative, in-page, framed.</p>
+<p>a person types the package name; the lock file holds it.</p>
+<p id="sec-end-2330">init writes a blank one-page site. dev previews it and reloads on save.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ixway-open-source-ai-gateway-for-coding-agents-apps-and-teams-in--2283.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir</a></li><li><a href="latest-update-evil-martians-study-finds-static-types-do-not-help--1071.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://culm.dev/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-ipswich-ai-data-centre-approved-without-public-cons-2048.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2048. Latest Update: Ipswich AI data centre approved without </a></div>
+        <div><a href="latest-update-koreas-catholic-heritage-spotlighted-at-2027-world--2212.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2212. Latest Update: Korea&#x27;s Catholic heritage spotlighted at &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ixway-open-source-ai-gateway-for-coding-agents-apps-and-teams-in--2283.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2283. Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir
+        </a>
+        
+        <a href="latest-update-evil-martians-study-finds-static-types-do-not-help--1071.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1071. Latest Update: Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems
+        </a>
+        
+        <a href="latest-update-ray-dalio-warns-humans-have-invented-a-latest-speci-1816.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1816. Latest Update: Ray Dalio warns humans have invented a ‘latest species’ that could eclipse them as AI agents become increasingly autonomous
+        </a>
+        
+        <a href="artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a--1803.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1803. ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="law-roach-reveals-he-hasnt-invoiced-zendaya-in-a-decade-a-true-pa-2302.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2302. Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”</a></li><li style="margin-bottom:5px;"><a href="baywatch-is-back-in-all-its-cheesy-glory-yes-including-the-slow-m-2046.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2046. Baywatch is back in all its cheesy glory – yes, including the slow-mo running</a></li><li style="margin-bottom:5px;"><a href="photos-cuba-between-conflict-and-daily-life-2183.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2183. [PHOTOS] Cuba: Between conflict and daily life</a></li><li style="margin-bottom:5px;"><a href="boxing-day-test-live-updates-black-caps-v-australia-third-test-da-2055.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2055. Boxing Day test live updates: Black Caps v Australia – third test, day five from Melbourne</a></li><li style="margin-bottom:5px;"><a href="google-says-hacker-accessed-code-from-two-ai-models-2197.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2197. Google says hacker accessed code from two AI models</a></li><li style="margin-bottom:5px;"><a href="industry-news-rain-urged-to-cancel-myanmar-performance-as-un-expe-2187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2187. Industry News: Rain urged to cancel Myanmar performance as UN expert joins calls</a></li><li style="margin-bottom:5px;"><a href="industry-news-upcoming-2027-rates-for-universal-credit-state-pens-1993.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1993. Industry News: Upcoming 2027 rates for Universal Credit, state pension and PIP shared by DWP</a></li><li style="margin-bottom:5px;"><a href="ixway-open-source-ai-gateway-for-coding-agents-apps-and-teams-in--2283.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2283. Ixway – Open-Source AI Gateway for Coding Agents, Apps and Teams in Elixir</a></li><li style="margin-bottom:5px;"><a href="catching-multi-device-ui-regressions-on-garmin-connect-iq-with-mo-2261.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2261. Catching Multi-Device UI Regressions on Garmin Connect IQ with monkey-story, VRT, and AI</a></li><li style="margin-bottom:5px;"><a href="latest-update-us-cuba-strikes-latest-trump-indicates-washington-w-1995.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1995. Latest Update: US-Cuba strikes latest: Trump indicates Washington ‘will never apologise’ as Rubio holds ‘good talks’ with Havana</a></li><li style="margin-bottom:5px;"><a href="latest-update-dwp-confirms-benefit-and-pension-payment-date-chang-1998.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1998. Latest Update: DWP confirms benefit and pension payment date changes for New Year</a></li><li style="margin-bottom:5px;"><a href="keep-your-minecraft-paper-server-at-20-tps-async-work-without-bre-2264.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2264. Keep Your Minecraft Paper Server at 20 TPS: Async Work Without Breaking the Main Thread</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
