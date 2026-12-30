@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UUID v4 vs v7 in Python: Which One Sorts as a Database Key</title>
+    <meta name="description" content="It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index. A UUIDv7 key sends it to the end. Both are 128 bits, and h">
+    <meta name="keywords" content="uuid, python, which, sorts, database">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="UUID v4 vs v7 in Python: Which One Sorts as a Database Key">
+    <meta property="og:description" content="It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index. A UUIDv7 key sends it to the end. Both are 128 bits, and h">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2o6wi1m8umlj2fvl5ln7.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T20:55:33+07:00">
+    <meta name="pubdate" content="2026-12-30T20:51:36+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "UUID v4 vs v7 in Python: Which One Sorts as a Database Key", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2o6wi1m8umlj2fvl5ln7.png"], "datePublished": "2026-12-30T20:51:36+07:00", "dateModified": "2026-12-30T20:55:33+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "UUID v4 vs v7 in Python: Which One Sorts as a Database Key", "item": "https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding UUID v4 vs v7 in Python: Which One Sorts as a Database Key?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index. A UUIDv7 key sends it to the end. Both are 128 bits, and how those bits are laid out decides which one behaves as a database key. If you are picking a format for a upcoming table, or inherited a codebase"}}, {"@type": "Question", "name": "What are the key details about UUID v4 vs v7 in Python: Which One Sorts as a Database Key?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that A random primary key makes the database write to a different place in its index on every insert. A primary key is always an indexed column (in many engines the table itself is stored in key order), so each upcoming v4 lands on an arbitrary page among the existing keys. If t"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T20:51:36+07:00">
+    <meta property="article:modified_time" content="2026-12-30T20:55:33+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UUID v4 vs v7 in Python: Which One Sorts as a Database Key">
+    <meta name="twitter:description" content="It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index. A UUIDv7 key sends it to the end. Both are 128 bits, and h">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2o6wi1m8umlj2fvl5ln7.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>UUID v4 vs v7 in Python: Which One Sorts as a Database Key</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T20:51:36+07:00">30 Dec 2026, 20:51 (9 mins ago)</time> &bull; ⏱️ 5 min read (1063 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=UUID v4 vs v7 in Python: Which One Sorts as a Database Key%20https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=UUID v4 vs v7 in Python: Which One Sorts as a Database Key&url=https://slametalbarkah.github.io/allnews5/artikel/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index.</li><li style='margin-bottom:6px;'>It has been revealed that A random primary key makes the database write to a different place in its index on every insert.</li><li style='margin-bottom:6px;'>According to recent reports, the snippets here ran on Python 3.14.11 and Node v26.15.1.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2773"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2773"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2773"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="UUID v4 vs v7 in Python: Which One Sorts as a Database Key" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2o6wi1m8umlj2fvl5ln7.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2773">It has been revealed that A UUIDv4 primary key sends every insert to a random spot in the index. A UUIDv7 key sends it to the end. Both are 128 bits, and how those bits are laid out decides which one behaves as a database key. If you are picking a format for a upcoming table, or inherited a codebase that calls uuid4 everywhere, which version an id holds is one character of its text, and the checks below show which to use and when v4 still wins.</p>
+<p>It has been revealed that A random primary key makes the database write to a different place in its index on every insert. A primary key is always an indexed column (in many engines the table itself is stored in key order), so each upcoming v4 lands on an arbitrary page among the existing keys. If that page is full it splits, and if the index is bigger than memory the page may first have to be read from disk. A time-ordered key keeps landing on the right-most page, which stays in cache and fills in order.</p>
+<p>According to recent reports, the snippets here ran on Python 3.14.11 and Node v26.15.1. Sample ids are example-run values that change every run, so the nibble and boolean lines are the claims. uuid.uuid7() exists from Python 3.14 and raises AttributeError on older versions, so check python --version first; the collision math later is the only Python snippet that runs on an older one. This ruler prints a v4 and a v7 with carets under the positions that matter:.</p>
+<p>Industry observers note that index 14, counting from 0, holds the version: 4 in a v4, 7 in a v7. Index 19 holds the variant, which is always 8, 9, a or b because the top two of its four bits are fixed. That makes six fixed bits, 4 for the version and 2 for the variant. The other 122 bits of a v4 are random, so nothing in a v4 claims when it was made.</p>
+<p>A v7 puts time first, and RFC 9562 pins down the split. Section 1 indicates "A UUID is 128 bits long and is intended to guarantee uniqueness across space and time". Section 5.7 builds v7 by "allocating a Unix timestamp in milliseconds in the most significant 48 bits" and "filling the remaining 74 bits, excluding the required version and variant bits, with random bits for each new UUIDv7 generated".</p>
+<p>It has been revealed that the arithmetic is 128 - 48 - 6 = 74, where 6 is the version and variant bits. As fields: unix_ts_ms (48) | ver (4) | rand_a (12) | var (2) | rand_b (62). This snippet slices one v7 along them:.</p>
+<p>Because the timestamp comes first, ids from different milliseconds sort by time before any random bit is compared.</p>
+<p>It has been revealed that in Python's generator, each fresh v7 sorts after every v7 before it, and a random v4 almost never does. The Python uuid docs say uuid7 will "embed a 48-bit timestamp and use a 42-bit counter to guarantee monotonicity within a millisecond". The counter takes over part of the random fields, and the guarantee belongs to Python's generator: not every v7 generator promises order inside a millisecond. This snippet inserts each new id into the sorted list of the ids before it, the way an index insert works, and records whether it landed at the end:.</p>
+<p>Sources indicate that python's v7 lands at the end every time, because the counter guarantees it, while a random v4 lands there only rarely (an example-run number). That end is the right-most page described above, which stays in cache, and a scattered insert can touch a cold page and force a split. The ordering holds per generator, so several app servers, or clock skew between them, make it approximate. SQL Server sorts its native GUID type by its own byte order, so a v7 will not sort chronologically inside it, and a UUID stored as text takes more index space than the native type. The snippet demonstrates insert position and makes no claim about measured speed.</p>
+<p id="sec-mid-2773">Node's native crypto.randomUUID() generates v4 only, which a batch of generated ids confirms:.</p>
+<p>For time-ordered ids in Node, use a library that implements v7.</p>
+<p>v4 is the right pick when the index is small enough to stay in memory, and for any id you expose outside your system. An index that fits in memory takes random inserts without trouble, so the variables are its size relative to memory and whether the id is public. The birthday estimate for a v4 uses its 122 random bits:.</p>
+<p>Even odds of a single collision take about 2^61 ids, roughly 86 years of generation at a billion ids per second.</p>
+<p>It has been revealed that the case against v7 is its timestamp. Anyone holding a v7 id can read roughly when its row was made, which leaks account age, order volume and signup bursts if ids appear in URLs or API responses. The decode takes the leading 12 hex characters as milliseconds since the Unix epoch:.</p>
+<p>According to recent reports, anyone can run that decode on a v7 they find in a URL. Ids created in the same millisecond share the whole prefix, and ids created across a millisecond boundary differ in it, so a burst of signups shows up as ids that share a prefix. If that matters, use v4 for the exposed column, or keep v7 internal and give each row a separate random public id.</p>
+<p>According to recent reports, use v7 for new tables that will outgrow memory, or that you read newest-first, since recent rows cluster and those scans touch a small hot region of the index. If you inherited a v4-everywhere codebase, leave it alone and reach for v7 on the next large table.</p>
+<p>Layout decides how an id behaves as a key, so find out which layout your table already has before you pick. In Postgres, SELECT substr(id::text, 15, 1), count(*) FROM yourtable GROUP BY 1 reads index 14 (character 15, since SQL counts from 1). All 4s means v4, all 7s means v7, and a mix means more than one generator writes to the column.</p>
+<p id="sec-end-2773">Try this: For a few v4 ids to test with and no Python setup, the browser-based UUID generator makes them in your browser.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-homeview-is-getting-a-newly-introduced-wall-mount-o-2228.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: HomeView is getting a newly introduced wall mount option with one key advantage</a></li><li><a href="industry-news-ms-bounced-back-in-style-this-year-but-faces-key-ch-2463.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: M&amp;S bounced back in style this year – but faces key challenges in 2027</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/dan_lumatic/uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-33g8" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-houthis-of-the-caribbean-could-cuba-threaten-shipping-2392.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2392. Tech Report: ‘Houthis of the Caribbean’: Could Cuba thr</a></div>
+        <div><a href="industry-news-running-an-agent-on-a-mac-and-two-vps-one-inventory-2776.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2776. Industry News: Running an agent on a Mac and two VPS? O &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-homeview-is-getting-a-newly-introduced-wall-mount-o-2228.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2228. Latest Update: HomeView is getting a newly introduced wall mount option with one key advantage
+        </a>
+        
+        <a href="one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-2791.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2791. One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect
+        </a>
+        
+        <a href="industry-news-running-an-agent-on-a-mac-and-two-vps-one-inventory-2776.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2776. Industry News: Running an agent on a Mac and two VPS? One inventory script tells you what is missing
+        </a>
+        
+        <a href="most-london-businesses-expect-substantial-profits-in-2027-with-ai-2766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2766. Most London businesses expect substantial profits in 2027 — with AI playing a key role
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="are-evs-really-ready-for-prime-time-this-delivery-fleet-is-puttin-2820.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2820. Are EVs really ready for prime time? This delivery fleet is putting that to the test</a></li><li style="margin-bottom:5px;"><a href="breaking-stop-sending-20-photos-when-they-asked-for-one-pdf-2751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2751. Breaking: Stop Sending 20 Photos When They Asked for One PDF</a></li><li style="margin-bottom:5px;"><a href="industry-news-diogenes-santos-goalkeeper-killed-in-speedboat-acci-2461.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2461. Industry News: Diogenes: Santos goalkeeper killed in speedboat accident</a></li><li style="margin-bottom:5px;"><a href="modeling-side-floor-photometric-hitting-zones-vs-rear-doppler-rad-2756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2756. Modeling Side-Floor Photometric Hitting Zones vs. Rear Doppler Radar Ball-Flight Cones in Pure TypeScript</a></li><li style="margin-bottom:5px;"><a href="medieval-people-enjoyed-an-hour-long-break-during-nightly-sleep-2796.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2796. Medieval people enjoyed an hour-long break during nightly sleep</a></li><li style="margin-bottom:5px;"><a href="a-rate-limit-check-is-two-redis-commands-on-upstash-and-one-reque-2763.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2763. A rate-limit check is two Redis commands on Upstash and one request on Durable Objects</a></li><li style="margin-bottom:5px;"><a href="breaking-the-crud-bugs-ai-keeps-shipping-in-nuxt-admin-panels-and-2771.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2771. Breaking: The CRUD bugs AI keeps shipping in Nuxt admin panels — and the vertical slice that prevents them</a></li><li style="margin-bottom:5px;"><a href="tech-report-houthis-of-the-caribbean-could-cuba-threaten-shipping-2392.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2392. Tech Report: ‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?</a></li><li style="margin-bottom:5px;"><a href="uuid-v4-vs-v7-in-python-which-one-sorts-as-a-database-key-2773.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2773. UUID v4 vs v7 in Python: Which One Sorts as a Database Key</a></li><li style="margin-bottom:5px;"><a href="industry-news-running-an-agent-on-a-mac-and-two-vps-one-inventory-2776.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2776. Industry News: Running an agent on a Mac and two VPS? One inventory script tells you what is missing</a></li><li style="margin-bottom:5px;"><a href="tech-report-understanding-supervised-learning-through-a-practical-2779.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2779. Tech Report: Understanding Supervised Learning Through a Practical Model Comparison</a></li><li style="margin-bottom:5px;"><a href="latest-update-my-agent-can-spend-money-on-paper-it-doesnt-get-to--2781.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2781. Latest Update: My agent can spend money on paper. It doesn&#x27;t get to decide when.</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
