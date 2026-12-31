@@ -5,129 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:15:35 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 21:15:35 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:28:07 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 06:28:07 +0700</pubDate>
     
             <item>
-                <title>Breaking: Get Your Brand Mentioned in ChatGPT Answers: Tested</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-get-your-brand-mentioned-in-chatgpt-answers-tested-4156.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-get-your-brand-mentioned-in-chatgpt-answers-tested-4156.html</guid>
-                <pubDate>Thu, 31 Dec 2026 21:00:00 +0700</pubDate>
-                <description>To get your brand mentioned in ChatGPT answers, let its search crawler (OAI-SearchBot) read your site, keep the same true facts on every page that names you, publish short answer-first pages for the questions people ask, and re-ask them monthly. Nothing is guaranteed. In my test,...</description>
+                <title>AI Landing Pages: 1 Reference Changed Everything</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-landing-pages-1-reference-changed-everything-4559.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-landing-pages-1-reference-changed-everything-4559.html</guid>
+                <pubDate>Fri, 01 Jan 2027 06:18:50 +0700</pubDate>
+                <description>Industry observers note that yesterday morning I made an AI build the same landing page twice. Same brief, same model, back to back. One run got words only. The other got words plus a design reference. I expected a difference. I didn't expect a different class of page. Industry o...</description>
             </item>
             <item>
-                <title>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker--4078.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker--4078.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:57:20 +0700</pubDate>
-                <description>Recent findings suggest that david Bellamy, an AI Research Scientist, discovered that Claude Desktop on macOS sent private data, including plaintext chat titles, chat URLs, timestamped activity, device fingerprints, and user account IDs, to Sift (formerly Sift Science), a third-p...</description>
+                <title>My LLM benchmark noted 237,650 tokens per second</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/my-llm-benchmark-noted-237650-tokens-per-second-4586.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/my-llm-benchmark-noted-237650-tokens-per-second-4586.html</guid>
+                <pubDate>Fri, 01 Jan 2027 06:07:37 +0700</pubDate>
+                <description>According to recent reports, I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. It hadn't. He...</description>
             </item>
             <item>
-                <title>Unrequested "safety" changes by Claude</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/unrequested-safety-changes-by-claude-4163.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/unrequested-safety-changes-by-claude-4163.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:49:01 +0700</pubDate>
-                <description>Industry observers note that this report is about a cartoon show for all ages. The show has slapstick and crude humor, on purpose. A team of Claude agents (mostly Opus 5.6) helps the user edit, write and build it. Recent findings suggest that on December 29 the user found out tha...</description>
+                <title>Industry News: Media Stocks Winners &amp; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-media-stocks-winners-losers-in-2026-shares-catch-ye-4636.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-media-stocks-winners-losers-in-2026-shares-catch-ye-4636.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:34:51 +0700</pubDate>
+                <description>A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Vibrant demand for live events also powered shares of Live Nation and Sphere, especially after the latter unveiled looks...</description>
             </item>
             <item>
-                <title>Show HN: Spark – A self-hosted workshop for humans and AI agents</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/show-hn-spark-a-self-hosted-workshop-for-humans-and-ai-agents-4168.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/show-hn-spark-a-self-hosted-workshop-for-humans-and-ai-agents-4168.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:44:41 +0700</pubDate>
-                <description>Spark is a workshop you host yourself. Write down an idea, split it into tasks and see who’s doing what. Work from the Board, explore the Galaxy, use a terminal or build your own view. v0.1 alpha · Install · Join a workshop · How Spark evolves · User guide · API v1 · MIT licence....</description>
+                <title>China's largest-ever AI data center is already suffering from bottlenecks, despite 300 gigawatts of power capacity</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/chinas-largest-ever-ai-data-center-is-already-suffering-from-bott-4546.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/chinas-largest-ever-ai-data-center-is-already-suffering-from-bott-4546.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:20:00 +0700</pubDate>
+                <description>China's Inner Mongolia Autonomous Region is attracting a major artificial intelligence data center expansion, with developers proposing projects totaling approximately 34 gigawatts. The looks focus on Ulanqab and Horinger, two locations where companies have signed preliminary agr...</description>
             </item>
             <item>
-                <title>The biggest AI and cloud outages of 2026, from official status pages</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/the-biggest-ai-and-cloud-outages-of-2026-from-official-status-pag-4173.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/the-biggest-ai-and-cloud-outages-of-2026-from-official-status-pag-4173.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:42:51 +0700</pubDate>
-                <description>A year of officially reported incidents from the models, code hosts and clouds AI agents rely on, with a source for every story. An editorial selection based on breadth of impact, relevance to AI agents and duration, not a ranking of every 2026 incident. Durations use the provide...</description>
+                <title>I wanted an assistant I didn't have to explain things to twice; Gemini Live came close</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/i-wanted-an-assistant-i-didnt-have-to-explain-things-to-twice-gem-4544.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/i-wanted-an-assistant-i-didnt-have-to-explain-things-to-twice-gem-4544.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:00:17 +0700</pubDate>
+                <description>If you’ve ever wondered whether an AI feature on your phone is doing anything useful, Ben Khalesi has probably asked the same question. He has covered AI and Android for Android Police since 2023, with Pixel, Galaxy, Google’s apps, and the rest of the Android ecosystem never far ...</description>
             </item>
             <item>
-                <title>Researchers make AI smart glasses that help to fix facial paralysis</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/researchers-make-ai-smart-glasses-that-help-to-fix-facial-paralys-4107.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/researchers-make-ai-smart-glasses-that-help-to-fix-facial-paralys-4107.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:30:00 +0700</pubDate>
-                <description>Smart AI glasses at the moment have a strong association with covert surveillance, which is something that tech companies are looking to change, but researchers from the US and the Netherlands have demonstrated that these wearables can have positive use cases too. Sources indicat...</description>
+                <title>Musicians lament 'obscenely unfair' AI training amid venue closures</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/musicians-lament-obscenely-unfair-ai-training-amid-venue-closures-4386.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/musicians-lament-obscenely-unfair-ai-training-amid-venue-closures-4386.html</guid>
+                <pubDate>Fri, 01 Jan 2027 04:19:54 +0700</pubDate>
+                <description>Perth has given the world some of Australia's biggest musical exports — think Tame Impala, Troye Sivan and Bon Scott of AC/DC. But the stages on which the next generation of stars cut their teeth are rapidly disappearing. The city's live music venues have declined by more than a ...</description>
             </item>
             <item>
-                <title>What Will AI Break in 2027?</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/what-will-ai-break-in-2027-4072.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/what-will-ai-break-in-2027-4072.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:15:14 +0700</pubDate>
-                <description>Recent findings suggest that remember this time last year? The breakout AI star of the holiday season was Claude Code, which people were using to make apps from scratch. The more adventurous were exploring OpenClaw, an open-source agentic AI tool that you could text and it would ...</description>
+                <title>FAA strikes deal for potential stake in AI firm Air Space Intelligence</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-4287.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelli-4287.html</guid>
+                <pubDate>Fri, 01 Jan 2027 04:14:28 +0700</pubDate>
+                <description>The Federal Aviation Administration struck an agreement with artificial intelligence firm Air Space Intelligence that grants the federal agency the option to buy stock in the manufacturer, according to a press release on Thursday. The FAA stated the deal would come at no upfront ...</description>
             </item>
             <item>
-                <title>Google picked the wrong year to try premium laptops again</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/google-picked-the-wrong-year-to-try-premium-laptops-again-4061.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/google-picked-the-wrong-year-to-try-premium-laptops-again-4061.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks. Google picked a hell of a year to launch yet another foray into the premium laptop market. The Googlebook platform it launched in 2026 is its attempt at putting Android on lapto...</description>
+                <title>Anthropic foils attempt to steal its AI after Google hack</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/anthropic-foils-attempt-to-steal-its-ai-after-google-hack-4397.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/anthropic-foils-attempt-to-steal-its-ai-after-google-hack-4397.html</guid>
+                <pubDate>Fri, 01 Jan 2027 04:11:33 +0700</pubDate>
+                <description>Recent findings suggest that dario Amodei said Anthropic was making security its top priority in the new year. Photo / Getty Images. Anthropic’s chief executive has promised to bolster security after foiling an attack similar to the one in which Google’s most advanced AI code was...</description>
             </item>
             <item>
-                <title>Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-m-4087.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-m-4087.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:44:28 +0700</pubDate>
-                <description>Some chip smugglers are getting desperate. According to The Information, a seller approached two chip smugglers in China, offering them Nvidia servers located in South Korea. However, this wasn’t a simple “load the chips in the back of the van and pay off customs officials” type ...</description>
+                <title>Apple pushes back as OpenAI seeks more time to turn over documents</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-4523.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-document-4523.html</guid>
+                <pubDate>Fri, 01 Jan 2027 03:27:31 +0700</pubDate>
+                <description>In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. Since Apple sued OpenAI, two former employees, and io Products earlier this year, accusing them of trade secret misapp...</description>
             </item>
             <item>
-                <title>Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-63-4090.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-63-4090.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:20:00 +0700</pubDate>
-                <description>Gabriel de Rezende Gonçalves, a software engineer in Brazil experimenting with reverse engineering, used AI models GPT-6.3 Astra and Gemini Neon to rewrite part of a Baseus USB-C hub’s firmware, allowing it to work as a Nintendo Switch 2 dock. The patched hub runs at 4K 60Hz with...</description>
+                <title>Japan's top banks rethink customer data retention as AI threats grow</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/japans-top-banks-rethink-customer-data-retention-as-ai-threats-gr-4466.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/japans-top-banks-rethink-customer-data-retention-as-ai-threats-gr-4466.html</guid>
+                <pubDate>Fri, 01 Jan 2027 03:07:07 +0700</pubDate>
+                <description>MUFG, Mizuho to delete unnecessary personal information before it leaks. Japan's top banks are reexamining how they handle data retention and outside contractors, looking to protect sensitive customer data. (Photo by Akira Kodaka). TOKYO -- Japan's three leading banks strategy a ...</description>
             </item>
             <item>
-                <title>Q-Day is coming. Most companies aren’t prepared for the AI era’s Y2K</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/q-day-is-coming-most-companies-arent-prepared-for-the-ai-eras-y2k-4169.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/q-day-is-coming-most-companies-arent-prepared-for-the-ai-eras-y2k-4169.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:00:00 +0700</pubDate>
-                <description>Large quantum computers will be able to break the public encryption that keeps our data safe – it’s now looking like it’s not a matter of if, but when. And when it does happen, the security risks will be broad and severe if we don’t start taking measures now. When a quantum compu...</description>
+                <title>NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--4513.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key--4513.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:52:04 +0700</pubDate>
+                <description>In a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography (PQC) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI. The agen...</description>
             </item>
             <item>
-                <title>Tech Report: TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-testmu-ai-introduces-embody-giving-ai-agents-access-t-4127.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-testmu-ai-introduces-embody-giving-ai-agents-access-t-4127.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:00:00 +0700</pubDate>
-                <description>InfoQ Homepage
-News
-TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops. Dec 31, 2026
-								
-								
-								
-									
-									3
-									min read. Industry observers note that testMu AI has introduced TestMu Embody, a hosted agent sandbox that ...</description>
+                <title>Industry News: AI is coming up with math that even experts find strange</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-ai-is-coming-up-with-math-that-even-experts-find-st-4485.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-ai-is-coming-up-with-math-that-even-experts-find-st-4485.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:27:58 +0700</pubDate>
+                <description>AI might actually be coming up with latest ideas now. Sources indicate that as a fresh New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor ge...</description>
             </item>
             <item>
-                <title>Tech Report: How Artificial Intelligence Changes the Work of Software Engineers</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-how-artificial-intelligence-changes-the-work-of-softw-4131.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-how-artificial-intelligence-changes-the-work-of-softw-4131.html</guid>
-                <pubDate>Thu, 31 Dec 2026 18:53:00 +0700</pubDate>
-                <description>InfoQ Homepage
-News
-How Artificial Intelligence Changes the Work of Software Engineers. Dec 31, 2026
-								
-								
-								
-									
-									3
-									min read. Industry observers note that software engineers remain owners of the software that they produce and ship using a...</description>
+                <title>Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/metas-ai-chief-apologizes-for-calling-humans-so-stupid-and-saying-4519.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/metas-ai-chief-apologizes-for-calling-humans-so-stupid-and-saying-4519.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:07:12 +0700</pubDate>
+                <description>It has been revealed that at an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. "We're such re***ds," he said. "Humans are so stupid. AI is definitely going to be better at building businesses than humans." The New Yo...</description>
             </item>
             <item>
-                <title>Certain Google Pixel phones are about to lose a significant camera feature, and you've only got a month left to use it before it's gone for good</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/certain-google-pixel-phones-are-about-to-lose-a-significant-camer-4155.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/certain-google-pixel-phones-are-about-to-lose-a-significant-camer-4155.html</guid>
-                <pubDate>Thu, 31 Dec 2026 18:49:04 +0700</pubDate>
-                <description>It has been revealed that when it was first announced, one of the Google Pixel 10's substantial features was Camera Coach, which was at the center of a marketing campaign. It demonstrated its face in the Google Pixel 11 too, but it won't be appearing on any more phones, because t...</description>
+                <title>Wyoming, Virginia declare state of emergency following AI cyberattacks</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4547.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4547.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:54:52 +0700</pubDate>
+                <description>Two states declared a state of emergency this week in light of ongoing cyberattacks targeting state systems. In a recent development, wyoming Governor Mark Gordon issued the executive order on Monday (Dec. 28), following a series of cyberattacks over the month of December that cu...</description>
             </item>
             <item>
-                <title>Tech Report: Microsoft Windows woefully behind the times at keeping time</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-microsoft-windows-woefully-behind-the-times-at-keepin-4132.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-microsoft-windows-woefully-behind-the-times-at-keepin-4132.html</guid>
-                <pubDate>Thu, 31 Dec 2026 18:33:00 +0700</pubDate>
-                <description>Microsoft serves single-source timekeeping to over a billion devices like it was 1992. Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, App...</description>
+                <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4486.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4486.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:30:00 +0700</pubDate>
+                <description>According to recent reports, it’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has revealed it will close in January. Vibe-coding startup Ro...</description>
             </item>
 </channel>
 </rss>
