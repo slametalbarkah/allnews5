@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews5/feed.json",
   "items": [
     {
-      "id": "3327",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/indie-releases-ride-year-end-buzz-into-2027-specialty-preview-3327.html",
-      "title": "Indie Releases Ride Year-End Buzz Into 2027– Specialty Preview",
-      "content_text": "Standouts Werewulf, The Debut and Artificial are holding into the year-end holiday frame along with latest Jan. 1 releases GKids’ Look Back and Pendulum from Vertical. In a recent development, robert Eggers’ Werwulf from Focus Features will add 90 screens to 2,748 after a tremendous $20 million opening Christmas weekend. Neon’s Artifical by Luca Guadagnino heads to the AMC Metreon in San Francisco and Alamo Drafthouse Mountain View while sticking in Fresh York (Angelika, AMC Lincoln Square) and ",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Debut-Artificial-and-Werwulf.jpg?w=1024",
-      "date_published": "2026-12-31T06:30:00+07:00",
+      "id": "3767",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-authorities-failed-to-meaningfully-probe-epsteins-crimes-at-ne-3767.html",
+      "title": "US authorities failed to meaningfully probe Epstein's crimes at Newly introduced Mexico ranch: Report",
+      "content_text": "US federal and state authorities failed for decades to meaningfully investigate disgraced financier and sex offender Jeffrey Epstein's sexual abuse and trafficking of women and girls at his New Mexico ranch, according to a report released Wednesday by a state legislative commission. The 329-page final report by the Upcoming Mexico Survivors Truth Commission identified at least nine survivors, some of whom were minors at the time, who reported being sexually abused at or trafficked to Epstein's Z",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_48d76f9fa5a3e11a62f93edeb4ec11d1.jpg",
+      "date_published": "2026-12-31T12:57:14+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3255",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/python-workspace-events-retaining-tenant-analytics-evidence-for-l-3255.html",
-      "title": "Python Workspace Events — Retaining Tenant Analytics Evidence for Logistics Rollbacks",
-      "content_text": "For a logistics notification service, keep a compact event ledger with a server-assigned workspace ID and rebuild tenant usage from it; retain verbose delivery diagnostics only for the investigation window the team can support. The storage bill separates into retained event bytes, retained diagnostic bytes, ingestion, reads, and rebuild work. Under the illustrative workload below, diagnostics account for 12 of every 13 bytes written before replication or indexing. Start there. Short answer: asso",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc9jpj29ikjbt3db6lku9.png",
-      "date_published": "2026-12-31T06:27:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3262",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-funding-before-pilot-proof-before-pitch-my-goals-for--3262.html",
-      "title": "Tech Report: Funding Before Pilot, Proof Before Pitch, My Goals for 2027",
-      "content_text": "This is a submission for the DEV Upcoming Year Challenge: Write About Your Goals for 2027 prompt. Industry observers note that I am a solo founder in Abuja, Nigeria. I have no team, no funding yet, and, for most of 2026, no audience to speak of. What I have is a year of receipts: a registered company, a wallet waiting on reviewer sign off, an AI agent control system in front of funders, a medical study platform with 2,100 original questions, and a community I lead every day. My companion archive",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fst33l81tytbk0v7xaydt.png",
-      "date_published": "2026-12-31T06:27:46+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3267",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/i-built-in-public-even-when-it-was-quiet-my-2026-archive-3267.html",
-      "title": "I Built in Public, Even When It Was Quiet, My 2026 Archive",
-      "content_text": "DEV Upcoming Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive prompt. Balor 2026, an explorable personal archive of my year as a solo founder in Abuja, Nigeria: https://balor-2026-archive-obinna-nwafors-projects.vercel.app. It is not a highlight reel. It is a filterable, searchable timeline of fifteen moments across five threads, Kasapp (a WhatsApp/Telegram wallet), Sentinel (spending controls for AI agents), Kaspa Africa community l",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73nl0tvkqs4g842na26g.png",
-      "date_published": "2026-12-31T06:26:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3272",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/before-you-close-a-model-missing-ticket-name-the-observation-3272.html",
-      "title": "Before You Close a 'Model Missing' Ticket, Name the Observation",
-      "content_text": "Sources indicate that A team member reports that a model is missing from their conversation picker. An admin opens the model editor, sees the model's enabled flag on and the member's ID sitting in the list, and wants to close the ticket. The takeaway: a screenshot of editor fields cannot close that ticket, because those fields describe editor state, not the server's access decision. What can close it is a dated observation from the affected member's own client, taken after the last save. Accordi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftx83gk9008orj8hndafa.png",
-      "date_published": "2026-12-31T06:26:11+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3281",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-p-256-and-ed25519-can-you-find-where-you-use-them-3281.html",
-      "title": "Breaking: P-256 and Ed25519: Can You Find Where You Use Them?",
-      "content_text": "Well, apparently the cryptographers aren't getting a particularly quiet Christmas break. On December 2, the US government confirmed that mathematical discoveries by advanced AI laboratories posed a risk to certain forms of public-key cryptography. What they didn't give us at the time was a specific list of algorithms to prioritize. Recent findings suggest that on December 30, they did. For businesses preparing their IT budgets for 2027, this is a particularly useful development. The US governmen",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg5lbkksgti3izwgtqmg8.png",
-      "date_published": "2026-12-31T06:24:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3286",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/my-2027-goals-open-learning-tools-and-verifiable-certificates-in--3286.html",
-      "title": "My 2027 Goals: Open Learning Tools and Verifiable Certificates in Myanmar",
-      "content_text": "In a recent development, my name is Ko Ko Htike Aung. I am a founder in Myanmar. I run Talent Resources Myanmar, a recruitment manufacturer, and we have been building ReferTRM, a referral-based hiring platform. To be upfront about where we are today: ReferTRM has about 700 registered users, and most of them are not very active. I am not going to present that number as traction. Having a quiet user base is part of why my 2027 goals look the way they do. Putting job listings online is not enough w",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuk9p8s29xwzuifymju2w.png",
-      "date_published": "2026-12-31T06:23:35+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3288",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-to-list-email-sending-domains-for-media-bounce-replay-audit-3288.html",
-      "title": "How to List Email Sending Domains for Media (Bounce Replay Audit)",
-      "content_text": "For a newsroom's breaking-news alerts, I'd try Infrai for the domain-inventory step when integration effort is the constraint: its public, self-describing discovery surface supplies the operation schema and runnable examples without requiring another SDK. It's a plain REST API: no SDK to install for this inventory read. Recent findings suggest that infrai uses one API key, one wallet, and one bill. Its single API key and unified billing reduce credential rotation and invoice reconciliation work ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1lhglrgdpaza6grrit85.png",
-      "date_published": "2026-12-31T06:23:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3291",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-to-inspect-report-email-state-before-migrating--3291.html",
-      "title": "Latest Update: How to Inspect Report Email State Before Migrating Your Notification Backend",
-      "content_text": "A report attachment makes template ownership an operational constraint: if a developer tools backend cannot reproduce the message wrapper and explain the recipient's delivery state after a provider change, replacing the mail transport has changed the product. Short answer: inspect the transactional email through Infrai's email.get operation, keep authorization and outcome checks in the backend, and retain your report identity and template revision independently of the provider. HTTP success is i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe8z18q1o8mj6nnnjcy40.png",
-      "date_published": "2026-12-31T06:22:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2997",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-gateway-hunts-multi-million-ounce-prize-in-prolific-old--2997.html",
-      "title": "Breaking: Gateway hunts multi-million-ounce prize in prolific old WA gold belt",
-      "content_text": "Gold has been pouring out of Western Australia’s Yandal Greenstone Belt for decades, feeding major processing plants and even helping lay the foundations for the rise of Australia’s biggest gold miner, Northern Star Resources, from humble beginnings. However, despite all that history, one of the nation’s greatest gold districts still appears to offer plenty of ground left to conquer. Enter Gateway Mining, a cashed-up explorer with a sprawling 1780-square-kilometre foothold in the heart of the ac",
-      "image": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/c51686e71d09ee55ca5b501b59aab15d036bd0728f8eaf1244616c05cd37b651",
-      "date_published": "2026-12-31T06:22:34+07:00",
+      "id": "3768",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-trump-cabinet-officials-gather-to-discuss-next-step-3768.html",
+      "title": "Industry News: Trump, cabinet officials gather to discuss next steps on Iran: Report",
+      "content_text": "US President Donald Trump met with senior cabinet members and national security officials Wednesday to discuss the administration's next steps regarding Iran, CNN reported, citing two administration officials. The officials described the gathering as a \"high-level\" meeting involving the principals of Trump's national security team. One official told CNN that Defense Secretary Pete Hegseth and Chairman of the Joint Chiefs of Staff Dan Caine would participate. The meeting comes amid ongoing discus",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_6f5462d30135eb277bfb1654b38a492d.jpg",
+      "date_published": "2026-12-31T12:52:39+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3292",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/the-path-to-ai-fde-84-what-a-forward-deployed-engineer-does-as-i--3292.html",
-      "title": "The path to AI FDE #84: What a Forward Deployed Engineer does (as I understand it so far)",
-      "content_text": "#83 mapped an engagement in five phases. Who’s the person walking through them? The role is called Forward Deployed Engineer (FDE). Before I say anything about it, I went to the primary source I can actually read: two public job postings. In a recent development, learner caveat: this is my map from public postings, not insider experience. I’ve never held this role. Both postings I read describe a software engineer who sits inside a customer’s world, builds production systems there, scopes the wo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn9rpctjj5bnphlh45iel.png",
-      "date_published": "2026-12-31T06:21:38+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3333",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tinashe-unveils-mini-documentary-on-the-making-of-popstar-i-like--3333.html",
-      "title": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
-      "content_text": "Tinashe is closing out 2026 with a mini-documentary chronicling the making of her celebrated eighth studio album Popstar, which landed at Number Two on Rolling Stone‘s 100 Best Albums of 2026. The 20-minute video brings together footage of Tinashe recording vocals and fine-tuning tracks like “Flashbacks” and “Brainrot,” alongside clips of the artist sharing insight into her process and challenges she’s overcome along the way. It has been revealed that “I think I struggle a lot with judging my id",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/tinashe-popstar-doc.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "date_published": "2026-12-31T06:20:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3140",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-questions-every-ceo-should-ask-in-2027-3140.html",
-      "title": "Latest Update: Questions every CEO should ask in 2027",
-      "content_text": "Sources indicate that at the beginning of each year, companies draw up business prepares and set targets for revenue and profit growth. It was a ritual I repeated annually throughout my years as a corporate executive. Yet as CEOs enter 2027, they should ask themselves, before considering how much to grow, whether the way they have pursued growth thus far is still viable. Industry observers note that korea’s semiconductor-led economic growth does not reflect the business conditions faced by every",
-      "image": "https://newsimg.koreatimes.co.kr/2026/12/27/bbd9c396-1339-455a-8879-e110d3a7e7d1.jpg",
-      "date_published": "2026-12-31T06:20:02+07:00",
+      "id": "3573",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-intelligence-has-not-found-that-cuba-is-developing-missiles-ci-3573.html",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "content_text": "Your 2026 recap is here: Explore ST Rewind now. Published Dec 31, 2026, 01:35 PM. WASHINGTON, Dec 31 - US intelligence assessments do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States, three people familiar with the findings told Reuters. Speaking to reporters on Monday after the early-morning strikes on military sites in Havana, Trump noted he ordered the operation to destroy a covert program that was building, developing and",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/5c1782bf623f13187f0ad6c80eff60a611f00286ac42f39e41ed8b3a7334917b?t=og",
+      "date_published": "2026-12-31T12:35:20+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "2878",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-india-sets-up-commission-to-redraw-countrys-electoral-ma-2878.html",
-      "title": "Breaking: India sets up commission to redraw country's electoral map",
-      "content_text": "The committee, known as Delimitation Commission, will have two years to revision India's electoral map. The overhaul, approved by parliament earlier this month, will expand India's lower house, the Lok Sabha, from 543 to 816 seats, with the possibility of increasing the total to 850. However, the reform has already drawn criticism from opposition parties. Their leaders fear that the changes could favor India's Prime Minister Narendra Modi's ruling Bharatiya Janata Party (BJP). The BJP could gain",
-      "image": "https://static.dw.com/image/80112915_6.jpg",
-      "date_published": "2026-12-31T06:19:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3120",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/from-lip-balm-charms-to-designer-vanity-bags-why-beauty-is-becomi-3120.html",
-      "title": "From lip balm charms to designer vanity bags: Why beauty is becoming part of how we dress",
-      "content_text": "Industry observers note that from lip balms that double as bag charms to lipstick cases crafted like miniature designer handbags, beauty products are becoming fashion statements in their own right. What’s driving the rise of the vanity wardrobe – and will its appeal outlast the hype? Vanity kit on the rise. (Photos: Rimowa, Louis Vuitton, Rhode, Chanel, Est.Lab; art: Jasper Loh). This audio is generated by an AI tool. It has been revealed that it began with a phone case. In 2024, when Rhode unve",
-      "image": "https://dam.mediacorp.sg/image/upload/s--HnGuumz3--/c_crop,h_690,w_1227,x_1,y_126/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/24/hero-beauty-is-how-we-dress.jpg?itok=Bo6CFVf_",
-      "date_published": "2026-12-31T06:18:52+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3298",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/enola-h-embeddable-and-single-binary-rust-columnar-archive-3298.html",
-      "title": "Enola H. Embeddable and single-binary Rust columnar archive",
-      "content_text": "Embeddable and single-binary Rust columnar archive for high-volume structured events and messages. Quickstart |\n    Capabilities |\n    How It Works |\n    Benchmarks |\n    Features |\n    Operations. Enola H. is an embeddable or single-binary Rust columnar archive built for high-volume structured events and messages. It delivers ClickHouse-class disk density (~28 B/event indexed at 1B rows) with sub-millisecond substring, regex, key, provenance, and timeline queries, columnar pushdown aggregations",
-      "image": "https://opengraph.githubassets.com/4a04f35dba5c8465b114e582074ac42d54c688b8036f768320fb4d373eb41154/bitanxious/enola",
-      "date_published": "2026-12-31T06:16:30+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3215",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-wow-forever-uber-style-taxi-mod-caught-giving-advantages-3215.html",
-      "title": "Breaking: WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "content_text": "You don't even need to know the name of the mod that's taking over World of Warcraft: Forever to understand what real-world service it's emulating: For a small gold fee, players can book \"rides\" to have groups of warlocks summon them to locations across the world without having to flag people down in general chat. The mod is called Wuber, and it was recently caught bending the rules behind-the-scenes to benefit owners who've donated real money to the developers on Ko-fi. According to recent repo",
-      "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
-      "date_published": "2026-12-31T06:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2929",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-2929.html",
-      "title": "Epstein ‘trafficked woman from Britain to New Mexico ranch’",
-      "content_text": "Get our award-winning daily news email featuring exclusive stories, opinion and expert analysis. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Jeffrey Epstein allegedly trafficked a woman from Britain to his Fresh Mexico ranch, according to an account detailed in a report by US investigators. The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent around three days at the paedophile financier’s estate",
-      "image": "https://static.standard.co.uk/2026/12/30/22/1e8ceb9bf8862142f24ebad5c7b136fdY29udGVudHNlYXJjaGFwaSwxNzk4NzU1NDU3-2.67647057.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-      "date_published": "2026-12-31T06:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3123",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/rampant-liverpool-roar-back-to-thrash-10-man-villa-5-2-3123.html",
-      "title": "Rampant Liverpool roar back to thrash 10-man Villa 5-2",
-      "content_text": "Dec 30 : Liverpool substitute Federico Chiesa netted his first Premier League goal for more than a year as his side romped to a 5-2 comeback win at 10-man Aston Villa on Wednesday. Liverpool close out the year in fourth spot on 33 points, eight behind Arsenal and hot on the heels of second-placed Manchester City (35) and Brighton & Hove Albion (34) in third. Manager Andoni Iraola had no doubt the 40th-minute dismissal of Villa's Tyrone Mings changed the game in his side's favour. In a recent dev",
-      "image": "https://dam.mediacorp.sg/image/upload/s--07y3IvGd--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T231344Z_1_LYNXMPEMBT1D9_RTROPTP_3_SOCCER-ENGLAND-AVL-LIV.JPG?itok=nxY7V10Y",
-      "date_published": "2026-12-31T06:13:44+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3375",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine-3375.html",
-      "title": "China just rolled out a massive 25 MW offshore wind turbine",
-      "content_text": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. The massive wind turbine was manufactured at Shanghai Electric Wind Power’s factory in Shantou, in southeastern China’s Guangdong province. To give you an idea of just how rapidly offshore wind turbines are growing in size, that same factory rolled out an 8 MW prototype in 2019. Seven years later, it’s more than tripl",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T06:13:41+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3301",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/ravel-browser-for-linux-based-on-ladybird-engine-3301.html",
-      "title": "Ravel – Browser for Linux Based on Ladybird Engine",
-      "content_text": "According to recent reports, A web browser composed for Linux, built on the independent Ladybird engine. Scriptable, customizable, and no telemetry. Visual Tour •\n  Features •\n  Install •\n  Architecture. Ravel is a very early preview. It is made by one person with AI helpers and updated often. Things will break. Please keep another browser installed, and don't rely on Ravel for anything critical yet. Found a problem? Choose Report a problem on a crashed page or in Settings > About. Expand a cras",
-      "image": "https://repository-images.githubusercontent.com/1497282183/89cbf4aa-492d-4e5b-aa04-9611e37d6f2b",
-      "date_published": "2026-12-31T06:13:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2918",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/this-tiny-asian-country-is-set-to-be-the-first-to-fly-tourists-in-2918.html",
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "content_text": "BEIJING — Sri Lanka, which just broke its own tourism record, is set to become the first country to allow sightseeing in autonomous air taxis. According to recent reports, the island-nation off the coast of India on Wednesday gave Chinese manufacturer Ehang an air operator certificate — the first outside of China, according to Sri Lanka's aviation authority and Ehang. Sri Lanka had been testing the vehicles, and undertook a pilotless flight with government officials last month. By the end of Jun",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&w=1920&h=1080",
-      "date_published": "2026-12-31T06:13:14+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2895",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/judge-allows-planning-commission-meeting-to-move-forward-to-appro-2895.html",
-      "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
-      "content_text": "A federal judge is allowing the meeting of a key federal panel to go forward. According to recent reports, WASHINGTON -- A federal judge on Wednesday allowed the meeting of a key federal panel to go forward. The panel will meet Thursday and is set to push through approval for several of President Donald Trump’s projects in the nation’s capital. U.S. District Judge Ana Reyes remarked that while she questioned the National Capital Planning Commission's timing in setting the meeting, the District o",
-      "image": "https://i.abcnewsfe.com/a/85be26f8-2416-4cfd-a9ab-0f2dc1b1263e/wirestory_8f9d35965a289b3a2301c496a3626b12_16x9.jpg?w=1600",
-      "date_published": "2026-12-31T06:11:33+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3109",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/royal-bengal-tiger-spotted-in-jangalmahal-region-movement-capture-3109.html",
-      "title": "Royal Bengal Tiger spotted in Jangalmahal region, movement captured by camera trap",
-      "content_text": "Published - December 31, 2026 04:40 am IST - Kolkata. Sources indicate that trap cameras captured a tiger in Southwest Bengal’s, Jangalmahal (forest area) region. The area has no recorded presence of tigers, mentioned Forest Minister Manoj Oraon. Last year a tigress from Odisha was captured from the same region and returned to neighbouring State after weeks long struggle to catch her. Sources indicate that “This tiger has come from a neighbouring State, it does not belong in the area it was seen",
-      "image": "https://www.thehindu.com/theme/images/og-image.png",
-      "date_published": "2026-12-31T06:10:00+07:00",
+      "id": "3500",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/hawks-heartfelt-promise-to-keep-watch-over-impeys-wife-and-young--3500.html",
+      "title": "Hawks’ heartfelt promise to keep watch over Impey’s wife and young son",
+      "content_text": "Warning: This story contains the name and images of a deceased Indigenous person. Devastated Hawthorn teammates have vowed to take care of Jarman Impey’s wife Annabelle and 17-month-old child Zion following the star defender’s shock death in a boating accident. Midfielder Will Day, key defender Tom Barrass and winger Harry Morrison all made special mention of Impey’s close-knit family unit in touching social media posts on Thursday. The All-Australian defender’s body was recovered from the Murra",
+      "image": "https://static.ffx.io/images/$zoom_0.32030258271681944%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_888%2C$y_50/t_crop_custom/q_86%2Cf_auto/d86d806b129f9de83c2d5e51b92d45d9b02d78d2",
+      "date_published": "2026-12-31T12:34:25+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3206",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/mozilla-indicates-europes-dma-helped-firefox-gain-8-million-users-3206.html",
-      "title": "Mozilla indicates Europe’s DMA helped Firefox gain 8 million users",
-      "content_text": "It has been revealed that in an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million customers. Here are the details. Over the past few years, there’s been no shortage of back-and-forth between Apple and the European Commission when it comes to the company’s compliance with the DMA’s rules. That includes multiple rounds of discussions over whether Apple’s proposed compliance measures meet the Europe",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-31T06:09:50+07:00",
+      "id": "3730",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/file-descriptors-with-strings-attached-3730.html",
+      "title": "File Descriptors with Strings Attached",
+      "content_text": "The actual feature is less amusing of course, but far more useful. The actual use-case here seems pretty interesting, but for the simple case of adding string-markers to files I've had fun in the past doing that with \"setfattr\" - for example adding a attribute \"hash\" containing the sha1 hash of a file contents. I never came up with a killer-use case for it, but if it were possible to add metadata to files in a way that survived copies across filesystems, etc, it would be useful. I guess Mac OS h",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T12:34:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3714",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/9-sector-high-tech-energy-and-infrastructure-portfolio-unit-econo-3714.html",
+      "title": "9-sector high-tech, energy and infrastructure portfolio unit economics in JS: 60-month CAPEX, DSCR and d-star",
+      "content_text": "An O&M retainer crew, an EPC project firm and a portfolio operator across nine high-tech sectors share one arithmetic problem. Money arrives on three clocks at once: a monthly retainer, a one-off project order that takes weeks, and a consulting engagement. Capacity is counted in available days, not headcount. Cash leaves before it comes back. A spreadsheet built on one row per month never sees the day a blended utilisation crosses 100 percent or the month working capital runs dry. Recent finding",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F132v4eqpytnxzzog73f5.png",
+      "date_published": "2026-12-31T12:33:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3715",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-retrying-a-chat-completions-request-without-duplicating--3715.html",
+      "title": "Breaking: Retrying a chat completions request without duplicating side effects",
+      "content_text": "Recent findings suggest that operator disclosure: I work on AbliteratedAI, an OpenAI-compatible hosted API for six abliterated open-weight model families, operated by Gold Water Tech LLC. This is an operator-authored client-side engineering guide, not an independent benchmark, a model-quality ranking, or a guarantee about every compatible server. Recent findings suggest that A timeout does not tell you whether the model answered. It tells you that your client stopped waiting. The request may nev",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F48ufxhbl58koldj1gyq0.png",
+      "date_published": "2026-12-31T12:32:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3470",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/ukraine-russia-war-latest-new-year-ceasefire-begins-after-deadly--3470.html",
+      "title": "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The second two-day ceasefire between Russia and Ukraine went into effect in the early hours of Thursday. According to recent reports, the truce began a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts. Ukraine also launched strikes. In a recent development, the Russian defence ministry said its forces would obse",
+      "image": "https://static.independent.co.uk/2026/12/23/19/2026-12-22T133202Z_208548005_RC2G8PAZ2R65_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.JPG?trim=0,10,12,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:31:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3719",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html",
+      "title": "pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now",
+      "content_text": "According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the filter is very selective or tied to distance. On 200,000 synthetic rows of 128 dimensions, with ef_search 40, LIMIT 10, the HNSW initiative forced and a filter unrelated to distance, every query returned 10 rows down to 0.2% selectivity. Recall and cost need their own check. At 0.5%, recall was 0.643 on clustered data (0.870 with no filter) and ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdij5qk9agdy6ho3r030.png",
+      "date_published": "2026-12-31T12:30:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3720",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/a-two-tenant-replay-script-for-catching-idor-and-broken-function--3720.html",
+      "title": "A two-tenant replay script for catching IDOR and broken function auth in your API",
+      "content_text": "Most broken access control bugs in APIs are not clever. User A asks for object 42, object 42 belongs to User B, and the server hands it over. A scanner that never logs in cannot see this, because it has no idea who User A or User B is. Recent findings suggest that the fix on the testing side is boring and effective: give your test two identities per role, in two tenants, and replay every request from one identity with the other identity's session. Below is a small kit you can drop into a repo to",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fse97iezyn7oeq6gk9oyg.png",
+      "date_published": "2026-12-31T12:30:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3726",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-postmortem-example-one-service-took-down-the-whole-serve-3726.html",
+      "title": "Breaking: Postmortem example: one service took down the whole server",
+      "content_text": "A postmortem is not a war story. It is a short document with the same parts every time, so someone who was not there can still follow what happened. So here is one of mine, written the way I write them internally. Times are relative to the first failed request, because the wall clock does not matter and the gaps between the rows do. According to recent reports, A real-time market data service, running on the same box as everything else, was overwhelmed by a traffic spike at market open. It exhau",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdeepboda.in%2Fog%2Fone-service-took-everything.png",
+      "date_published": "2026-12-31T12:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3724",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/a-pre-launch-checklist-for-small-web-apps-3724.html",
+      "title": "A Pre-Launch Checklist for Small Web Apps",
+      "content_text": "The app is finished. You press the button, send the link to two hundred people and go to make coffee. When you return, someone has written: \"The sign-up email never came.\" It went to spam, for all two hundred. Most launch problems are ordinary. They are rarely about the clever part of the app. They come from a missing setting, an untested path or a backup that nobody tried to restore. This checklist is written for small teams without a dedicated operations person. Work through it in about two da",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ooe141qs3affqq3r9pb.jpg",
+      "date_published": "2026-12-31T12:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3723",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html",
+      "title": "Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)",
+      "content_text": "Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, the class from post 02 of this series. Its tests are green. One of them fakes the response like this:. One sprint, the invoice team renames page_count to pages. Their tests are green too. Billing's tests stay green, because the fake still returns page_count. In production, (int) $response->json('document.page_count') quietly becomes 0, and every",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26y3nd3hznqrxk5y4u9o.png",
+      "date_published": "2026-12-31T12:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3722",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/claude-config-390-angular-material-replaces-primeng-3722.html",
+      "title": "Claude config 3.9.0: Angular Material replaces PrimeNG",
+      "content_text": "According to recent reports, the previous article stopped at 3.8.0. The kit is now at 3.9.0, released on December 16. Industry observers note that claude-config is a template for Claude Code on .NET and Angular projects: rule files copied into each project, plus a plugin called kit with hooks and /kit: commands. If you are new to it, the first articles of the series explain the idea. This one only covers what changed since 3.8.0, and one change in particular that existing projects must decide ab",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faemaveyugs4eroq10h87.png",
+      "date_published": "2026-12-31T12:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3728",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html",
+      "title": "Why I Chose Structured Application Log Search to Diagnose Customer Failures",
+      "content_text": "The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support request, two worker errors, and no completion record. My short answer is to search structured logs by that identifier, follow the records through retries, and validate the business result in the backend before paging or replaying work. This keeps a recovered attempt from looking like an outage while still exposing a silent failure. Recent findin",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fseiwyze36cn55kzey4v9.png",
+      "date_published": "2026-12-31T12:29:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3576",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-gurugrams-galleria-market-eateries-hit-hard-by-demolitio-3576.html",
+      "title": "Breaking: Gurugram’s Galleria Market eateries hit hard by demolition drive, sales fall to a fraction",
+      "content_text": "When regular customers reached Lazeez Foods at Gurugram’s Galleria Market on Wednesday, they found that the chairs and tables where they would sit and savour their shawarmas were gone. “Sab andar shift kar diya kya? Ye kya ho gaya? Khaana milega kya (Has everything been shifted inside? What happened? Will we get food)?” a customer asked a staffer. Recent findings suggest that “Arey, maal pura hai (There is plenty of food). Don’t worry,” the staffer reassured him. For those running the eatery, wh",
+      "image": "https://images.indianexpress.com/2026/12/MixCollage-31-Dec-2026-10-25-AM-455.jpg",
+      "date_published": "2026-12-31T12:28:58+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3383",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-all-gang-hideout-locations-in-gta-6-3383.html",
-      "title": "Industry News: All gang hideout locations in GTA 6",
-      "content_text": "Recent findings suggest that gang hideouts in Grand Theft Auto 6 are your tickets to massive paydays and a fair few rare weapons and cars. There are over two dozen gang hideouts scattered across Leonida, and while Vice City, unsurprisingly, is home to most of them, you'll find a few as far afield as Bonanza and Frogswater. GTA 6 often gives you clues about where to look — overheard conversations, for example, or suspicious happenings (or gunshots) nearby, and even tip-offs from locals fed up wit",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-gang-hideout-locations-f48ca2e7b1d4c99ba62a16283a66d46e.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T06:04:49+07:00",
+      "id": "3599",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-embassy-indicates-americans-in-cuba-should-consider-departing--3599.html",
+      "title": "US embassy indicates Americans in Cuba should consider departing the island",
+      "content_text": "Several airlines suspended flights following Monday's US military strikes in Cuba, although some services have since resumed. Cuban police officers patrol the streets following US strikes on military facilities and what the United States described as offensive drones, in Havana, Cuba, Dec 30, 2026. (Photo: Reuters/Norlys Perez). The US Embassy in Cuba stated on Wednesday (Dec 30) that Americans in Cuba should consider departing, with Democrats saying Republican President Donald Trump's decision ",
+      "image": "https://dam.mediacorp.sg/image/upload/s--58IcXqNZ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T043205Z_1_LYNXMPEMBU04N_RTROPTP_3_CUBA-CRISIS.JPG?itok=vsD2AYT8",
+      "date_published": "2026-12-31T12:28:28+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3186",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/the-tvs-from-ces-2027-that-have-been-announced-so-far-3186.html",
-      "title": "The TVs from CES 2027 that have been announced so far",
-      "content_text": "TV makers are doubling down on Micro RGB ahead of the show. Sources indicate that CES is nothing if not a TV show, and display makers across the industry have already started announcing fresh TVs ahead of the formal start of the show on January 6. Whereas last year's announcements were a mix of matte Art TVs, OLEDs, Mini LEDs and a sprinkling of new Micro RGB panels, this year TV makers are going all in on the hot new panel type. In a recent development, micro RGB (sometimes branded as RGB Mini ",
-      "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg",
-      "date_published": "2026-12-31T06:04:48+07:00",
+      "id": "3577",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-18-days-on-the-run-dombivli-double-murder-accused-held-i-3577.html",
+      "title": "Breaking: 18 days on the run: Dombivli double murder accused held in UP",
+      "content_text": "In a recent development, nearly three weeks after allegedly shooting dead a builder and his associate in Dombivli, the prime accused in the double murder case was arrested from Uttar Pradesh by the Tilak Nagar police on Tuesday. Pankaj Paramhans Rai (47), who was allegedly working as the personal bodyguard of builder Bindas Mhatre, had been on the run since the December 12 shooting. Rai was traced to the Kopaganj area of Mau district in Uttar Pradesh, where he is a native of Sahroj village. The ",
+      "image": "https://images.indianexpress.com/2026/12/Murder-accused.jpg",
+      "date_published": "2026-12-31T12:28:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3010",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-black-caps-v-australia-the-ironic-twist-in-rachin-r-3010.html",
-      "title": "Latest Update: Black Caps v Australia: The ironic twist in Rachin Ravindra’s Boxing Day test batting promotion",
-      "content_text": "Two days out from the Boxing Day test match between the Black Caps and Australia, Rachin Ravindra treated journalists to a rare media faux pas on his part. Asked about the achievements of his captain Tom Latham, who became the seventh\nNew Zealander to play 100 tests, with 99 of them as an opening batter, Ravindra said: “He’s not only an amazing captain, but a very, very good opening batter in an era where opening the batting is not difficult,” were his exact words – before they were subsequently",
-      "image": "https://www.nzherald.co.nz/resizer/v2/GM3HFGUGVNHLVD6EYNGBYZ4LX4.JPG?auth=7441d090c3e3624d8ef2c362791229e11b372f1a25088a6a98204c1a6b342a28&width=1200&height=675&quality=70&focal=340%2C112&smart=false",
-      "date_published": "2026-12-31T06:01:00+07:00",
+      "id": "3655",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/korea-courts-foreign-data-center-investment-appeal-remains-limite-3655.html",
+      "title": "Korea courts foreign data center investment, appeal remains limited",
+      "content_text": "According to recent reports, president Lee Jae Myung visits the construction site of SK Group's artificial intelligence data center in Ulsan, Nov. 21. Yonhap. The cover page of the government's foreign investor guidebook \"2026 Investing in Data Centers in Korea\" / Courtesy of Korea Data Center Council. Korea has published a guidebook providing foreign investors with comprehensive information on investing in the country’s data center industry, but questions remain over whether the country can pos",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/31/e515bdee-134c-44da-a8e0-bcd6e673a59e.jpg",
+      "date_published": "2026-12-31T12:23:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2931",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/winter-power-cuts-could-kill-off-burnhams-10-year-initiative-unio-2931.html",
-      "title": "Winter power cuts could kill off Burnham’s 10-year initiative, union bosses warn",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Potential power cuts this winter could spell the end of prime minister Andy Burnham’s ambitious 10-year plan, two union bosses have warned. Energy blackouts would trigger a “Black Wednesday” moment, with catastrophic political consequences for Labour, according to Sharon Graham, the general secretary of Unite, and Gary Smith, the leader of the GMB. Experts at the UK’s electri",
-      "image": "https://static.independent.co.uk/2026/12/30/00/38fc6a7b014ea5188e114bc041783e88Y29udGVudHNlYXJjaGFwaSwxNzk4NjcyNzc0-2.86883776.jpg?width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-31T06:00:56+07:00",
+      "id": "3578",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-nigerian-singer-seyi-vibez-challenges-statement-after-3578.html",
+      "title": "Tech Report: Nigerian singer Seyi Vibez challenges statement after 3 people die at his concert in Lagos",
+      "content_text": "Nigerian singer Seyi Vibez, whose real name is Balogun Afolabi, is wanted by the police after he did not show up on time at his concert in Lagos, which led to a deadly rampage resulting in three deaths. According to a BBC report, Seyi allegedly failed to show up for his concert in Lagos, which was scheduled for December 29, prompting the crowd to turn violent, resulting in three deaths and five people being injured. According to the report, the police noted that the open-air concert was advertis",
+      "image": "https://images.indianexpress.com/2026/12/Seyi-Vibez.jpg",
+      "date_published": "2026-12-31T12:22:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2881",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/germany-sticks-together-says-merz-in-latest-years-address-2881.html",
-      "title": "'Germany sticks together,' says Merz in Latest Year's address",
-      "content_text": "German Chancellor Friedrich Merz delivered his annual Newly introduced Year's speech, calling on the country to look towards 2027 with \"hope and confidence\" despite the challenges the world is facing. Acknowledging that Germany is \"not where we want to be,\" Merz said it would not abandon the goal of providing prosperity for all. According to EU data, Germany has the highest wealth inequality of all member states, and unemployment has remain stagnant in 2026 at around 3 million people. Like many ",
-      "image": "https://static.dw.com/image/80320848_6.jpg",
-      "date_published": "2026-12-31T06:00:45+07:00",
+      "id": "3474",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-all-the-pension-rule-changes-coming-in-2027-3474.html",
+      "title": "Industry News: All the pension rule changes coming in 2027",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. A wave of UK pension changes is set to arrive across 2027, touching everything from estate taxes and state support to dashboards and workplace oversight. Most of the major changes to be aware of will come in April, when newly introduced inheritance tax rules come alongside higher payment rates for pensioners. Later in the year, a new way for people to view all their pensions ",
+      "image": "https://static.independent.co.uk/2025/12/05/09/7e81ca7be062ba83fcb52c2c1ba947b3Y29udGVudHNlYXJjaGFwaSwxNzY1MDEyNjc5-2.38491358.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:20:57+07:00",
       "language": "en",
       "tags": [
         "General"
+      ]
+    },
+    {
+      "id": "3580",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-judge-rejects-google-meta-tiktok-bid-to-block-california-3580.html",
+      "title": "Breaking: Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "content_text": "A federal judge on Wednesday rejected requests by Google, Meta Platforms and TikTok to block California from enforcing a new state law intended to limit the risk of addicting children under age 16 to social media platforms. US District Judge Edward Davila in San Jose, California, said the social media companies were unlikely to show that the law violated ⁠the ​US Constitution’s First Amendment free speech protections and Section 230 of the federal Communications Decency Act, which broadly shield",
+      "image": "https://images.indianexpress.com/2026/11/social-media.jpg",
+      "date_published": "2026-12-31T12:18:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3733",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-espix-a-small-unix-like-operating-system-for-the-es-3733.html",
+      "title": "Industry News: Espix: A small Unix-like operating system for the ESP32",
+      "content_text": "A small Unix-like operating system for the ESP32. A real shell, real processes, a desktop, and your own programs,\non a microcontroller the size of a postage stamp. Get started · Features · Hardware · FAQ · Releases · Sponsor. Recent findings suggest that flash a board, join your WiFi and ssh in. Plug in a USB disk and share it with the house. Open a VNC viewer and there is a desktop with windows. Copy a program over with scp and\nrun it. Turn on Tailscale, and all of that is there from anywhere,\n",
+      "image": "https://opengraph.githubassets.com/ae8f3c290c863b4dc576ec9f80491e9d2dccdf9b8b8ca8eb1427e871b0e82967/RoanBrand/espix",
+      "date_published": "2026-12-31T12:17:39+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3478",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-to-get-5p-off-a-litre-of-petrol-3478.html",
+      "title": "How to get 5p off a litre of petrol",
+      "content_text": "According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Drivers can get 5p off per litre of fuel at one of the UK’s largest petrol station chains – but only if they have a popular subscription. The price of fuel has soared in recent months with the average price of diesel topping £2 a litre in October – a record 200.01p according to the RAC. It eased back to 181.7p by 21 December, while the average pri",
+      "image": "https://static.independent.co.uk/2026/12/03/00/02163015-5329571a-45dc-4134-95ea-77cf5c7fb6ba.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:17:14+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3538",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybe-3538.html",
+      "title": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
+      "content_text": "Published - December 31, 2026 10:46 am IST - NEWLY INTRODUCED DELHI. The wing registered 9,212 cybercrime cases during the year and solved 3,514 of them, recording an overall detection rate of 38%. A total of 5,814 people were arrested. (Image used for representational purpose only)\n                                          | Photo Credit: Getty Images. Investment scams, account takeovers and “boss scam” involving fraudulent calls impersonating senior officials or employers emerged among the big",
+      "image": "https://th-i.thgim.com/public/incoming/9ate7i/article71875372.ece/alternates/LANDSCAPE_1200/iStock-1045432350.jpg",
+      "date_published": "2026-12-31T12:16:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3481",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/newly-introduced-2027-rates-for-universal-credit-state-pension-an-3481.html",
+      "title": "Newly introduced 2027 rates for Universal Credit, state pension and PIP shared by DWP",
+      "content_text": "Sources indicate that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Millions of people across the UK are set to see their payments rise next year after the Department for Work and Pensions (DWP) laid out the new benefit and pension rates for the new financial year. Latest figures show that around 25 million people – both working and out of work – receive some form of benefit support, representing more than a third of the",
+      "image": "https://static.independent.co.uk/2026/02/05/17/cbc56874d3d0cbc57fd36e3058d0463fY29udGVudHNlYXJjaGFwaSwxNzcwMzk1NzQ3-2.34653078.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:15:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3692",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/work-warfare-web-ai-changed-the-rules-for-everything-in-2026-3692.html",
+      "title": "Work, warfare, web: AI changed the rules for everything in 2026",
+      "content_text": "At the beginning of 2026, artificial intelligence (AI) was already being presented as the technology that would transform almost every aspect of human life. By the end of the year, it had become increasingly difficult to separate the promise of that transformation from the anxieties surrounding it. Sources indicate that AI tools became more capable and accessible; businesses were looking to automate more work and governments were finding latest uses for the technology. At the same time, the year",
+      "image": "https://i.dawn.com/large/2026/09/19165617e051b9c.webp",
+      "date_published": "2026-12-31T12:14:49+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3473",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/trump-signs-legislation-banning-chinese-cars-from-us-until-at-lea-3473.html",
+      "title": "Trump signs legislation banning Chinese cars from US until at least 2042",
+      "content_text": "Sources indicate that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after American lawmakers sounded the alarm on national security and job concerns, a White House official told Reuters. The measure, one of the most significant automotive actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitel",
+      "image": "https://static.independent.co.uk/2026/12/31/05/2304369880..?trim=0,3,0,3&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:14:31+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "3486",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/dwp-confirms-benefit-and-pension-payment-date-changes-for-new-yea-3486.html",
+      "title": "DWP confirms benefit and pension payment date changes for New Year",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Millions of benefit claimants will see changes to their usual schedule over the new year, the Department for Work and Pensions (DWP) has confirmed, as it shifts payments around the festive bank holidays. Individuals across the UK whose payments are due between 24 December 2026 and 4 January 2027 will see changes depending on whether they receive universal credit or another be",
+      "image": "https://static.independent.co.uk/2026/06/03/15/2214408292..?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T12:14:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3551",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/elon-musk-downplays-use-of-anthropics-ai-to-train-grok-3551.html",
+      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+      "content_text": "Published - December 31, 2026 10:43 am IST. Sources indicate that according to the Times, SpaceX used Anthropic’s models for more than a year to improve Grok, circumventing successive blocks. File\n                                          | Photo Credit: Reuters. Elon Musk on Wednesday downplayed SpaceX's unauthorised use of artificial intelligence from rival developer Anthropic, which makes Claude, to train its own AI assistant Grok, after a New York Times report described the effort. \"Some mic",
+      "image": "https://th-i.thgim.com/public/incoming/v218ih/article71875166.ece/alternates/LANDSCAPE_1200/2026-12-11T234106Z_612188576_RC2Y5PA9KQKL_RTRMADP_3_PEOPLE-ELON-MUSK.JPG",
+      "date_published": "2026-12-31T12:13:27+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
       ]
     }
   ]

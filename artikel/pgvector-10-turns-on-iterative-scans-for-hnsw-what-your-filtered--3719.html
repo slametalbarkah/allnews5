@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now</title>
+    <meta name="description" content="According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the fi">
+    <meta name="keywords" content="pgvector, turns, iterative, scans, hnsw, filtered">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now">
+    <meta property="og:description" content="According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the fi">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdij5qk9agdy6ho3r030.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T12:40:09+07:00">
+    <meta name="pubdate" content="2026-12-31T12:30:08+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdij5qk9agdy6ho3r030.png"], "datePublished": "2026-12-31T12:30:08+07:00", "dateModified": "2026-12-31T12:40:09+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now", "item": "https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do no?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the filter is very selective or tied to distance. On 200,000 synthetic rows of 128 dimensions, with ef_search 40, LIMIT 10, the HNSW initiative forced "}}, {"@type": "Question", "name": "What are the key details about pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do no?", "acceptedAnswer": {"@type": "Answer", "text": "An HNSW scan collects ef_search candidates, and Postgres applies the WHERE clause afterwards. With iterative scans off, a filter that keeps a share s of the rows leaves about ef_search x s of them, as ji_ai's post also works out. At the default of 40 and 1% selectivity, that is 0.4 rows on average."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T12:30:08+07:00">
+    <meta property="article:modified_time" content="2026-12-31T12:40:09+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now">
+    <meta name="twitter:description" content="According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the fi">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdij5qk9agdy6ho3r030.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T12:30:08+07:00">31 Dec 2026, 12:30 (15 mins ago)</time> &bull; ⏱️ 6 min read (1262 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now%20https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now&url=https://slametalbarkah.github.io/allnews5/artikel/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the filter is very selective or tied to distance.</li><li style='margin-bottom:6px;'>An HNSW scan collects ef_search candidates, and Postgres applies the WHERE clause afterwards.</li><li style='margin-bottom:6px;'>The 1.0.0 changelog enables iterative scans for HNSW, and the source sets the mode to strict_order.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3719"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3719"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3719"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgdij5qk9agdy6ho3r030.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3719">According to recent reports, pgvector 1.0 turns on iterative scans for HNSW by default, so a filtered query on that index now fills its LIMIT unless the filter is very selective or tied to distance. On 200,000 synthetic rows of 128 dimensions, with ef_search 40, LIMIT 10, the HNSW initiative forced and a filter unrelated to distance, every query returned 10 rows down to 0.2% selectivity. Recall and cost need their own check. At 0.5%, recall was 0.643 on clustered data (0.870 with no filter) and 0.994 on unclustered data (0.975 with no filter).</p>
+<p>An HNSW scan collects ef_search candidates, and Postgres applies the WHERE clause afterwards. With iterative scans off, a filter that keeps a share s of the rows leaves about ef_search x s of them, as ji_ai's post also works out. At the default of 40 and 1% selectivity, that is 0.4 rows on average.</p>
+<p>The 1.0.0 changelog enables iterative scans for HNSW, and the source sets the mode to strict_order.</p>
+<p>The logic is in hnswscan.c. The first pass searches layer 0 and keeps the rejected candidates in a heap. When the batch is used up, the scan takes up to ef_search of the nearest rejected candidates as fresh entry points and searches again, with the same visited set.</p>
+<p>It checks two limits, and only when a batch runs out:.</p>
+<p>Recent findings suggest that reaching a limit ends exploration, not output. The scan still hands back the candidates left in the heap, nearest first.</p>
+<p>In a recent development, in strict_order, a candidate closer than the last one the index scan handed to the executor is skipped, even if the filter rejected that last one. This keeps the output sorted and loses the row. The skip happens before the filter, so "Rows Removed by Filter" doesn't count it.</p>
+<p>I ran PostgreSQL 19.0 and pgvector 1.0.0 in a container with 4 CPUs and 2 GB on a laptop, with default HNSW build options and L2 distance. shared_buffers was 512 MB, parallel query and JIT were off, and work_mem and random_page_cost were at their defaults. Both datasets have the same shape:.</p>
+<p>Sources indicate that the filter column u is a random permutation with a B-tree on it, so u &lt; 1000 matches exactly 1,000 rows. "Exact search" means ORDER BY distance + 0, which the vector index can't serve. At 10% selectivity and below it ran as a bitmap scan on u.</p>
+<p>According to recent reports, this table has the HNSW plan forced and covers 100 held-out queries. "Off" is the mode switched off on 1.0.0, not a run of 0.8. A short result has fewer than 10 rows. Paired values are clustered / unclustered throughout.</p>
+<p>These queries share the same matching rows. With separate rows for each query, 46 and 56 results were short at 0.05%, so don't read the difference between the datasets as real. Unforced, the planner chose exact search at 0.3% and below, and every result was full.</p>
+<p>If the scan visits T tuples before it stops, an independent filter should leave about s x T matches. pgvector's own test uses this scaling, and ji_ai worked out the 0.05% case. With separate matching rows and LIMIT 100, my counts agreed to within about 11%.</p>
+<p>To find T, I used a filter that matches nothing, so the scan runs until a limit stops it. "Rows Removed by Filter" in relaxed mode then approximates the tuples visited. These are means over 20 queries.</p>
+<p>According to recent reports, in 2024 Andrew Kane proposed 20,000 as clearer than no limit, and noted that it was "right around where search will end with the default work_mem". Omkar Palika's benchmark found the same interaction in recall, on pgvector 0.8.6.</p>
+<p>According to recent reports, raising both limits fourfold filled every result at 0.05% selectivity, and recall rose from 0.446 to 0.774 (clustered) and from 0.731 to 0.998 (unclustered). It took about 112,000 buffer accesses per query, against 103 for exact search.</p>
+<p>Recall here is the share of the true top 10 that came back, with HNSW forced.</p>
+<p id="sec-mid-3719">With LIMIT 100 at 1% selectivity every query returned 100 rows, but strict recall was only 0.527 (clustered) and 0.930 (unclustered).</p>
+<p>For 9 of the 100 clustered queries, the unfiltered search found no true neighbour at all. At 1% selectivity those 9 averaged 0.011 recall with strict and 0.867 with relaxed. A likely cause, which I didn't trace, is a first batch from the wrong region, after which strict skips the closer rows. They don't explain the whole drop: at 0.5% the other 91 still averaged 0.691 with strict.</p>
+<p>Ahsan Farooq and Jaesol Shin also measured strict below relaxed at 1% selectivity on 1.0.0, on different data.</p>
+<p>Industry observers note that the HNSW cost function reads ef_search, m and the tuple count, but not the scan mode or the limits. Concern #1071 had already reported equal estimates across modes. I found zero difference over 1,100 query and filter pairs on each dataset.</p>
+<p>Sources indicate that this is what the planner chose with no proposal type forced. Costs are from the clustered data, and the unclustered choices were the same.</p>
+<p>Buffers are mean accesses per query and count repeat visits to a page. A clustered scan that ran to the limit averaged about 42,600, more than the 34,609 pages of the index and table together. The ratios therefore don't predict disk reads.</p>
+<p>Recent findings suggest that at 0.5% the default made 19.6 and 22.5 times the accesses of exact search, and 20.7 and 18.5 times those of the same scan with the mode off. By mean, exact search became cheaper between 3% and 2% on clustered data (between 2% and 1% by median) and between 5% and 3% on unclustered data. The planner switched later, with cached data and random_page_cost at 4. Amanbayev et al. report the same tendency to favour approximate index scans.</p>
+<p>Time agreed on direction. At 0.5% the default took 27 times as long as exact search on clustered data (range 25 to 29) and 38 times on unclustered (36 to 43). These are medians over 20 queries, then over 5 rounds, with a warm cache in the same container.</p>
+<p>EXPLAIN (SETTINGS) prints hnsw.iterative_scan only when it differs from the default, so a blueprint from 1.0.0 doesn't show that strict mode is on.</p>
+<p>On the clustered data I also filtered by cluster, which matches about 0.5% of rows. An independent filter of that size returned 10.00 rows at 0.643 recall.</p>
+<p>Recent findings suggest that exact search averaged 974 and 988 buffers, yet the planner chose HNSW for both filters despite a B-tree on the cluster column. These short results needed no forced strategy.</p>
+<p>Palika's benchmark reported this failure earlier, on 0.8.6: with a correlated filter and a query far from the matching rows, the planner picked HNSW at 0.2% selectivity and got no rows. Lu et al. found throughput 89% lower with negatively than with positively correlated filters, at 1% selectivity on 5 million OpenAI embeddings and pgvector 0.8.0.</p>
+<p>I built partial HNSW indexes on the same predicates. The planner chose them unforced, and every query returned 10 rows.</p>
+<p>Each predicate needs its own index: 16 MB at 10% and about 1.6 MB at 1%, next to 159 MB for the full one.</p>
+<p>For step 4, put in your own table, filter and query vector:.</p>
+<p>Then run both without explain. The share of the exact ids that the first query also returns is its recall.</p>
+<p id="sec-end-3719">According to recent reports, first published on my site. Written by human with assistance from AI tools.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="a-rio-de-janeiro-school-turns-trauma-into-hope-winning-a-worlds-b-2894.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award</a></li><li><a href="lizzie-cundy-58-turns-heads-in-a-daring-cut-out-swimsuit-as-she-m-2532.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Lizzie Cundy, 58, turns heads in a daring cut-out swimsuit as she mingles with the A-list in Barbados</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/shaharuksrc/pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered-queries-do-now-2pd" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="ukraine-russia-war-latest-new-year-ceasefire-begins-after-deadly--3470.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3470. Ukraine-Russia war latest: New Year ceasefire begins af</a></div>
+        <div><a href="a-two-tenant-replay-script-for-catching-idor-and-broken-function--3720.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3720. A two-tenant replay script for catching IDOR and broken &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-now-weve-heard-everything-tech-firms-including-openai-3709.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3709. Tech Report: Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes
+        </a>
+        
+        <a href="save-major-on-fitbits-right-now-including-a-lowest-ever-price-on--3705.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3705. Save major on Fitbits right now, including a lowest-ever price on this year’s trending Google Fitbit Air
+        </a>
+        
+        <a href="this-dad-of-three-who-lost-account-manager-job-now-hosts-s100-din-3653.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3653. This dad of three who lost account manager job now hosts S$100 dinners serving Palestinian food in HDB flat
+        </a>
+        
+        <a href="tech-report-i-fought-to-legalise-medicinal-cannabis-to-save-my-so-3535.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3535. Tech Report: 'I fought to legalise medicinal cannabis to save my son Billy. But now private clinics have made it a Wild West putting lives in danger': FRANCES HARDY interviews the campaigning mum whose courage changed th
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="us-authorities-failed-to-meaningfully-probe-epsteins-crimes-at-ne-3767.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3767. US authorities failed to meaningfully probe Epstein&#x27;s crimes at Newly introduced Mexico ranch: Report</a></li><li style="margin-bottom:5px;"><a href="industry-news-trump-cabinet-officials-gather-to-discuss-next-step-3768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3768. Industry News: Trump, cabinet officials gather to discuss next steps on Iran: Report</a></li><li style="margin-bottom:5px;"><a href="us-intelligence-has-not-found-that-cuba-is-developing-missiles-ci-3573.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3573. US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</a></li><li style="margin-bottom:5px;"><a href="hawks-heartfelt-promise-to-keep-watch-over-impeys-wife-and-young--3500.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3500. Hawks’ heartfelt promise to keep watch over Impey’s wife and young son</a></li><li style="margin-bottom:5px;"><a href="file-descriptors-with-strings-attached-3730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3730. File Descriptors with Strings Attached</a></li><li style="margin-bottom:5px;"><a href="9-sector-high-tech-energy-and-infrastructure-portfolio-unit-econo-3714.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3714. 9-sector high-tech, energy and infrastructure portfolio unit economics in JS: 60-month CAPEX, DSCR and d-star</a></li><li style="margin-bottom:5px;"><a href="breaking-retrying-a-chat-completions-request-without-duplicating--3715.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3715. Breaking: Retrying a chat completions request without duplicating side effects</a></li><li style="margin-bottom:5px;"><a href="ukraine-russia-war-latest-new-year-ceasefire-begins-after-deadly--3470.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3470. Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap</a></li><li style="margin-bottom:5px;"><a href="pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3719. pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now</a></li><li style="margin-bottom:5px;"><a href="a-two-tenant-replay-script-for-catching-idor-and-broken-function--3720.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3720. A two-tenant replay script for catching IDOR and broken function auth in your API</a></li><li style="margin-bottom:5px;"><a href="breaking-postmortem-example-one-service-took-down-the-whole-serve-3726.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3726. Breaking: Postmortem example: one service took down the whole server</a></li><li style="margin-bottom:5px;"><a href="a-pre-launch-checklist-for-small-web-apps-3724.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3724. A Pre-Launch Checklist for Small Web Apps</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

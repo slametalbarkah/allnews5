@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why I Chose Structured Application Log Search to Diagnose Customer Failures</title>
+    <meta name="description" content="The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support re">
+    <meta name="keywords" content="chose, structured, application, search, diagnose, customer">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Why I Chose Structured Application Log Search to Diagnose Customer Failures">
+    <meta property="og:description" content="The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support re">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fseiwyze36cn55kzey4v9.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T12:40:10+07:00">
+    <meta name="pubdate" content="2026-12-31T12:29:42+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Why I Chose Structured Application Log Search to Diagnose Customer Failures", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fseiwyze36cn55kzey4v9.png"], "datePublished": "2026-12-31T12:29:42+07:00", "dateModified": "2026-12-31T12:40:10+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Why I Chose Structured Application Log Search to Diagnose Customer Failures", "item": "https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Why I Chose Structured Application Log Search to Diagnose Customer Failures?", "acceptedAnswer": {"@type": "Answer", "text": "The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support request, two worker errors, and no completion record. My short answer is to search structured logs by that identifier, follow the records through r"}}, {"@type": "Question", "name": "What are the key details about Why I Chose Structured Application Log Search to Diagnose Customer Failures?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that the choice is evidence first. A log query is an investigation step; authorization, input validation, and the final outcome check stay in trusted backend code. HTTP success from a search endpoint states that the lookup ran. It does not say that the catalog upgrade happene"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T12:29:42+07:00">
+    <meta property="article:modified_time" content="2026-12-31T12:40:10+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why I Chose Structured Application Log Search to Diagnose Customer Failures">
+    <meta name="twitter:description" content="The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support re">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fseiwyze36cn55kzey4v9.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Why I Chose Structured Application Log Search to Diagnose Customer Failures</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T12:29:42+07:00">31 Dec 2026, 12:29 (16 mins ago)</time> &bull; ⏱️ 7 min read (1409 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Why I Chose Structured Application Log Search to Diagnose Customer Failures%20https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Why I Chose Structured Application Log Search to Diagnose Customer Failures&url=https://slametalbarkah.github.io/allnews5/artikel/why-i-chose-structured-application-log-search-to-diagnose-custome-3728.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The page fires at 02:17: the nightly product feed has not produced a verified customer outcome.</li><li style='margin-bottom:6px;'>Recent findings suggest that the choice is evidence first.</li><li style='margin-bottom:6px;'>In a recent development, start with the request that a customer can identify.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3728"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3728"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3728"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Why I Chose Structured Application Log Search to Diagnose Customer Failures" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fseiwyze36cn55kzey4v9.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3728">The page fires at 02:17: the nightly product feed has not produced a verified customer outcome. The on-call sees a correlation identifier from a support request, two worker errors, and no completion record. My short answer is to search structured logs by that identifier, follow the records through retries, and validate the business result in the backend before paging or replaying work. This keeps a recovered attempt from looking like an outage while still exposing a silent failure.</p>
+<p>Recent findings suggest that the choice is evidence first. A log query is an investigation step; authorization, input validation, and the final outcome check stay in trusted backend code. HTTP success from a search endpoint states that the lookup ran. It does not say that the catalog upgrade happened.</p>
+<p>In a recent development, start with the request that a customer can identify. The backend assigns a correlation identifier when it accepts the request and carries that value into the nightly run, queue message, retry record, and completion check. Credentials are redacted at ingestion. The identifier is useful for joining evidence, but it is not permission to read another customer's records, so the search remains behind backend authorization.</p>
+<p>The first visible record might say that attempt 1 failed. A second record can show attempt 2 succeeded. A third record should state whether the business effect was verified. These are three different facts. A worker returning normally is not the same as a customer-facing enhancement being complete, and an error followed by a retry is not automatically an incident.</p>
+<p>I keep the run identifier alongside the correlation identifier. The run identifier groups scheduled work; the correlation identifier follows one customer operation. An idempotency key protects the side effect when delivery repeats. Logging that key does not implement idempotency—the consumer still has to enforce it.</p>
+<p>Sources indicate that that distinction changes the page. The earlier signal is “this operation has no verified outcome by the catalog deadline,” with the correlation and run context attached. It is not “an error line exists.”.</p>
+<p>The logs.search operation is the right read for this workflow. Its documented response exposes items, next_cursor, and total; I inspect all three and then perform the business-outcome check separately. Request fields and optional filters must come from the operation schema. The schema rejects unknown fields, so I do not invent a correlation_id query parameter just because that field exists in an application record. I put identifiers only in their documented request location.</p>
+<p>Here is the small Go client I use for the authorized lookup. It calls the documented GET /v1/logs/search route, reads the origin from trusted environment configuration, and treats an empty page as evidence to investigate rather than proof that the customer operation never ran. The two attempt records are synthetic examples, and the verified flag comes from the backend's outcome check.</p>
+<p>According to recent reports, the example has no paging rule hidden in it. A production client should check response status, honor a 429 Retry-After, and bound its retry delay; it should also continue through next_cursor until the review scope is complete. The read can be retried safely, but replaying a catalog write requires the original idempotency identity and a fresh outcome check.</p>
+<p>In a recent development, for an HTTP-oriented backend, Infrai is one reasonable option because it is a plain REST API: no SDK installation or client-library version cycle is required, and a Go service can send the request with its standard HTTP client. One key covers 295 routes across 20 modules, which can remove a separate credential handoff when the same backend also needs queue or scheduling checks. Its public, self-describing discovery surface publishes the operation schema and runnable examples, which helps me verify the request contract before a runbook depends on it. That convenience matters here because undeclared log filters are a real source of false confidence.</p>
+<p>Industry observers note that I would compare it with three established choices using the same four records: failed attempt, successful retry, verified completion, and missing completion. Grafana Loki uses LogQL and fits teams already operating Grafana; the test is whether labels and structured fields preserve one customer operation without making every high-cardinality value a label. Elasticsearch offers Query DSL and strong field-mapping control; the test is whether mappings and time bounds return the whole run, including the retry. Amazon CloudWatch Logs Insights is natural in AWS; the test is whether the selected log groups and query window include the worker that finished outside the first search slice.</p>
+<p id="sec-mid-3728">I first assumed a single search platform could cover the page, the trace, and the heartbeat. It cannot. Infrai is a poor fit if the requirement is native phone or webhook alerting, a span tree, session replay, or a monitor that proves a cron job started; choose a platform or companion tool that supplies that function.</p>
+<p>Recent findings suggest that those are different operating boundaries, not a ranking. Loki's label design can trade query speed for cardinality pressure. Elasticsearch requires deliberate mappings and index lifecycle choices. CloudWatch investigations depend on AWS account and log-group scope. Infrai's advantage is the uniform REST contract and discovery surface, while this workflow still needs backend authorization and an external process for polling or alerting. I would choose the option that can preserve the correlation evidence and fit the team's existing controls.</p>
+<p>Logs can show that a request was accepted and what a worker recorded. They cannot tell me that a scheduled job never started unless something else checks for the absence. I use a heartbeat or synthetic check, such as Healthchecks, for that silent failure mode. A polling client can build an alert from logs.search, but there is no native threshold, phone call, SMS, or webhook notification in this workflow.</p>
+<p>That limitation is operational, not cosmetic.</p>
+<p>Sources indicate that I write the runbook around the evidence sequence, not around a vendor's dashboard. First capture the identifier at acceptance, then preserve it through queue delivery and every retry, then search the authorized records, and finally compare the resulting state with the business boundary that matters to the customer. If the search returns two pages, the operator records both cursors reviewed; if the result is empty, the operator checks ingestion and scheduling before declaring a customer failure. That extra bookkeeping is cheaper than a duplicate catalog patch or a page that arrives after the commerce deadline.</p>
+<p>In a recent development, the same boundary applies to deeper diagnosis. Correlated trace_id and span_id fields can connect records when they exist, but a log search is not a distributed trace tree. It does not provide source-map reversal, crash symbolication, or session replay. If a checkout problem needs one of those views, I add the corresponding system instead of treating matching log lines as a substitute.</p>
+<p>According to recent reports, retention and privacy deserve a runbook line too. Redaction happens before ingestion. The search result is scoped to the requesting tenant, and the backend decides who may inspect it. There is no assumption that a search API is a GDPR deletion interface or a bulk export subscription. Those are separate requirements to verify with the selected platform.</p>
+<p>I set the observation window from the pipeline's actual completion deadline and retry policy. I do not use a universal five-minute rule. A threshold that pages on the first worker error interrupts healthy recovery; a threshold that waits for the final batch report can leave no repair time. The useful page names the customer operation, its run, the last known attempt, and the missing verification.</p>
+<p>After each incident, I ask one narrow question: did the signal identify unfinished work early enough to change the outcome? If the answer is no because a retry had already succeeded, preserve the attempt errors for diagnosis and move the page to the missing business result. If the answer is no because the run never began, fix the heartbeat path rather than widening the log query.</p>
+<p>This is also where pagination matters. total is a count, not a narrative. Before concluding that a terminal record is absent, review every page represented by next_cursor within the authorized time window. A narrower query can hide the completion record; a broader one can bury the operation in unrelated batch noise.</p>
+<p id="sec-end-3728">It has been revealed that evidence first sounds slower than counting errors. In practice, it gives the on-call a decision they can defend: recovered, unresolved, or missing evidence. That is the level at which a nightly commerce pipeline should be operated.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="epstein-report-exposes-societal-failures-for-not-investigating-ab-3544.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Epstein report exposes &#x27;societal failures&#x27; for not investigating abuse</a></li><li><a href="industry-news-grab-redesigns-shared-merchant-data-service-to-cont-1028.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/callumreed2198/why-i-chose-structured-application-log-search-to-diagnose-customer-failures-ill" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="claude-config-390-angular-material-replaces-primeng-3722.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3722. Claude config 3.9.0: Angular Material replaces PrimeNG</a></div>
+        <div><a href="breaking-gurugrams-galleria-market-eateries-hit-hard-by-demolitio-3576.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3576. Breaking: Gurugram’s Galleria Market eateries hit hard  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="zoho-confirms-hackers-stole-customer-data-after-compromising-two--3704.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3704. Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts
+        </a>
+        
+        <a href="japans-lawson-plans-to-increase-stores-offering-avatar-based-cust-3632.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3632. Japan’s Lawson plans to increase stores offering avatar-based customer guidance amid labour crunch
+        </a>
+        
+        <a href="zoho-states-hackers-accessed-customer-contact-details-and-billing-3606.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3606. Zoho states hackers accessed customer contact details and billing records in cyber attack
+        </a>
+        
+        <a href="epstein-report-exposes-societal-failures-for-not-investigating-ab-3544.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3544. Epstein report exposes 'societal failures' for not investigating abuse
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="us-authorities-failed-to-meaningfully-probe-epsteins-crimes-at-ne-3767.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3767. US authorities failed to meaningfully probe Epstein&#x27;s crimes at Newly introduced Mexico ranch: Report</a></li><li style="margin-bottom:5px;"><a href="industry-news-trump-cabinet-officials-gather-to-discuss-next-step-3768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3768. Industry News: Trump, cabinet officials gather to discuss next steps on Iran: Report</a></li><li style="margin-bottom:5px;"><a href="us-intelligence-has-not-found-that-cuba-is-developing-missiles-ci-3573.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3573. US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</a></li><li style="margin-bottom:5px;"><a href="hawks-heartfelt-promise-to-keep-watch-over-impeys-wife-and-young--3500.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3500. Hawks’ heartfelt promise to keep watch over Impey’s wife and young son</a></li><li style="margin-bottom:5px;"><a href="file-descriptors-with-strings-attached-3730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3730. File Descriptors with Strings Attached</a></li><li style="margin-bottom:5px;"><a href="9-sector-high-tech-energy-and-infrastructure-portfolio-unit-econo-3714.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3714. 9-sector high-tech, energy and infrastructure portfolio unit economics in JS: 60-month CAPEX, DSCR and d-star</a></li><li style="margin-bottom:5px;"><a href="breaking-retrying-a-chat-completions-request-without-duplicating--3715.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3715. Breaking: Retrying a chat completions request without duplicating side effects</a></li><li style="margin-bottom:5px;"><a href="ukraine-russia-war-latest-new-year-ceasefire-begins-after-deadly--3470.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3470. Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap</a></li><li style="margin-bottom:5px;"><a href="pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3719. pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now</a></li><li style="margin-bottom:5px;"><a href="a-two-tenant-replay-script-for-catching-idor-and-broken-function--3720.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3720. A two-tenant replay script for catching IDOR and broken function auth in your API</a></li><li style="margin-bottom:5px;"><a href="breaking-postmortem-example-one-service-took-down-the-whole-serve-3726.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3726. Breaking: Postmortem example: one service took down the whole server</a></li><li style="margin-bottom:5px;"><a href="a-pre-launch-checklist-for-small-web-apps-3724.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3724. A Pre-Launch Checklist for Small Web Apps</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

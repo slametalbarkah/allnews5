@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)</title>
+    <meta name="description" content="Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, th">
+    <meta name="keywords" content="tech, testing, microservices, laravel, contracts, async">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)">
+    <meta property="og:description" content="Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, th">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26y3nd3hznqrxk5y4u9o.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T12:40:10+07:00">
+    <meta name="pubdate" content="2026-12-31T12:30:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E y", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26y3nd3hznqrxk5y4u9o.png"], "datePublished": "2026-12-31T12:30:00+07:00", "dateModified": "2026-12-31T12:40:10+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E y", "item": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Testing microservices in Laravel: contracts, async messages and fai?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, the class from post 02 of this series. Its tests are green. One of them fakes the response like this:."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Testing microservices in Laravel: contracts, async messages and fai?", "acceptedAnswer": {"@type": "Answer", "text": "One sprint, the invoice team renames page_count to pages. Their tests are green too. Billing's tests stay green, because the fake still returns page_count. In production, (int) $response->json('document.page_count') quietly becomes 0, and every invoice says it has zero pages."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T12:30:00+07:00">
+    <meta property="article:modified_time" content="2026-12-31T12:40:10+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)">
+    <meta name="twitter:description" content="Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, th">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26y3nd3hznqrxk5y4u9o.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T12:30:00+07:00">31 Dec 2026, 12:30 (15 mins ago)</time> &bull; ⏱️ 12 min read (2404 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)%20https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)&url=https://slametalbarkah.github.io/allnews5/artikel/tech-report-testing-microservices-in-laravel-contracts-async-mess-3723.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that picture this (a composite, not one team's story).</li><li style='margin-bottom:6px;'>One sprint, the invoice team renames page_count to pages.</li><li style='margin-bottom:6px;'>The fake just stopped being true, and nothing checked it.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3723"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3723"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3723"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Testing microservices in Laravel: contracts, async messages and failure cases (and how much E2E you really need)" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F26y3nd3hznqrxk5y4u9o.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3723">Industry observers note that picture this (a composite, not one team's story). The Billing module calls the invoice service through HttpInvoiceRenderer, the class from post 02 of this series. Its tests are green. One of them fakes the response like this:.</p>
+<p>One sprint, the invoice team renames page_count to pages. Their tests are green too. Billing's tests stay green, because the fake still returns page_count. In production, (int) $response-&gt;json('document.page_count') quietly becomes 0, and every invoice says it has zero pages.</p>
+<p>Nobody lied. The fake just stopped being true, and nothing checked it.</p>
+<p>Recent findings suggest that your Http::fake is a contract nobody checks. This post is about checking it, plus the two things that break most often between services: async messages that arrive twice, and calls that fail or hang. At the end: how much end-to-end testing you actually need.</p>
+<p>It has been revealed that A note on honesty: the SaaS I'm building is a modular monolith, so most of this is how I'd set it up across services, based on the sources at the end. I haven't used Pact, Spectator or Toxiproxy on a real project. The Pact and Toxiproxy parts are what the docs say; the Spectator example was run in a small test project. (Snippets are trimmed; obvious imports are omitted.).</p>
+<p>Three sources come up in every discussion, and they agree more than the diagrams suggest.</p>
+<p>Industry observers note that toby Clemson's infodeck (2014) starts from one point: once you split into services, you add network boundaries, so test strategies built for an in-process monolith need rethinking. He names five test types: unit (sociable or solitary), integration, component, contract and end-to-end. Integration tests check the paths to other systems and should be few, because they can fail for reasons outside your service. Component tests run one whole service in isolation with doubles for its collaborators, which makes failure scenarios repeatable.</p>
+<p>Sources indicate that ham Vocke's "Practical Test Pyramid" (2018): many fast unit tests, fewer coarse ones, very few end-to-end. "The more high-level you get the fewer tests you should have." His integration test is narrow: one integration point at a time (the database, a separate service), everything else doubled.</p>
+<p>According to recent reports, spotify's "testing honeycomb" (André Schaffer, 2018): most tests should be integration tests, few should be "implementation detail tests", and ideally none should be "integrated tests", meaning tests that pass or fail depending on another system being correct. Their warning signs: you spin up other services locally to test, or your change breaks another team's tests.</p>
+<p>My reading: the pyramid and the honeycomb argue less than it looks, because the word "integration" means different things. Spotify's integration test is close to Clemson's component test: the whole service, with its collaborators doubled. Vocke's is one dependency at a time. All three avoid broad tests that need other live services. All three also depend on one thing: the doubles must be honest.</p>
+<p>Martin Fowler's ContractTest note is the cleanest definition I know: a contract test checks that your test doubles still behave like the real service, and the format matters more than the exact data. They follow the rhythm of the other service's changes ("Often running just once a day is plenty"), and a failure should trigger work with the other team, not necessarily a red build.</p>
+<p>Recent findings suggest that ian Robinson (2006) adds the words for who owns what. A provider contract is what the provider promises (one, authoritative). A consumer contract is what one consumer actually uses (incomplete, and there are several). A consumer-driven contract is a provider contract built from the union of its consumers' expectations. He's honest about the limit: "a breaking change is still a breaking change". Contracts make breaks visible; they don't remove coupling.</p>
+<p>In Laravel, a consumer contract can be as plain as a JSON file.</p>
+<p>Step 1: put the fake's body in a fixture. tests/Contracts/invoices/render.201.json:.</p>
+<p>Step 2: the consumer test reads the fixture, and checks what it sends.</p>
+<p>According to recent reports, http::preventStrayRequests() matters more than it looks: without it, a URL that no fake matches is actually sent. With it, the test throws instead. (In the test run for post 02, that StrayRequestException was not swallowed by the renderer's catch, so a missing fake fails the test loudly.).</p>
+<p>The second test needs one change to post 02's anti-corruption layer. Those (string) and (int) casts are exactly what turned the renamed field into a silent 0. Robinson borrows the robustness principle: validate "just enough". My reading: only the fields you use, but those strictly. (So a "2" string now fails too. That's the point.).</p>
+<p>Now the fixture is the consumer's contract, written down. But it's still only checked against itself. Someone on the provider side has to look at it.</p>
+<p>In post 04 I argued that for most Laravel teams, REST with an OpenAPI file kept next to the code is enough. The cheapest provider check is to make the provider's own feature tests fail when the code drifts from that file.</p>
+<p>hotmeteor/spectator does this for Laravel tests. Its current release is v3.0.4 (August 2026), it needs PHP 8.3 or newer, and its constraint is laravel/framework &gt;=12.0, which allows Laravel 13 (the constraint, not a tested-compatibility statement). It reads OpenAPI 3.x files. A cut-down invoices.v1.yml:.</p>
+<p>The test in the invoice service. Spectator finds the file through spectator.sources.local.base_path in its config (the SPEC_PATH environment variable), and it only validates routes in the middleware groups listed in spectator.middleware_groups (default: api). So the route lives in routes/api.php, registered without the /api prefix (apiPrefix: '' in bootstrap/app.php). In the test run, the same test on a route in routes/web.php stayed green even with page_count renamed. Auth is left out here:.</p>
+<p>According to recent reports, rename page_count in the controller and this test fails. Good. But rename it in the controller and in the YAML, in the same pull request, and it passes. The spec is the provider's contract, and the provider is allowed to change it. Spec validation tells the provider "you match what you promised". It doesn't tell them "Billing reads page_count". (If you'd rather validate PSR-7 messages yourself, league/openapi-psr7-validator, latest 0.24, is the lower-level option.).</p>
+<p>So I'd add the consumer's expectations to the provider's build. Clemson's version: each consuming team writes a suite that checks only the parts of the provider it uses, run in the provider's pipeline. Without any tooling, that's a copy of the consumer's fixture plus one test in the provider repo:.</p>
+<p>Sources indicate that the list of fields is the fields Billing reads. The types come from Billing's own fixture. Name the file after the consumer (tests/Contracts/BillingExpectationsTest.php). When it goes red, the provider knows exactly whom to talk to before merging.</p>
+<p>In a recent development, pact automates that last step. From the Pact docs: the consumer test describes each interaction (the request, plus only the response parts it needs) and runs it against a Pact mock server, which writes a pact file. The provider replays each request against the real service and passes if each response contains at least the expected data. The two sides are never run together. With a Pact Broker, can-i-deploy asks whether this version has been verified against the versions already in the target environment:.</p>
+<p id="sec-mid-3723">For PHP, pact-foundation/pact-php 10.3.0 (November 2026) is the latest stable release. It requires PHP ^8.1 and the ffi extension enabled, plus libgcc on Alpine. Version 11 is in alpha. The Laravel provider package linked from its docs, tienvx/laravel-pact-provider, only allows Laravel 10 and 11 (v0.2.0, April 2024), so it won't install on Laravel 13.</p>
+<p>Sources indicate that it fits when your organisation owns both sides and several consumers depend on one provider. It doesn't, per the Pact docs, for public APIs (you don't know the consumers), pass-through APIs like a BFF, performance or behaviour testing (it checks format and content), or partners who won't run it. For one small team with two services, the fixture plus the provider test above is most of the value for a fraction of the setup.</p>
+<p>Once a call moves to a queue (the fix for our A → B → C chain), you need two different tests.</p>
+<p>The send. Laravel's fakes stop jobs and listeners from running and record them instead:.</p>
+<p>Recent findings suggest that bus::fake() does the same for chains and batches (Bus::assertChained, Bus::assertBatched), and Event::fake() for events. One trap from the docs: call Event::fake() after factories that rely on model events. All of this proves you sent something. It claims nothing about whether the receiver survives it.</p>
+<p>The duplicate. Most brokers deliver at least once. The AWS SQS docs say a message copy can be delivered again and tell you to "design your applications to be idempotent". Chris Richardson's Idempotent Consumer pattern: record each processed message ID in the same database transaction as the business change, with a primary key that makes the second insert fail.</p>
+<p>The test that matters, as the Laravel docs suggest for jobs, calls handle() directly. Twice:.</p>
+<p>In a recent development, (The test file uses RefreshDatabase; the orders table here is just an id and a paid_minor integer.) messageId must be the producer's message ID carried in the payload, not the queue's job ID: a re-published message gets a newly introduced job ID and would slip past the table. One MySQL trap, in the test run: insertOrIgnore is INSERT IGNORE, so a message_id longer than the column was silently truncated, and two different long IDs collided as a "duplicate". Size the column for your broker's IDs, or store a hash of the producer's message ID.</p>
+<p>Handle twice, one effect. In payment callbacks we handled on an e-commerce platform, the same idea took other shapes: database transactions, a row lock, a version column checked in the PATCH, statuses that only move forward, and side effects dispatched after commit. Whatever the guard, the test has the same shape: replay the same input and count the effects.</p>
+<p>According to recent reports, two notes. The event is dispatched after the commit, so a crash in between loses it; the outbox pattern fixes that, later in this series. And my reading of the Laravel queue docs: ShouldBeUnique is not idempotency. It stops a second dispatch while the first job is still queued or running. It does nothing when the broker delivers the same message again after the first run finished. Related trap from the docs: a job's timeout must be shorter than retry_after, or the job "may be re-attempted before it has actually finished".</p>
+<p>For the message's shape, Pact has "message pacts", which per the docs ignore the queue technology and check only content. The fixture idea works without it: a JSON sample of the message in the consumer's tests.</p>
+<p>We once traced request timeouts through a chain: service A called B, B called C, and C was slow. A test that makes C slow is the cheapest place to start, because Laravel's HTTP fakes can fail on demand. These go in the same test file as the contract tests, so Sleep::fake() and preventStrayRequests() from beforeEach apply.</p>
+<p>In a recent development, fail once, then succeed. Post 02's client retries connection failures once, with a 200 ms pause:.</p>
+<p>Industry observers note that pushFailedConnection() is in the framework source for ResponseSequence, though the docs page doesn't show it. Sleep::fake() skips the real pause; the docs say Laravel uses Sleep internally, naming the retry helper, and in the test run the HTTP client's retry pause went through it too.</p>
+<p>Industry observers note that the service is down. A timeout surfaces as a ConnectionException in Laravel's HTTP client. A fake shouldn't really wait 5 seconds, so failedConnection() is the honest stand-in:.</p>
+<p>Recent findings suggest that A 503 is a decision. The when callback in post 02 retries only connection problems, so a 503 fails at once:.</p>
+<p>Industry observers note that the assertSentCount(1) line is the one that matters: if the 503 were retried, the empty 201 that follows would still make render() throw. You might decide a 503 deserves a retry. Fine: change the callback, and this test is where that decision is written down.</p>
+<p>It has been revealed that edge values in the contract. In post 05 of this series (on LinkedIn), loyalty points came out wrong because a loyalty-points provider handled money with 2 decimals and the platform used 3. An integer type alone wouldn't have caught that: 150000 is a valid integer at either scale. The scale has to be written in the contract (for example in the field's description: minor units of currency), and both sides should test one known value end to end. What the type does stop is fractions and strings sneaking in, so I'd add one provider test that sends the values the spec forbids (with 'total_minor' =&gt; ['required', 'integer', 'min:0'] in the provider's validation):.</p>
+<p>In the test run, Laravel's integer rule still accepted "150000" and 1500.0, which the spec's type: integer doesn't allow. Validation rules and the spec are two checks; keep both.</p>
+<p>Industry observers note that these fakes test your code's reaction to failure, not the network. For real latency and dropped connections in CI, Shopify's Toxiproxy is a TCP proxy you control over an HTTP API (port 8474). I haven't used it; that's its README.</p>
+<p>Fewer than you think, and more than zero.</p>
+<p>Industry observers note that fowler's BroadStackTest note says broad tests find bugs in the interactions between parts that component tests can't, and that they are slower and harder to maintain, which is why the pyramid says write fewer. Clemson lists the cost of more moving parts as "flakiness, excessive test runtime and additional cost of maintenance", and advises keeping end-to-end tests as few as possible, organised around user journeys, in environments built from code. Vocke calls them "notoriously flaky". The most quoted title in this debate is Mike Wacker's "Just Say No to More End-to-End Tests" (Google Testing Blog, April 2015).</p>
+<p>According to recent reports, I'm building a SaaS as a Laravel modular monolith: about 20 modules, one MySQL database and 4,000+ automated tests. They're AI-assisted, and new ones are written first and failing, then the code makes them pass. It's one deployable, so there's no network between modules to test yet. If I split one out, the fixture and the provider-side test above would come first, before any Pact setup.</p>
+<p>How I'd pick the contract test:.</p>
+<p id="sec-end-3723">Which fake in your suite hasn't been checked against the real service in months?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-choose-your-own-tax-rate-study-reveals-how-family-tru-3508.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Choose your own tax rate: Study reveals how family trusts are really used</a></li><li><a href="tech-report-tesla-still-doesnt-know-how-much-compute-self-driving-1217.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Tesla still doesn’t know how much compute self-driving needs</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/osamafawzy/testing-microservices-in-laravel-contracts-async-messages-and-failure-cases-and-how-much-e2e-you-38ka" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="a-pre-launch-checklist-for-small-web-apps-3724.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3724. A Pre-Launch Checklist for Small Web Apps</a></div>
+        <div><a href="claude-config-390-angular-material-replaces-primeng-3722.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3722. Claude config 3.9.0: Angular Material replaces PrimeNG &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-choose-your-own-tax-rate-study-reveals-how-family-tru-3508.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3508. Tech Report: Choose your own tax rate: Study reveals how family trusts are really used
+        </a>
+        
+        <a href="tech-report-tesla-still-doesnt-know-how-much-compute-self-driving-1217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1217. Tech Report: Tesla still doesn’t know how much compute self-driving needs
+        </a>
+        
+        <a href="tech-report-bengals-vs-ravens-prediction-odds-time-nfl-thursday-n-3762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3762. Tech Report: Bengals vs. Ravens prediction, odds, time: NFL 'Thursday Night Football' picks from proven model
+        </a>
+        
+        <a href="tech-report-college-football-playoff-picks-predictions-against-th-3754.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3754. Tech Report: College Football Playoff picks: Predictions against the spread, odds, betting lines for quarterfinal games
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="us-authorities-failed-to-meaningfully-probe-epsteins-crimes-at-ne-3767.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3767. US authorities failed to meaningfully probe Epstein&#x27;s crimes at Newly introduced Mexico ranch: Report</a></li><li style="margin-bottom:5px;"><a href="industry-news-trump-cabinet-officials-gather-to-discuss-next-step-3768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3768. Industry News: Trump, cabinet officials gather to discuss next steps on Iran: Report</a></li><li style="margin-bottom:5px;"><a href="us-intelligence-has-not-found-that-cuba-is-developing-missiles-ci-3573.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3573. US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</a></li><li style="margin-bottom:5px;"><a href="hawks-heartfelt-promise-to-keep-watch-over-impeys-wife-and-young--3500.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3500. Hawks’ heartfelt promise to keep watch over Impey’s wife and young son</a></li><li style="margin-bottom:5px;"><a href="file-descriptors-with-strings-attached-3730.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3730. File Descriptors with Strings Attached</a></li><li style="margin-bottom:5px;"><a href="9-sector-high-tech-energy-and-infrastructure-portfolio-unit-econo-3714.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3714. 9-sector high-tech, energy and infrastructure portfolio unit economics in JS: 60-month CAPEX, DSCR and d-star</a></li><li style="margin-bottom:5px;"><a href="breaking-retrying-a-chat-completions-request-without-duplicating--3715.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3715. Breaking: Retrying a chat completions request without duplicating side effects</a></li><li style="margin-bottom:5px;"><a href="ukraine-russia-war-latest-new-year-ceasefire-begins-after-deadly--3470.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3470. Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap</a></li><li style="margin-bottom:5px;"><a href="pgvector-10-turns-on-iterative-scans-for-hnsw-what-your-filtered--3719.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3719. pgvector 1.0 turns on iterative scans for HNSW: what your filtered queries do now</a></li><li style="margin-bottom:5px;"><a href="a-two-tenant-replay-script-for-catching-idor-and-broken-function--3720.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3720. A two-tenant replay script for catching IDOR and broken function auth in your API</a></li><li style="margin-bottom:5px;"><a href="breaking-postmortem-example-one-service-took-down-the-whole-serve-3726.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3726. Breaking: Postmortem example: one service took down the whole server</a></li><li style="margin-bottom:5px;"><a href="a-pre-launch-checklist-for-small-web-apps-3724.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3724. A Pre-Launch Checklist for Small Web Apps</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
