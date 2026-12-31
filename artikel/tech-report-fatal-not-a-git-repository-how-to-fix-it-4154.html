@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: fatal: not a git repository: how to fix it</title>
+    <meta name="description" content="Git is fine and your work is fine. Your terminal is standing in the wrong folder. Three commands find the right one: pwd, ls -a and cd. You type git status">
+    <meta name="keywords" content="tech, fatal, repository">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: fatal: not a git repository: how to fix it">
+    <meta property="og:description" content="Git is fine and your work is fine. Your terminal is standing in the wrong folder. Three commands find the right one: pwd, ls -a and cd. You type git status">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.jeysingh.com%2Fbooks%2Fgit-github-og.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T21:09:32+07:00">
+    <meta name="pubdate" content="2026-12-31T21:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: fatal: not a git repository: how to fix it", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.jeysingh.com%2Fbooks%2Fgit-github-og.jpg"], "datePublished": "2026-12-31T21:00:00+07:00", "dateModified": "2026-12-31T21:09:32+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: fatal: not a git repository: how to fix it", "item": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: fatal: not a git repository: how to fix it?", "acceptedAnswer": {"@type": "Answer", "text": "Git is fine and your work is fine. Your terminal is standing in the wrong folder. Three commands find the right one: pwd, ls -a and cd."}}, {"@type": "Question", "name": "What are the key details about Tech Report: fatal: not a git repository: how to fix it?", "acceptedAnswer": {"@type": "Answer", "text": "You type git status, or any other Git command, and get this:."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T21:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-31T21:09:32+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: fatal: not a git repository: how to fix it">
+    <meta name="twitter:description" content="Git is fine and your work is fine. Your terminal is standing in the wrong folder. Three commands find the right one: pwd, ls -a and cd. You type git status">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.jeysingh.com%2Fbooks%2Fgit-github-og.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: fatal: not a git repository: how to fix it</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T21:00:00+07:00">31 Dec 2026, 21:00 (15 mins ago)</time> &bull; ⏱️ 3 min read (577 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: fatal: not a git repository: how to fix it%20https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: fatal: not a git repository: how to fix it&url=https://slametalbarkah.github.io/allnews5/artikel/tech-report-fatal-not-a-git-repository-how-to-fix-it-4154.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Your terminal is standing in the wrong folder.</li><li style='margin-bottom:6px;'>You type git status, or any other Git command, and get this:.</li><li style='margin-bottom:6px;'>Recent findings suggest that when you run a Git command, Git looks for .git in your current folder.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4154"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4154"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4154"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: fatal: not a git repository: how to fix it" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.jeysingh.com%2Fbooks%2Fgit-github-og.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4154">Git is fine and your work is fine. Your terminal is standing in the wrong folder. Three commands find the right one: pwd, ls -a and cd.</p>
+<p>You type git status, or any other Git command, and get this:.</p>
+<p>It is the error beginners see most. The fix takes about a minute.</p>
+<p>Recent findings suggest that when you run a Git command, Git looks for .git in your current folder. If it is not there, Git tries the parent, then the parent's parent, all the way to the top of the disk. "Or any of the parent directories" means it climbed all the way up and found nothing.</p>
+<p>Git checks the folder you are in, then every folder above it. It never looks down into folders below you.</p>
+<p>It has been revealed that so Git works anywhere inside your repo, even three folders deep. It fails when you are beside the repo, above it, or somewhere else entirely.</p>
+<p>In the picture, you are in src, inside shop-app. Will git status work? Decide, then open the answer.</p>
+<p>According to recent reports, show the answer
+
+Yes. Git does not find .git in src, climbs one folder to shop-app, finds it there, and works:
+
+On branch main
+nothing to commit, working tree clean
+
+
+
+Enter fullscreen mode
+
+
+Exit fullscreen mode
+
+
+
+
+
+Now picture yourself in git-lab. Git climbs up from there, never down into shop-app, so you get the error.</p>
+<p>In a recent development, now picture yourself in git-lab. Git climbs up from there, never down into shop-app, so you get the error.</p>
+<p>Open your terminal (on a Mac, Terminal; on Windows, Git Bash) and type:.</p>
+<p>Say it: "Terminal, which folder am I in right now?".</p>
+<p>Say it: "Terminal, list everything here, hidden things too.".</p>
+<p id="sec-mid-4154">Your list may have more lines. What matters: is .git in it? Here it is not. The repo is the shop-app folder below you.</p>
+<p>Say it: "Terminal, take me into the shop-app folder.".</p>
+<p>Sources indicate that check it worked. You should now see .git in the list, and Git should answer:.</p>
+<p>According to recent reports, not sure where your repo is at all? cd ~ takes you to your home folder (~ means home), then ls and cd one folder at a time until you see .git.</p>
+<p>Clone copies a repo from GitHub into a new folder named after the repo:.</p>
+<p>Say it: "Git, copy the git-github-labs repo from GitHub into a new folder here.".</p>
+<p>Then run cd git-github-labs. Now git status works.</p>
+<p>I downloaded a ZIP of one of my own repos on 29 December 2026 and checked inside: no .git folder. In that folder Git claims fatal: not a git repository even though all the files are there. Clone the repo instead, as above.</p>
+<p>Say it: "Git, which folder is the top of the repo I am in?".</p>
+<p>Once you are in the right folder, practise the daily loop in the free Git practice drill, or read how Git works to see what lives inside .git.</p>
+<p>Not on the list? See all common Git error messages in one place.</p>
+<p>Every message on this page was copied from Git 2.43.0, bash and zsh in a test folder on 29 December 2026; paths were changed to /Users/jey. Official reference: git clone and git rev-parse on git-scm.com, and Cloning a repository on docs.github.com.</p>
+<p id="sec-end-4154">This guide first appeared on jeysingh.com. It comes from my Git / GitHub Study Guide. There's a free sample at jeysingh.com/git.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-trump-signs-us-aviation-safety-legislation-after-fata-4021.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Trump signs US aviation safety legislation after fatal air collision</a></li><li><a href="tech-report-senator-sending-holiday-surprise-to-bc-man-who-plunge-585.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/jeysingh/fatal-not-a-git-repository-how-to-fix-it-22jo" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-get-your-brand-mentioned-in-chatgpt-answers-tested-4156.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4156. Breaking: Get Your Brand Mentioned in ChatGPT Answers: </a></div>
+        <div><a href="woocommerce-checkout-optimization-12-proven-fixes-4151.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4151. WooCommerce Checkout Optimization: 12 Proven Fixes &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-trump-signs-us-aviation-safety-legislation-after-fata-4021.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4021. Tech Report: Trump signs US aviation safety legislation after fatal air collision
+        </a>
+        
+        <a href="tech-report-senator-sending-holiday-surprise-to-bc-man-who-plunge-585.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #585. Tech Report: Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag
+        </a>
+        
+        <a href="college-football-score-predictions-for-cfp-and-bowls-in-2026-27-m-4218.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4218. College football score predictions for CFP and bowls in 2026-27: Model backs Oklahoma, Louisiana Tech
+        </a>
+        
+        <a href="tech-report-utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-s-4199.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4199. Tech Report: Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="1977-chevrolet-caprice-classic-test-growing-by-shrinking-4204.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4204. 1977 Chevrolet Caprice Classic Test: Growing by Shrinking</a></li><li style="margin-bottom:5px;"><a href="ftse-100-broke-records-in-2026-amid-turmoil-of-iran-war-3835.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3835. FTSE 100 broke records in 2026 amid turmoil of Iran war</a></li><li style="margin-bottom:5px;"><a href="bengaluru-suburban-transport-project-land-acquisition-gathers-pac-3973.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3973. Bengaluru Suburban Transport Project land acquisition gathers pace as Karnataka releases ₹2,505 crore</a></li><li style="margin-bottom:5px;"><a href="transfer-news-live-arsenal-want-100m-chelsea-target-man-utd-doubl-3914.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3914. Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Chelsea, Liverpool latest</a></li><li style="margin-bottom:5px;"><a href="these-are-the-quickest-cars-and-one-suv-that-we-tested-in-2026-4208.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4208. These Are the Quickest Cars (and One SUV) That We Tested in 2026</a></li><li style="margin-bottom:5px;"><a href="breaking-how-to-capture-post-resume-diagnostics-with-a-systemd-sl-4120.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4120. Breaking: How to Capture Post-Resume Diagnostics With a systemd Sleep Hook</a></li><li style="margin-bottom:5px;"><a href="fix-permission-denied-connecting-to-the-docker-daemon-4121.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4121. Fix &quot;Permission Denied&quot; Connecting to the Docker Daemon</a></li><li style="margin-bottom:5px;"><a href="latest-update-hondas-hardcore-civic-type-r-might-not-be-as-exclus-4198.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4198. Latest Update: Honda&#x27;s Hardcore Civic Type R Might Not Be As Exclusive As You&#x27;d Think</a></li><li style="margin-bottom:5px;"><a href="immigration-officers-have-killed-11-people-under-trump-heres-wher-4189.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4189. Immigration Officers Have Killed 11 People Under Trump. Here’s Where Their Cases Stand</a></li><li style="margin-bottom:5px;"><a href="breaking-lindsay-lou-had-one-goal-for-her-newly-introduced-album--4187.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4187. Breaking: Lindsay Lou Had One Goal for Her Newly introduced Album: Give Women in Bluegrass Their Due</a></li><li style="margin-bottom:5px;"><a href="latest-update-january-stargazing-of-perihelions-pedigrees-and-a-p-4178.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4178. Latest Update: January stargazing: Of perihelions, pedigrees, and a powerful predicted peak</a></li><li style="margin-bottom:5px;"><a href="how-to-get-reels-views-for-other-accounts-with-the-official-insta-4159.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4159. How to get Reels views for other accounts with the official Instagram API</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
