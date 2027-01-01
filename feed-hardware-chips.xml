@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:28:07 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:28:07 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:04:20 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 13:04:20 +0700</pubDate>
     
+            <item>
+                <title>'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older--4924.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older--4924.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:10:00 +0700</pubDate>
+                <description>Linux developers have reportedly found a way to make older AMD processors faster at freeing up memory, and it didn't take a single fresh line of code. Industry observers note that A patch by Meta engineer Kiryl Shutsemau deletes 67 lines from the Linux kernel. and as a result, in...</description>
+            </item>
+            <item>
+                <title>Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file--4928.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file--4928.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:10:00 +0700</pubDate>
+                <description>If you take screenshots with the Nvidia App and your PC's fans spin up every time Windows starts, the two may be connected. A GeForce forum member called JohnB1911 says the app's overlay can rescan an entire capture library at startup, rewriting one 5.3MB index file about 30,000 ...</description>
+            </item>
+            <item>
+                <title>Latest Update: Keeping SSH keys off my laptop</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-keeping-ssh-keys-off-my-laptop-4950.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-keeping-ssh-keys-off-my-laptop-4950.html</guid>
+                <pubDate>Fri, 01 Jan 2027 05:47:00 +0700</pubDate>
+                <description>December 31, 2026Gavin CarothersselfsecurityCC BY 4.0. Industry observers note that just want the app? Pocket Signer is an open-source SSH agent and iPhone app (live on GitHub, with TestFlight in Apple review) that keeps long-lived SSH keys off your laptop, signs with Face ID, an...</description>
+            </item>
             <item>
                 <title>A malicious web page can spy on your GPU to see what YouTube music video your browser is playing — and what other websites you're visiting too</title>
                 <link>https://slametalbarkah.github.io/allnews5/artikel/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-musi-4552.html</link>
@@ -28,6 +49,13 @@
                 <guid>https://slametalbarkah.github.io/allnews5/artikel/nice-work-if-you-can-get-it-samsung-semiconductor-employees-recei-4574.html</guid>
                 <pubDate>Fri, 01 Jan 2027 02:20:00 +0700</pubDate>
                 <description>Samsung Electronics is preparing another substantial employee payout, with semiconductor workers eligible for bonuses reaching 100% of their base salaries for the second half of 2026. The latest allocation matches the performance reward distributed to chip division employees duri...</description>
+            </item>
+            <item>
+                <title>The Next Evolution in Laptop Tech Starts With Your Screen</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/the-next-evolution-in-laptop-tech-starts-with-your-screen-4987.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/the-next-evolution-in-laptop-tech-starts-with-your-screen-4987.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:30:21 +0700</pubDate>
+                <description>This article was produced in collaboration with our sponsor, ASUS ROG. In a recent development, we are well-and-truly beyond the age of laptops needing more than just a solid processor and graphic cards to do the countless tasks we ask of them. Of course, there’s no denying you d...</description>
             </item>
             <item>
                 <title>Industry News: High-NA EUV unlocks curved chip interconnects that improve chip frequencies</title>
@@ -84,34 +112,6 @@
                 <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-whats-in-the-chip-bill-that-trump-notes-he-wont-sign-4288.html</guid>
                 <pubDate>Thu, 31 Dec 2026 04:40:00 +0700</pubDate>
                 <description>A bill barring sales of advanced artificial intelligence chips to China and other U.S. rivals will become law on Friday without President Trump's signature, as Congress tightens export controls amid the ongoing Nvidia scandal. It has been revealed that the legislation reflects on...</description>
-            </item>
-            <item>
-                <title>Samsung is bringing a TV-sized OLED gaming monitor to CES</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces-3193.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces-3193.html</guid>
-                <pubDate>Thu, 31 Dec 2026 03:13:55 +0700</pubDate>
-                <description>For ultrawide fans, the organization also has a new 57-inch model. Ahead of CES next week, Samsung has unveiled its Odyssey gaming monitor lineup for 2027. All told, the company intends to bring six different gaming models to the show. Looking at the list, the one that caught our...</description>
-            </item>
-            <item>
-                <title>Nvidia staff "paid off" in smuggling scheme, investor lawsuit says</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/nvidia-staff-paid-off-in-smuggling-scheme-investor-lawsuit-says-2912.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/nvidia-staff-paid-off-in-smuggling-scheme-investor-lawsuit-says-2912.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:42:00 +0700</pubDate>
-                <description>An Nvidia employee was "paid off" to ignore evidence of chips being smuggled into China during inspections of Asian data centers, according to a lawsuit over an alleged $2.5 billion technology trafficking scheme. Sources indicate that super Micro Computer, a California server mak...</description>
-            </item>
-            <item>
-                <title>Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-2876.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-2876.html</guid>
-                <pubDate>Thu, 31 Dec 2026 02:08:05 +0700</pubDate>
-                <description>Former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of Israel sharing intelligence with the United States about Iranian deliveries of drones to Cuba last year. The statement on Wednesday came in response to an exclusive report from the Reuters news agency. It ci...</description>
-            </item>
-            <item>
-                <title>Tech Report: Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-chinese-chip-smuggler-builds-legitimate-data-center-b-3205.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-chinese-chip-smuggler-builds-legitimate-data-center-b-3205.html</guid>
-                <pubDate>Thu, 31 Dec 2026 00:45:00 +0700</pubDate>
-                <description>Recent findings suggest that chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U.S. faces when it comes to export controls. The Financial Times highlights this with its investigation into Ga...</description>
             </item>
 </channel>
 </rss>

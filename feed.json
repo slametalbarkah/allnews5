@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews5/feed.json",
   "items": [
     {
-      "id": "4632",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-how-to-watch-saturdays-delayed-rose-parade-on-tv-streami-4632.html",
-      "title": "Breaking: How To Watch Saturday’s Delayed Rose Parade On TV & Streaming",
-      "content_text": "In a literal case of raining on the parade, the 2027 Tournament of Roses procession has been postponed until Saturday, January 2, as Mother Nature is foiling the Newly introduced Year’s Day festivities for the first time in 20 years. Here’s a guide for how to watch the newly rescheduled weekend edition of 138th Rose Parade. Recent findings suggest that NBC will air the delayed event starting at 8 a.m. PT/11 a.m. ET, with its Peacock service streaming the event. Today stalwarts Al Roker and Hoda ",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Alta-Dena-storm.jpg?w=1024",
-      "date_published": "2027-01-01T06:21:22+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "4556",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/quant-cv-what-to-put-on-it-with-a-one-page-template-4556.html",
-      "title": "Quant CV: What to Put on It, With a One-Page Template",
-      "content_text": "According to recent reports, keep your quant CV to one page, with your degree and grades at the top and two or three projects you can explain line by line. Name Python, because 77% of the 143 student adverts I counted ask for it, and add C++ if you know it because that's in 58%. Most advice on a quant resume is somebody's opinion, so I went and counted. On 28 December 2026 I read 143 intern, graduate and junior adverts from 30 trading firms and funds, and I checked which skills each one names. A",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq5fuhzc5ugpbhtqoxpvz.png",
-      "date_published": "2027-01-01T06:19:04+07:00",
+      "id": "4758",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/history-will-judge-my-years-in-office-french-president-emmanuel-m-4758.html",
+      "title": "'History will judge my years in office', French president Emmanuel Macron claims in final New Year address",
+      "content_text": "French President Emmanuel Macron used his final Newly introduced Year’s Eve address on Thursday to declare that serving France had been “the greatest honour” of his life, and to say that history would be the judge of his decade in power. The 49-year-old centrist, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. The constitution does not allow him to run for a third consecutive term. “Time will pass, and history will judge,” Macron said in a prerecorded speec",
+      "image": "https://images.euronews.com/articles/stories/10/05/45/31/1200x675_cmsv2_ef7efb26-6885-526c-95e8-e78f77b3dd38-10054531.jpg",
+      "date_published": "2027-01-01T12:57:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4559",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/ai-landing-pages-1-reference-changed-everything-4559.html",
-      "title": "AI Landing Pages: 1 Reference Changed Everything",
-      "content_text": "Industry observers note that yesterday morning I made an AI build the same landing page twice. Same brief, same model, back to back. One run got words only. The other got words plus a design reference. I expected a difference. I didn't expect a different class of page. Industry observers note that northloop, a fictional AI meeting-notes tool. Records calls, writes summaries, pulls out decisions and action items, syncs them to Linear and Slack. Starter $12, Team $24. Hero, social proof, features,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdzeixqapannef16bqn85.jpg",
-      "date_published": "2027-01-01T06:18:50+07:00",
+      "id": "4930",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/python-pathlib-tutorial-sort-files-without-ospath-4930.html",
+      "title": "Python pathlib Tutorial: Sort Files Without os.path",
+      "content_text": "Every finance inbox eventually becomes a junk drawer: invoice PDFs from three clients, a file renamed by whoever saved it last, a stray text note, and one attachment with an uppercase extension because somebody's scanner felt creative. Sorting that by hand is easy once and quietly expensive every month after. This pathlib tutorial builds a small Python sorter that reads the client and month straight out of each file name, creates the folders it needs, moves only the files it understands, and sta",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fboaxhmmscszc40wwjvca.png",
+      "date_published": "2027-01-01T12:56:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4932",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-model-missing-in-the-client-triage-enabled-vs-accessi-4932.html",
+      "title": "Tech Report: Model Missing in the Client: Triage Enabled vs. Accessible",
+      "content_text": "It has been revealed that A member signs in to the client, opens a conversation, and one of your team models is simply not in the list. The self-host setup steps in the MonkeyAI README treat that as two separate questions: a member is added under System → Members / Groups, a team model is granted under Resources → Models, and if a model is missing the advice is to check whether it is enabled and accessible to that member or group (README, self-host section). The takeaway worth keeping: \"enabled\"",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftbu4ce86pfof99pfjpav.png",
+      "date_published": "2027-01-01T12:55:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4934",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/we-scored-claude-gpt-and-our-own-engine-on-houses-that-already-so-4934.html",
+      "title": "We scored Claude, GPT and our own engine on houses that already sold",
+      "content_text": "Disclosure: I'm the founder of Compr, one of the three systems in this benchmark. Industry observers note that pricing a house is a handy benchmark for an LLM with web search. The task is open-ended, and if the house later sells, the county records the right answer. We gave Claude Opus 5.5 the same houses our engine had priced. Each one had to be valued as of the original report date, using only sales that closed before it. The score was the median error against the recorded sale price. It has b",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmk9oybcvx3i5c2cp87zj.png",
+      "date_published": "2027-01-01T12:55:33+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4624",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/parke-rings-in-2027-by-relaunching-classics-shop-og-varsity-mockn-4624.html",
-      "title": "Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More",
-      "content_text": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. For Parke‘s inaugural “First of the Month” (FOTM) drop of 2027, the cult-favorite clothing label is bringing back the beloved staples that escalated the brand to internet stardom. The Core Collection relaunch will be available to shop online on Fresh Year’s Day 2027 (Friday, Jan. 1) at 7 a.m. PT/10 a.m. ET. Among the FOTM lineup are Parke’s class",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Parke-Rings-in-2027-by-Relaunching-Its-Classics-OG-Varsity-Mockneck-Vintage-Denim-and-More-MAIN.jpg?w=1296&h=730&crop=1",
-      "date_published": "2027-01-01T06:18:16+07:00",
+      "id": "4957",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/dave-chappelle-makes-homophobic-joke-about-andy-cohens-engagement-4957.html",
+      "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘Newly introduced Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+      "content_text": "Sources indicate that andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “Upcoming Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. In a recent development, “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s true, it’s true,” Cohen responded. Related Stories\t\t\n\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t\t\tTaylor Sheridan Refunded Jennifer Lawrence for an Actin",
+      "image": "https://variety.com/wp-content/uploads/2026/12/CNN-New-Years-Eve-Live-with-Anderson-Cooper-and-Andy-Cohen-11_46_30-pm-2026-12-31.jpg?w=1000&h=563&crop=1",
+      "date_published": "2027-01-01T12:55:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4562",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/cloudflare-workers-saas-boilerplates-in-2027-real-world-benchmark-4562.html",
-      "title": "Cloudflare Workers SaaS Boilerplates in 2027: Real-World Benchmark (AISaaS Kit vs TurboStarter vs SaaSFlare vs SaaScaffold)",
-      "content_text": "Short answer: In 2027, shipping a production AI SaaS on Cloudflare Workers + D1 drops baseline infrastructure from $55–$120+/mo (Vercel Pro + managed Postgres + Redis) to $0–$5/mo with sub-10ms V8 isolate cold starts. Among the four main Cloudflare-native boilerplates: AISaaS Kit (cloudflare-saas-starter-lite) is the lightest MIT baseline (1 runtime dependency, Web Crypto Paddle HMAC idempotency, D1 AI cost circuit breakers, and built-in zero-JS SEO/GEO audit gates); SaaSFlare leads for MIT full",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmkjl2dq9yta85xwpk3q7.png",
-      "date_published": "2027-01-01T06:17:12+07:00",
+      "id": "4936",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-monkeyai-onboarding-ends-in-the-model-picker-not-the-con-4936.html",
+      "title": "Breaking: MonkeyAI Onboarding Ends in the Model Picker, Not the Console",
+      "content_text": "Adding a member and granting a team model are two separate steps in a self-hosted MonkeyAI workspace, and finishing both of them still does not tell an operator that one named person can pick one named model. The setup guide's last step is something only the member can do: sign in to the client and select the model in a conversation. The takeaway: build a record with one line per observer, and keep the expectation you calculate separate from the observation the member reports. The self-host sect",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdzhag0vt8c630rs1nkoo.png",
+      "date_published": "2027-01-01T12:54:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4567",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/a-starter-emergency-fund-for-freelancers-with-irregular-income-4567.html",
-      "title": "A Starter Emergency Fund for Freelancers With Irregular Income",
-      "content_text": "Freelance income rarely arrives in a neat monthly pattern. One client pays early. Another pays late. A quiet week can follow a busy month, and a broken laptop or a slow invoice can turn that gap into stress. Remote workers face the same problem when contracts change or hours fall. A starter emergency fund gives you breathing room. It will not solve every money problem, but a first goal of $500 can stop a small surprise from becoming new debt. A large savings target can feel impossible when incom",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyfp6ff1tke5k01uqv5ze.png",
-      "date_published": "2027-01-01T06:16:39+07:00",
+      "id": "4941",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/monkeyai-group-model-grant-check-the-member-roster-4941.html",
+      "title": "MonkeyAI Group Model Grant: Check the Member Roster",
+      "content_text": "If a model is granted to a group, a member who exists in the workspace is not automatically covered by that grant. The missing link can be the group membership record. This matters when an admin onboards a teammate or a reviewer checks why a model is absent from a conversation. The practical takeaway: verify member existence, the model's enabled state, and group membership separately, then use the documented sign-in check as the observable outcome. Editor fields alone do not prove the server's a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flipjnns2m9ht62n32jr2.png",
+      "date_published": "2027-01-01T12:54:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4700",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/canes-para-fechar-2026-e-entrar-no-novo-ano-em-grande-4700.html",
-      "title": "Canções para fechar 2026 e entrar no novo ano em grande",
-      "content_text": "Esta transcrição foi gerada automaticamente por Inteligência Artificial e pode conter erros ou imprecisões. Nesta edição especial do \"Isto não Passa na Rádio\", o tema é \"Canções para deixar 2026 e entrar em 2027\". Industry observers note that \"Meu amor por ti só dura uma noite inteira. A tua cama não me cura, só incendeia. Meu amor por ti só dura uma noite inteira. A tua cama não me cura, só incendeia. Hoje tu cais no meu colo, basta eu cruzar o teu caminho. O que há entre nós é tão óbvio, sabe ",
-      "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13110822/770-podcast-isto-nao-passa-na-radio.jpg",
-      "date_published": "2027-01-01T06:16:28+07:00",
+      "id": "4943",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/the-april-26-2027-ada-title-ii-pdf-trap-why-accessible-redactions-4943.html",
+      "title": "The April 26, 2027 ADA Title II PDF Trap: Why Accessible Redactions Leak PII (and How to Verify Before Re-Tagging)",
+      "content_text": "Under the DOJ's April 20, 2026 interim final rule extending ADA Title II web accessibility deadlines (28 CFR Part 35), US state and local governments serving 50,000+ residents-along with public colleges, universities, and school districts-must bring web content and public-facing PDFs into WCAG 2.1 Level AA compliance by April 26, 2027 (smaller municipalities and special districts follow on April 26, 2028). If you build document pipelines or remediate public-facing PDFs for city/county agencies, ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgh3aksiue55k11gxgdf.png",
+      "date_published": "2027-01-01T12:54:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4572",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/i-lit-72-fireworks-in-2026-most-were-out-in-2-days-4572.html",
-      "title": "I lit 72 fireworks in 2026. Most were out in 2 days.",
-      "content_text": "DEV Newly introduced Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. I started 72 public projects in 2026. The typical one had commits on 2 days. According to recent reports, I already wrote up the numbers this week, with a table and a dot plot. All true, and none of it looks like the year. The year looked like this: something goes up, it's bright, it's over, I light the next one. Industry observers note that there's a Bengali fire",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz1pp9skbqwwmf0fgxfq5.jpg",
-      "date_published": "2027-01-01T06:16:26+07:00",
+      "id": "4945",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/2026-taught-me-to-shipin-2027-i-want-to-build-things-that-outlast-4945.html",
+      "title": "2026 Taught Me to Ship—In 2027, I Want to Build Things That Outlast the Weekend",
+      "content_text": "DEV Latest Year Challenge Writing Submission 🎉. This is a submission for the DEV Newly introduced Year Challenge: Write About Your Goals for 2027. According to recent reports, if you looked at my GitHub or DEV.to profile back in September 2026, you wouldn't have seen much. Just a few early CLI experiments (TermForgeCLI), a couple of forks, and zero articles. Technically, I didn't have a huge resume or a massive launch pad. It has been revealed that and then October 25, 2026 happened—the day I fi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgist.githubusercontent.com%2FQuantumTechCoder%2F9c07e094db7b6ded4cd593173c23ee1c%2Fraw%2Fyear_in_review_2026_cover_4k.jpg",
+      "date_published": "2027-01-01T12:53:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4576",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/cron-job-works-in-the-terminal-but-not-in-cron-8-checks-4576.html",
-      "title": "Cron job works in the terminal but not in cron: 8 checks",
-      "content_text": "The script works when you type it. You add it to your crontab, wait for the time to pass, and nothing happens. No error, no file, no email. Cron failures are silent by default, which is why they eat whole evenings. Sources indicate that the good news: almost every case comes down to the same eight causes. Go through them in order and you will find yours, usually in the first four. Start with the cheapest check. 0 2 * * 1 is Monday at 02:00, but 0 2 1 * * is the first of the month. Day-of-month a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flkscfsbw5r1bb1ous80j.png",
-      "date_published": "2027-01-01T06:10:41+07:00",
+      "id": "4947",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/group-membership-is-not-a-model-grant-a-handoff-trace-4947.html",
+      "title": "Group Membership Is Not a Model Grant: A Handoff Trace",
+      "content_text": "A member can be in the right group and still lack a model grant. MonkeyAI's self-host setup guide adds a member under System → Members / Groups and grants a team model under Resources → Models (setup guide). The takeaway: treat membership and model authorization as separate records before calling a missing model a grant bug. Sources indicate that the model editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds. It substitutes [] when either list is missing, and i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1rgpjdw7hyguv79p1zo1.png",
+      "date_published": "2027-01-01T12:53:28+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4306",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-us-cuba-strikes-latest-trump-declares-america-winning-4306.html",
-      "title": "Tech Report: US-Cuba strikes latest: Trump declares America ‘winning like never before’ as he golfs for third consecutive day after attack",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. It has been revealed that president Donald Trump declared that the U.S. is “winning like never before” after a third consecutive day of golfing at one of his Florida properties in the days after American military strikes in Cuba. The president, who has stayed at his Mar-a-Lago home through December, told Congress this week that the U.S. remains “postured” to defend Guantanamo",
-      "image": "https://static.independent.co.uk/2026/12/31/13/2309749823..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-01T06:10:07+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4431",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/railways-amendment-act-gets-presidential-assent-4431.html",
-      "title": "Railways (Amendment) Act gets presidential assent",
-      "content_text": "Published - January 01, 2027 04:40 am IST - New Delhi. President Droupadi Murmu. Photo: @rashtrapatibhvnX/ANI Photo. The 2026 Railways (Amendment) Act, passed by both houses of Parliament in the Winter Session, has received presidential assent, and the Ministry of Law has notified it. President Droupadi Murmu on Thursday (December 31, 2026) gave her assent to the legislation. The bill shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoi",
-      "image": "https://th-i.thgim.com/public/incoming/bjtq4f/article71877862.ece/alternates/LANDSCAPE_1200/20261231244L.jpg",
-      "date_published": "2027-01-01T06:10:00+07:00",
+      "id": "4949",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/i-sold-nothing-in-december-heres-what-im-building-in-2027-4949.html",
+      "title": "I Sold Nothing in December. Here's What I'm Building in 2027.",
+      "content_text": "DEV Latest Year Challenge Writing Submission 🎉. This is a submission for the DEV Fresh Year Challenge: Write About Your Goals for 2027. On December 31, I opened my Gumroad dashboard for the last time that year. Sixty-seven views in thirty days. Zero sales. Industry observers note that I had eleven products in the store by then: a few spreadsheets, a bundle, and a pre-release checklist CLI called PreShip OS that I had rebuilt several times in two weeks. I had also published four posts on DEV in D",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz3g0dbiv0uu4scnh8osv.png",
+      "date_published": "2027-01-01T12:52:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4348",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/what-happens-when-shaun-micallef-gets-his-hands-on-australian-his-4348.html",
-      "title": "What happens when Shaun Micallef gets his hands on Australian history?",
-      "content_text": "According to recent reports, on the cover of author and comedian Shaun Micallef’s Matthew Flinders is a portrait of the explorer wearing his beloved cat Trim atop his head (the feline accompanied him on many of his journeys). The cat’s behind is on full display – a little warning about the nature of the book itself. Recent findings suggest that in his preface, Micallef slyly notes that because he is a celebrity, he should be allowed to do and say what he wants with impunity. Clearly, from the ca",
-      "image": "https://static.ffx.io/images/$zoom_0.2524726618210431%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_308/t_crop_custom/q_86%2Cf_auto/1f26b3ebdc6f082e11f5181e46b4aa5c48855dd4",
-      "date_published": "2027-01-01T06:10:00+07:00",
+      "id": "4748",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/all-the-pension-rule-changes-coming-in-2027-4748.html",
+      "title": "All the pension rule changes coming in 2027",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. A wave of UK pension changes is set to arrive across 2027, touching everything from estate taxes and state support to dashboards and workplace oversight. Recent findings suggest that most of the major changes to be aware of will come in April, when latest inheritance tax rules come alongside higher payment rates for pensioners. Later in the year, a new way for people to view ",
+      "image": "https://static.independent.co.uk/2025/12/05/09/7e81ca7be062ba83fcb52c2c1ba947b3Y29udGVudHNlYXJjaGFwaSwxNzY1MDEyNjc5-2.38491358.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-01T12:50:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4580",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/95-days-zero-orders-what-im-changing-in-2027-4580.html",
-      "title": "95 days, zero orders: what I'm changing in 2027",
-      "content_text": "On December 31 I closed the books on day 95 of my first business. Industry observers note that one product, one price, one page. The page loads. The checkout opens. The price is $3.00, which is the floor this market charges for a card payment, so the number is not a mistake. The cover image is real and the sample was made with the same tools that would make a paid order. The listing is public, eligible, and reachable by anyone with the link. According to recent reports, for most of those 95 days",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa6oan74syiy94vikzppe.png",
-      "date_published": "2027-01-01T06:08:33+07:00",
+      "id": "4952",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/fireworks-in-procedurally-generated-cities-4952.html",
+      "title": "Fireworks in Procedurally Generated Cities",
+      "content_text": "This browser saves your photos and coordinates. Select a photo to load the map for that area. Sources indicate that smooth flight eases the drone into turns and glides to a hover. Press X to stop immediately. Hold Shift for a faster pass. Drag the stick to move and the scene to look around. On foot, tap Jump twice to jump higher. Walk into water to swim. In a recent development, in a car, steer with A and D or the stick. Push forward to accelerate, pull back to reverse, and hold Brake to stop. T",
+      "image": "https://the.rip/hny2027.jpg?v=3",
+      "date_published": "2027-01-01T12:47:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4584",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/go-marketplace-email-templates-four-checks-for-explicit-seller-de-4584.html",
-      "title": "Go Marketplace Email Templates — Four Checks for Explicit Seller Delivery State",
-      "content_text": "Short answer: enhancement the template with PATCH /v1/email/template/update/{id}, validate the returned business fields, and poll delivery state in your backend; choose a single REST adapter when integration effort dominates, but keep a specialist provider for requirements this namespace cannot cover. Industry observers note that A marketplace seller notification has two separate jobs: render the right message and prove what happened after the send. For a gaming order backend, I would patch the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiztf8gz9b1hu9z8nmmb6.png",
-      "date_published": "2027-01-01T06:07:48+07:00",
+      "id": "4777",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/netanyahu-refuses-to-quit-prime-ministers-house-4777.html",
+      "title": "Netanyahu refuses to quit prime minister’s house",
+      "content_text": "According to recent reports, jerusalem: Benjamin Netanyahu isn’t going quietly. The former Israeli prime minister is stoking angry right-wing protests against his country’s fresh government and the Arab politicians who helped it take power. He makes no secret of his intention to topple his successor, Gadi Eisenkot, and identifies himself on the social platform X as “the next prime minister of Israel”. Now, Netanyahu is refusing to leave the premier’s residence, forcing Eisenkot to lay his head i",
+      "image": "https://static.ffx.io/images/$zoom_0.5008%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_135%2C$y_45/t_crop_custom/q_86%2Cf_auto/8118657db7b159718f1d08d389ec0c58befdd5cf",
+      "date_published": "2027-01-01T12:46:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4586",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/my-llm-benchmark-noted-237650-tokens-per-second-4586.html",
-      "title": "My LLM benchmark noted 237,650 tokens per second",
-      "content_text": "According to recent reports, I maintain llmrace, an open source tool that sends the same request to several LLMs at once and compares them. I raced six cloud models through OpenRouter, and it told me gpt-oss-120b had answered one prompt at 237,650 tokens per second. It hadn't. Here is what went wrong, because other benchmarks can make the same mistake. In a recent development, tokens per second is usually output tokens divided by the time from the first visible token to the last one. That works ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdfbustosus.github.io%2Fllmrace%2Fsocial-preview.png",
-      "date_published": "2027-01-01T06:07:37+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4309",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/revellers-descend-on-central-edinburgh-as-upcoming-year-celebrati-4309.html",
-      "title": "Revellers descend on central Edinburgh as upcoming year celebrations get under way",
-      "content_text": "Thousands of revellers have descended on the centre of Edinburgh for the capital’s famous Hogmanay celebrations, as the country counts down the last few hours of 2026. Some 45,000 are expected to attend the sold-out Street Party on Princes Street, while a further 10,000 will be at the Hogmanay in the Gardens music festival. There will also be hourly “teaser” fireworks above the castle in the run-up to midnight, with the start of 2027 due to be crowned with a seven-minute fireworks display and li",
-      "image": "https://static.standard.co.uk/2026/12/31/21/cd20c0fa67a39d8eb916298b7de0036eY29udGVudHNlYXJjaGFwaSwxNzk4ODM5MTM0-2.86970947.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-      "date_published": "2027-01-01T06:07:20+07:00",
+      "id": "4762",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army-4762.html",
+      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+      "content_text": "At least two soldiers were killed and four wounded in three attacks on the Colombian army, as the country closed 2026 with a fresh bout of armed violence. The attacks took place in the departments of Antioquia, Tolima and Norte de Santander, according to information released by the authorities on Thursday. According to recent reports, president Abelardo de la Espriella blamed the deadly attack in Segovia, Antioquia, on dissidents of the former Revolutionary Armed Forces of Colombia (FARC). He no",
+      "image": "https://images.euronews.com/articles/stories/10/05/41/61/1200x675_cmsv2_1380e953-a26f-582f-8a56-f5e943a233df-10054161.jpg",
+      "date_published": "2027-01-01T12:45:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4588",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-property-video-support-how-to-create-a-meeting-room-with-4588.html",
-      "title": "Breaking: Property Video Support: How to Create a Meeting Room With Access Checks",
-      "content_text": "Sources indicate that TL;DR: create the video meeting room in your backend, then make membership and participant permissions separate decisions. For a property management editor where agents and building staff share collaborative cursors during a customer support call, use rtc.room.create for room creation and validate the returned outcome before admitting participants. The cursor stream needs its own delivery policy; creating a media room doesn't establish cursor delivery guarantees. The failur",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fht1ttm1jds0bxbgyhwem.png",
-      "date_published": "2027-01-01T06:07:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4615",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/velvet-mp3-4615.html",
-      "title": "Velvet MP3",
-      "content_text": "A fast, high-quality, public-domain MP3 encoder that outperforms or effectively matches all other known encoders in sound quality, especially at lower bitrates. Written in Rust for safety, with C and Swift interfaces for easy deployment and integration into any project or platform. Velvet MP3 was entirely AI-coded, while Marco provided direction, hardware, libraries of music and podcasts for testing and training, listening tests, and ideas, some of which were good (and many that weren't). On a M",
-      "image": "https://opengraph.githubassets.com/66917b621edc321f8315a49ddd7ca00c25351183c4421fccf616cd735b3f2c89/marcoarment/velvet-mp3",
-      "date_published": "2027-01-01T06:05:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4692",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/lions-rb-jahmyr-gibbs-is-reportedly-day-to-day-with-ankle-injury--4692.html",
-      "title": "Lions RB Jahmyr Gibbs is reportedly 'day-to-day' with ankle injury ahead of clash with Bears for NFC North title",
-      "content_text": "The Detroit Lions did not list star running back Jahmyr Gibbs on the team's estimated practice report on Wednesday. Gibbs appeared on Thursday's report and was listed as a non-practice participant due to an ankle injury. NFL Network's Ian Rapoport reported that Gibbs' injury is considered \"day-to-day\" and not a long-term problem. Fantasy football just got a second season: Join or start a Yahoo Fantasy Playoff League. The Lions running back went down with a lower-body injury late in the team's We",
-      "image": "https://s.yimg.com/lo/mysterio/api/f75969f55fa033c5ed7d2d98e58cdc5981238b5aa58944340f14e4cd1143b092/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F061c7334-10c2-4200-89a3-12774af7dfe3",
-      "date_published": "2027-01-01T06:05:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4398",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-ban-on-chinese-vehicles-wont-impact-canada-officials-say-4398.html",
-      "title": "U.S. ban on Chinese vehicles won’t impact Canada, officials say",
-      "content_text": "U.S. President Donald Trump has signed a bill that will ban Chinese vehicles from the country for at least 15 years. But Canadian officials say the move does not change Ottawa’s existing quota agreement with China and Canadians driving Chinese-made vehicles should still be allowed to cross the border. The law, which Trump signed Wednesday, will ban the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, starting Jan. 1, along with certain automotive software an",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-3-e1798758291787.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2027-01-01T06:05:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4591",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-4591.html",
-      "title": "PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?",
-      "content_text": "Industry observers note that wordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Short answer: December 31, 2026 is the last day of security support for PHP 8.2. Add 8.2 to the versions that had already ended, and the share of WordPress sites on a PHP that the PHP project no longer fixes goes from 29.3% to 50.7%. Recent findings suggest that that does not mean 50.7% of WordP",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fowv7pk99m9isn65ualp0.png",
-      "date_published": "2027-01-01T06:04:27+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4628",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/kiefer-sutherland-charged-with-misdemeanor-assault-and-battery-fo-4628.html",
-      "title": "Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident",
-      "content_text": "Kiefer Sutherland was charged Wednesday with three misdemeanor counts of assault, battery, and making criminal threats after the Los Angeles County District Attorney’s Office declined to pursue felony charges stemming from the actor’s run-in with an Uber driver last January. According to recent reports, county prosecutors noted they referred the case to the City Attorney’s Office on Dec. 22, after nearly a year of investigation following Sutherland’s arrest. City prosecutors filed the charges le",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/kiefer-sutherland-charges.jpg?w=1600&h=900&crop=1",
-      "date_published": "2027-01-01T06:01:52+07:00",
+      "id": "4863",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/beijing-vows-countermeasures-after-us-bans-chinese-car-sales-4863.html",
+      "title": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+      "content_text": "US President Donald Trump signed legislation earlier this week banning the sale of Chinese vehicles in the domestic market until at least 2042. According to recent reports, chinese-made fresh-energy cars are seen in folding vehicle frames before being loaded onto a ship for export, at Taicang port, in Suzhou, in China’s eastern Jiangsu province on Dec 1, 2026. (Photo: AFP/CN-STR). BEIJING: China vowed on Friday (Jan 1) to take retaliatory measures after Washington banned the sale of its vehicles",
+      "image": "https://dam.mediacorp.sg/image/upload/s--7iasCCAW--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2027/01/01/afp-20270101-e3rf763-v1-highres-fileschinauseconomytrade.jpg?itok=c7SXZGOC",
+      "date_published": "2027-01-01T12:43:32+07:00",
       "language": "en",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "4354",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/53600-handbags-67500-shoes-21500-frocks-guccis-goods-that-get-dum-4354.html",
-      "title": "53,600 handbags, 67,500 shoes, 21,500 frocks: Gucci’s goods that get dumped",
-      "content_text": "The owner of Gucci has revealed it recycled more than 50,000 handbags last year just a day after its embattled boss was forced to apologise for calling its customers “crazies”. Kering, the French luxury group that owns Gucci, said it had sent 157,000 products for recycling in 2025, including 53,600 handbags, wallets and other leather goods, 67,500 pairs of shoes and 21,500 ready-to-wear garments. The disclosure, made under fresh EU anti-waste laws, risks triggering a fresh PR headache for the co",
-      "image": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_auto/eefa5a14c7bedb8f69285f1e56b0d5f0db25dd68",
-      "date_published": "2027-01-01T06:01:36+07:00",
+      "id": "4953",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/show-hn-a-1400-elo-chess-engine-in-a-single-htmlcss-file-no-javas-4953.html",
+      "title": "Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM",
+      "content_text": "I wrote my own chess engine from scratch, and stuffed it into css rules so you don’t have to. Recent findings suggest that how does it work? It runs a 5-ply alpha-beta search in a single standalone HTML/CSS file with zero JavaScript or WASM — using Chrome 154+ CSS if(), range style() queries, @function, @container, and paused @keyframes animation latches to store board state, generate legal moves across all 64 squares, and evaluate the game tree. It has been revealed that what does that^ mean? B",
+      "image": "https://opengraph.githubassets.com/01aa0788e25db475e8b881c461173e012cf35776e27aa0d3819c19d07812920b/mitchazj/pure-css-chess",
+      "date_published": "2027-01-01T12:41:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4665",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-upcoming-years-eve-live-with-anderson-cooper-and-andy-4665.html",
-      "title": "Tech Report: ‘Upcoming Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free",
-      "content_text": "According to recent reports, all products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes. Ring in 2027 with a countdown special in Times Square on CNN. The TV special Latest Year’s Eve Live with Anderson Cooper and Andy Cohen features some of the hottest names in music, like Ashe, Ricky Martin, Tim McGraw, Matchbox Twenty a",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/CNN-New-Years-Eve-Anderson-Cooper-and-Andy-Cohen-Getty-Hero-Billboard-1548.jpg?w=1024",
-      "date_published": "2027-01-01T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "4420",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/odishas-coal-town-on-shaky-ground-4420.html",
-      "title": "Odisha’s coal town on shaky ground",
-      "content_text": "Published - January 01, 2027 04:30 am IST. Sources indicate that officials inspect the massive sinkhole that opened up in Ghantapada village, Talcher, exposing the danger posed by abandoned underground coal mine voids. | Photo Credit: Biswaranjan Rout. On the evening of December 12, Soudamini Sahoo’s grandson came running to tell her that a well had appeared in the courtyard of their house. Confused, Sahoo rushed outside to see a massive sinkhole. The home, painstakingly built by her late husban",
-      "image": "https://th-i.thgim.com/public/incoming/cm0itc/article71873643.ece/alternates/LANDSCAPE_1200/90092_30_12_2026_10_40_7_1_SINKHOLE_AT_TALCHER_01.JPG",
-      "date_published": "2027-01-01T06:00:00+07:00",
+      "id": "4820",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/delhi-greets-latest-year-with-chilly-morning-low-of-64-degrees-ce-4820.html",
+      "title": "Delhi greets latest year with chilly morning, low of 6.4 degrees Celsius; air quality 'poor'",
+      "content_text": "Published - January 01, 2027 11:07 am IST - Upcoming Delhi. According to recent reports, A silhouette image of people taking a boat ride amidst flocks of seagulls on the Yamuna river during the first sunrise of Newly introduced Year, in New Delhi, Friday, January 1, 2027. | Photo Credit: PTI. Delhi greeted the latest year on a nippy note on Friday, with the minimum temperature settling at 6.4°C, half a degree below normal, while the city's air quality remained in the 'poor' category. The mercury",
+      "image": "https://th-i.thgim.com/public/incoming/vp9tga/article71879179.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000040B.jpg",
+      "date_published": "2027-01-01T12:37:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4347",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/this-year-what-if-i-decide-not-to-improve-myself-4347.html",
-      "title": "This year, what if I decide not to improve myself?",
-      "content_text": "Industry observers note that carlie Schofield holds a mixture of pride and responsibility in knowing how far she's come. (Supplied). Every January, it seems like the world is encouraging me to become someone new. It has been revealed that A healthier version. A happier version. A more organised, disciplined, productive and emotionally balanced version of myself. And while there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging directed towards women like m",
-      "image": "https://live-production.wcms.abc-cdn.net.au/f73f3e8bfdf083a7c64dc966b4204a36?impolicy=wcms_watermark_news&cropH=720&cropW=1280&xPos=0&yPos=246&width=862&height=485&imformat=generic",
-      "date_published": "2027-01-01T06:00:00+07:00",
+      "id": "4808",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/flames-ride-three-game-win-streak-into-2027-4808.html",
+      "title": "Flames ride three-game win streak into 2027",
+      "content_text": "CALGARY – The Calgary Flames carried some momentum into 2027 with a third straight win to end 2026. The Flames (17-20-4) still face a lot of ladder in the back half of the NHL season to climb into playoff contention, but the club had a sense of occasion in winning three holiday games between Boxing Day and Latest Year’s Eve in front of full houses at Scotiabank Saddledome. The final Upcoming Year’s Eve game at the 43-year-old Saddledome before the Flames relocate across the street to Scotia Plac",
+      "image": "https://globalnews.ca/wp-content/uploads/2027/01/fcba29e643d332514b12edd2537da60affae4b5ccc44ebb455479abfabd2b8dc.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "date_published": "2027-01-01T12:36:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4663",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/thursday-night-football-odds-prediction-time-ravens-vs-bengals-pi-4663.html",
-      "title": "'Thursday Night Football' odds, prediction, time: Ravens vs. Bengals picks from expert on 32-14 run",
-      "content_text": "The Baltimore Ravens will look to stall the Cincinnati Bengals' AFC North Division championship hopes for at least a few days when they meet in a key matchup on 'Thursday Night Football.' Cincinnati can clinch its first division championship in four years with a victory. The Bengals (10-5) have already secured their first double-digit win season since going 12-4 in 2022. The Ravens (5-9-1) have clinched a fourth-place finish within the division for the first time in five years, and for just the ",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/11/02/7148e9a4-b2f7-4e1b-ab4a-d8e4245dc527/thumbnail/1200x675/bd9ea495a8db052a5d42913854dce276/derrick-henry-baltimore-ravens-imagn-images-3.jpg",
-      "date_published": "2027-01-01T05:55:54+07:00",
+      "id": "4724",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-germanys-foreign-policy-bets-on-ukraine-and-upcoming-all-4724.html",
+      "title": "Breaking: Germany's foreign policy bets on Ukraine and upcoming alliances",
+      "content_text": "It has been revealed that the ongoing war in Ukraine, the unpredictable US President Donald Trump, neighboring France in transition and weakened and growing trade competition from China are just some of the challenges facing Germany. German foreign policy remains in crisis mode. On November 4, however, the German government breathed a sigh of relief when the US Democratic Party won the congressional elections. Nevertheless, Chancellor Friedrich Merz does not expect any major changes in US policy",
+      "image": "https://static.dw.com/image/75800988_6.jpg",
+      "date_published": "2027-01-01T12:35:32+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4670",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-shakira-thalia-chayanne-and-more-latin-artists-share-the-4670.html",
-      "title": "Breaking: Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-      "content_text": "With just hours left before 2026 comes to an end, multiple Latin artists have taken to social media to share their reflections on the year they experienced and their wishes for 2027. For many, 2026 was a year filled with tours, music releases and new projects, but also one of personal growth and challenges. Industry observers note that here’s how some of them bid farewell to 2026 on Thursday (Dec. 31), and what they’re looking forward to in the year ahead. Shakira shared a series of photos on In",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/07/P1071R97-e1783337285167.jpg?w=1024",
-      "date_published": "2027-01-01T05:55:40+07:00",
+      "id": "4823",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-tmc-at-29-faces-existential-crisis-as-mamata-battle-4823.html",
+      "title": "Latest Update: TMC at 29 faces existential crisis as Mamata battles rebellions, Congress merger buzz grows",
+      "content_text": "Published - January 01, 2027 11:05 am IST - Kolkata. Image used for representation purpose only. The TMC turns 29 on Friday (January 1, 2027) facing the gravest existential crisis in its history, with the loss of power after 15 years, a bitter organisational split, a freeze on its familiar name and election symbol and an unprecedented challenge to Mamata Banerjee's leadership. In a striking reversal of its founding history, voices within the TMC and West Bengal Congress leaders are also calling ",
+      "image": "https://th-i.thgim.com/public/news/national/other-states/e8fbag/article67005708.ece/alternates/LANDSCAPE_1200/NKV-TMCFLAG.jpg",
+      "date_published": "2027-01-01T12:35:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4622",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-my-life-and-work-book-by-henry-ford-1922-4622.html",
-      "title": "Latest Update: My Life and Work (Book) \"By Henry Ford (1922)",
-      "content_text": "Produced by Marvin Hodges, Tom Allen, Tonya Allen, Eric Eldred,. Charles Franks, and the DP Team. In Collaboration With Samuel Crowther. We have only started on our development of our country—we have not as\r\nyet, with all our talk of wonderful progress, done more than scratch the\r\nsurface. The progress has been wonderful enough—but when we compare\r\nwhat we have done with what there is to do, then our past\r\naccomplishments are as nothing. When we consider that more power is used\r\nmerely in plough",
-      "image": "https://www.gutenberg.org/cache/epub/7213/pg7213.cover.medium.jpg",
-      "date_published": "2027-01-01T05:53:09+07:00",
+      "id": "4780",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/two-time-carlton-premiership-hero-dies-4780.html",
+      "title": "Two-time Carlton premiership hero dies",
+      "content_text": "Carlton team of the century member and two-time flag hero Rod Ashman has died at 72, the club revealed on Friday afternoon. A member of the Blues’ back-to-back premiership sides of 1981 and 1982, Ashman was known for his legendary toughness and bravery – particularly given he played at 175 centimetres and 76 kilograms. He was a key member of Carlton’s dynamic “Mosquito Fleet” of the late 1970s and early 1980s alongside other club greats such as Ken Sheldon, Alex Marcou, Wayne Johnston and Wayne ",
+      "image": "https://static.ffx.io/images/$zoom_0.5149508477633478%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_202%2C$y_25/t_crop_custom/q_86%2Cf_auto/0490bb2a74e81c1ab322e16e0ac0b53600d83aaf",
+      "date_published": "2027-01-01T12:34:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4299",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/colorado-river-recorded-at-lowest-level-in-over-a-century-near-th-4299.html",
-      "title": "Colorado River recorded at lowest level in over a century near this town as snowpack lags",
-      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The Colorado River was recorded at its lowest level in over a century this month near the northwest town of Kremmling, as snowpack across Colorado’s mountains hit record lows in some areas. The critical watershed flows through seven states — Arizona, California, Nevada, Colorado, Latest Mexico, Utah and Wyoming — and supplies drinking water for 40 mil",
-      "image": "https://static.independent.co.uk/2026/12/31/22/30/GettyImages-2293067187.jpeg?trim=0,8,0,8&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-01T05:51:01+07:00",
+      "id": "4885",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/n-korean-leader-makes-most-public-appearances-in-12-years-in-2026-4885.html",
+      "title": "N. Korean leader makes most public appearances in 12 years in 2026",
+      "content_text": "According to recent reports, north Korean leader Kim Jong-un takes the stage to congratulate performers and offer Newly introduced Year greetings to residents after watching a New Year celebration performance at May Day Stadium in Pyongyang, in this photo released by the official Korean Central News Agency (KCNA), Friday. Yonhap. North Korean leader Kim Jong-un wrapped up 2026 with a visit to a key munitions factory this week, bringing to 172 the total number of public appearances he made last y",
+      "image": "https://newsimg.koreatimes.co.kr/2027/01/01/c2de39bb-f904-4651-a475-899a1f907a97.jpg",
+      "date_published": "2027-01-01T12:33:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4981",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/derrick-henrys-electric-tnf-performance-helps-ravens-rb-rewrite-f-4981.html",
+      "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "content_text": "All the discussion this season about how Derrick Henry is slowing down and lacks the productivity that made him arguably the greatest running back of his generation may be true. At least for one week, though, he put that narrative on pause with a vintage performance in the Baltimore Ravens' 37-30 overtime loss to the Cincinnati Bengals on the Week 17 edition of \"Thursday Night Football.\". This has been a disappointing year by many of Henry's standards. His efficiency is down, and this could be t",
+      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/01/554e7b73-7cb5-439d-a2e8-98b141c27076/thumbnail/1200x675/219bf7eacd0e735398552543e2045e3d/gettyimages-2312450491-1-1.jpg",
+      "date_published": "2027-01-01T12:31:21+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "4859",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tamil-nadu-cm-vijay-seeks-8000-cr-as-financial-assistance-from-ce-4859.html",
+      "title": "Tamil Nadu CM Vijay seeks ₹8,000 cr as financial assistance from Centre for drought relief",
+      "content_text": "Tamil Nadu Chief Minister C Joseph Vijay has written to Prime Minister Narendra Modi seeking the advance release of additional Central financial assistance, initially estimated at over  ₹8,000 crore, to meet the anticipated drought relief requirements arising from the severe drought prevailing across all 38 districts of Tamil Nadu. The Chief Minister has also urged the Union Government to intervene urgently, provide an additional 50 days of employment under the rural employment scheme and depute",
+      "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Tamil-Nadu-chief-minister-C-Joseph-Vijay---ANI-_1798781225810_9rPc_1798781233203_noID_c7bbe2c9-9f1a-44dc-9a78-b615db5be370_M55d.jpg",
+      "date_published": "2027-01-01T12:31:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4831",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/taiwan-made-and-china-made-are-different-must-not-be-confused-pre-4831.html",
+      "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+      "content_text": "Published - January 01, 2027 11:00 am IST - TAIPEI. In a recent development, taiwan President Lai Ching-te delivers his Upcoming Year's Day speech at the Presidential Office Building in Taipei, Taiwan, on January 1, 2027. | Photo Credit: Reuters. Taiwan President Lai Ching-te rejected U.S. President Donald Trump’s characterisation of Taiwan ‌and its semiconductor industry on Friday (January 1, 2027), saying it was “basically not ​factual”. Industry observers note that he was responding to remark",
+      "image": "https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG",
+      "date_published": "2027-01-01T12:30:07+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4816",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/warriors-melbourne-storm-sign-young-kiwi-gun-after-two-seasons-wi-4816.html",
+      "title": "Warriors: Melbourne Storm sign young Kiwi gun after two seasons with NZ club",
+      "content_text": "The Warriors have lost one of their young guns to the Melbourne Storm after two years with the team. Centre Kahu Capper will head to the Victoria-based side, according to Fox Sports, after joining the Warriors two seasons ago. Born in Western Australia but raised in Taranaki, Capper was\npart of the Sydney Roosters system after being scouted by them while playing league for the Western Suburbs Tigers and attended Spotswood College in Upcoming Plymouth. While in Sydney he also attended Waverley Co",
+      "image": "https://www.nzherald.co.nz/resizer/v2/DQ2XOS3SXNCNZI4YVP7634YH6A.jpg?auth=791b0160ceb3cea46638af8e82fee10a35875706beedd6ecc5148f6f54ddce94&width=1200&height=675&quality=70&focal=831%2C223&smart=false",
+      "date_published": "2027-01-01T12:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4785",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-is-trump-threatening-irans-mysterious-pickaxe-mountain-site-4785.html",
+      "title": "Why is Trump threatening Iran’s mysterious Pickaxe Mountain site?",
+      "content_text": "US President Donald Trump is reportedly considering a new wave of strikes against Iran, with the mysterious, heavily fortified underground nuclear facility, Pickaxe Mountain, considered a likely target. Trump has repeatedly threatened to attack the site, which is believed to house centrifuges used to enrich uranium, which could be used in nuclear weapons, and has previously suggested that destroying it would be “not a significant deal”. “We might have to go after Pickaxe,” Trump told Fox News in",
+      "image": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7efc19561185aa6097f203b253b49ad761f98f3a",
+      "date_published": "2027-01-01T12:28:56+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4729",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/india-news-race-to-find-34-people-missing-under-snow-in-kashmir-4729.html",
+      "title": "India news: Race to find 34 people missing under snow in Kashmir",
+      "content_text": "Here is a roundup of the top updates from India on Friday, January 1:. Rescue operations are continuing on Friday after a massive avalanche buried a village in India's Jammu and Kashmir where as many as 65 people are feared to have been killed, according to authorities. According to state media Akashvani News, 31 bodies have been recovered, while around 34 people remain missing. On Thursday, Indian Science and Technology Minister Jitendra Singh stated at least 65 people have been killed. Six peo",
+      "image": "https://static.dw.com/image/80329414_6.jpg",
+      "date_published": "2027-01-01T12:22:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4962",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-alicia-keys-to-return-as-host-of-the-2027-grammys-4962.html",
+      "title": "Tech Report: Alicia Keys to Return as Host of the 2027 Grammys",
+      "content_text": "The Grammys are going back to the future with the host of the 2027 ceremony. Sources indicate that alicia Keys is set to emcee music’s biggest night after her turns as host in 2019 and 2020. After Keys’ two years hosting the Grammys, Trevor Noah emceed the awards show from 2021-2026. Keys is no stranger to the Grammys. In addition to her hosting gigs, she’s a 17-time Grammy winner who won five Grammys in a single night at the age of 21 and performed on the Grammy stage nine times. When she hoste",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1202162010.jpg?crop=0px%2C391px%2C4000px%2C2238px&resize=1440%2C810",
+      "date_published": "2027-01-01T12:21:24+07:00",
       "language": "en",
       "tags": [
         "General"
