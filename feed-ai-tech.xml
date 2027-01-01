@@ -5,116 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:04:20 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 13:04:20 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:57:27 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:57:27 +0700</pubDate>
     
             <item>
-                <title>We scored Claude, GPT and our own engine on houses that already sold</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/we-scored-claude-gpt-and-our-own-engine-on-houses-that-already-so-4934.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/we-scored-claude-gpt-and-our-own-engine-on-houses-that-already-so-4934.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:55:33 +0700</pubDate>
-                <description>Disclosure: I'm the founder of Compr, one of the three systems in this benchmark. Industry observers note that pricing a house is a handy benchmark for an LLM with web search. The task is open-ended, and if the house later sells, the county records the right answer. We gave Claud...</description>
+                <title>Send an image to the Claude API in Python and work out what it costs</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/send-an-image-to-the-claude-api-in-python-and-work-out-what-it-co-5347.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/send-an-image-to-the-claude-api-in-python-and-work-out-what-it-co-5347.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:42:52 +0700</pubDate>
+                <description>Originally published on KBY Technologies. If you are adding image questions to a Python script or a small internal tool, we would read the size limits and the token formula below before you choose between base64, a URL and the Files API. Claude can read a photo, a chart or a scre...</description>
             </item>
             <item>
-                <title>AI and chip demand seen continuing to support Japanese economy in 2027</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-and-chip-demand-seen-continuing-to-support-japanese-economy-in-4882.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-and-chip-demand-seen-continuing-to-support-japanese-economy-in-4882.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:19:00 +0700</pubDate>
-                <description>Japan’s economy is expected to continue its moderate recovery in 2027, thanks to robust global demand for artificial intelligence and semiconductors, but it remains to be seen whether a planned tax cut can boost inflation-hurt private consumption. In 2026, surging energy prices s...</description>
+                <title>Why Installing 40+ AI Agent Skills Breaks Security and Context — Building an Offline Rust Auditor</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/why-installing-40-ai-agent-skills-breaks-security-and-context-bui-5355.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/why-installing-40-ai-agent-skills-breaks-security-and-context-bui-5355.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:42:29 +0700</pubDate>
+                <description>Third-party AI coding agent skills (SKILL.md folders plus helper scripts, lifecycle hooks, and MCP configs) look like harmless Markdown. They are not. In practice, they behave like executable supply-chain dependencies. When developers install 40 or more community skill packs blin...</description>
             </item>
             <item>
-                <title>Andy Cohen Slams AI During CNN’s ‘Upcoming Year’s Eve Live’: “That B*tch Is Not Our Friend”</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/andy-cohen-slams-ai-during-cnns-upcoming-years-eve-live-that-btch-4963.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/andy-cohen-slams-ai-during-cnns-upcoming-years-eve-live-that-btch-4963.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:04:58 +0700</pubDate>
-                <description>As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agre...</description>
+                <title>A Crystal web app made for AI agents, where I still get to write the fun part</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-5362.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/a-crystal-web-app-made-for-ai-agents-where-i-still-get-to-write-t-5362.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:42:00 +0700</pubDate>
+                <description>That's an ordinary web endpoint, shortened a little. One line, mcp_tool, also makes it a tool that an AI agent can call. According to recent reports, I like writing code like this, and I've published an essay about wanting to keep typing it. I also like handing a coding agent the...</description>
             </item>
             <item>
-                <title>Krillion: The daily trivia game Kiwis Google searched for more than the election results in 2026</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/krillion-the-daily-trivia-game-kiwis-google-searched-for-more-tha-4791.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/krillion-the-daily-trivia-game-kiwis-google-searched-for-more-tha-4791.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:00:00 +0700</pubDate>
-                <description>More Kiwis searched Google for “Krillion” in 2026 than they did for the slightly confusing results of this year’s general election. Krillion was also searched for more than Iran, despite the fallout of its conflict with the US dominating headlines, and 
-href="https://www.nzherald...</description>
+                <title>GAMA models v1: from-scratch Bosnian 2.4B/9B LLMs, 92.5% deterministic tool use, and LLM-written weight-space oracles</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/gama-models-v1-from-scratch-bosnian-24b9b-llms-925-deterministic--5366.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/gama-models-v1-from-scratch-bosnian-24b9b-llms-925-deterministic--5366.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:41:59 +0700</pubDate>
+                <description>We build GAMA — a small offline stack for Bosnian/BCS: from-scratch language models, a deterministic verifier (ELIZA-BOX), hybrid RAG over 10M chunks (gama-lite), a tool harness, and — latest in this release — weight-space oracle modules written directly by an LLM. All are custom...</description>
             </item>
             <item>
-                <title>AI dreams take stage at CES exhibit but fears lurk in background</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background-4832.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background-4832.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:48:16 +0700</pubDate>
-                <description>Published - January 01, 2027 10:18 am IST. At CES, the attention will be on glossy exhibits showing off AI-powered medical devices, toys and robots. File
-                                          | Photo Credit: Reuters. Thousands of companies, and the scandal-ridden CEO of chip ...</description>
+                <title>Google celebrates upcoming year by pushing up the price of the Pixel 11</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/google-celebrates-upcoming-year-by-pushing-up-the-price-of-the-pi-5330.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/google-celebrates-upcoming-year-by-pushing-up-the-price-of-the-pi-5330.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:30:00 +0700</pubDate>
+                <description>We're not far into 2027 and already there are price hikes to talk about: Google has pushed up the prices of its Pixel 11 handsets across the world, with countries including the US, the UK, Germany, Australia, and Japan amongst the markets affected. Industry observers note that th...</description>
             </item>
             <item>
-                <title>Industry News: Meta to pay Texas $150 million over Cambridge Analytica scandal</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-meta-to-pay-texas-150-million-over-cambridge-analyt-4844.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-meta-to-pay-texas-150-million-over-cambridge-analyt-4844.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:18:18 +0700</pubDate>
-                <description>Published - January 01, 2027 09:48 am IST. Meta denies any wrongdoing. File
-                                          | Photo Credit: Reuters. Meta on Thursday agreed to pay Texas $150 million to settle claims related to the Cambridge Analytica scandal, according to a court docum...</description>
+                <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-5310.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-5310.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+                <description>It has been revealed that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane li...</description>
             </item>
             <item>
-                <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-4966.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-4966.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
-                <description>It may be a fresh year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have the journal...</description>
+                <title>UP teacher exam row: After 8 days of protests, Yogi orders probe into AI claims</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/up-teacher-exam-row-after-8-days-of-protests-yogi-orders-probe-in-5226.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/up-teacher-exam-row-after-8-days-of-protests-yogi-orders-probe-in-5226.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:02:39 +0700</pubDate>
+                <description>After eight days of protests by aspirants who took the Trained Graduate Teacher (TGT) and Post Graduate Teacher (PGT) exams, claiming that artificial intelligence (AI) was used to prepare the question papers, the Uttar Pradesh government has intervened. It has set up a five-membe...</description>
             </item>
             <item>
-                <title>Another Wild Week in AI</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/another-wild-week-in-ai-4861.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/another-wild-week-in-ai-4861.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:59:10 +0700</pubDate>
-                <description>Industry observers note that “While there’s life there’s hope.” This observation is often attributed to Cicero and traced to the Bible, but I’m sure the cavemen noted it. While we’re here, we always have a chance. Recent findings suggest that artificial intelligence is finally ac...</description>
+                <title>Ram Madhav: In 2027, the AI singularity is upon us</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/ram-madhav-in-2027-the-ai-singularity-is-upon-us-5230.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/ram-madhav-in-2027-the-ai-singularity-is-upon-us-5230.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:00:03 +0700</pubDate>
+                <description>In a recent development, when Christopher Strachey, a computer scientist at the University of Manchester, used his spare time to design a computer programme in 1951 to play the game of checkers on his Ferranti Mark I computer, he did not realise he was unleashing a race to develo...</description>
             </item>
             <item>
-                <title>Korea's chip boom to continue in 2027; 4% GDP growth depends on global AI investments: bank chiefs</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depends-on-glob-4895.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depends-on-glob-4895.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:52:03 +0700</pubDate>
-                <description>From left, Lee Jae-keun, chairman of KB Financial Group, Jin Ok-dong, chairman of Shinhan Financial Group, Ham Young-joo, chairman of Hana Financial Group, Yim Jong-yong, chairman of Woori Financial Group, and Lee Chan-woo, chairman of Nonghyup Financial Group / Yonhap, Newsis. T...</description>
+                <title>Breaking: Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-5314.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-5314.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+                <description>According to recent reports, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards...</description>
             </item>
             <item>
-                <title>FCC grants second approval for an orbital AI data center</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-4905.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-4905.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
-                <description>American tech giant Starcloud gets permission to deploy 88,000 satellites for its constellation. Industry observers note that the Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. ...</description>
+                <title>Industry News: I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-i-swapped-all-my-productivity-apps-for-a-single-cla-5331.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-i-swapped-all-my-productivity-apps-for-a-single-cla-5331.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:45:17 +0700</pubDate>
+                <description>Recent findings suggest that dhruv Bhutani has covered the Android ecosystem since 2010, with a focus on smartphones, connected devices, and home networking. His reporting is informed by hands-on experience reviewing hundreds of smartphones and testing a wide range of smart home ...</description>
             </item>
             <item>
-                <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-4807.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-4807.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:32:22 +0700</pubDate>
-                <description>According to recent reports, uncle Doug Nicholls's family have lived off the ocean for generations. (ABC South East SA: Elsie Adamo). For thousands of years, First Nations people have determined the shift in seasons through the environment rather than calendars. There are six sea...</description>
+                <title>User details conning AI spambots out of about $960 in crypto after posing as their admin</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/user-details-conning-ai-spambots-out-of-about-960-in-crypto-after-5323.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/user-details-conning-ai-spambots-out-of-about-960-in-crypto-after-5323.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:40:00 +0700</pubDate>
+                <description>Fedia is a part of a group of linked forums, many running Lemmy, which is a free Reddit alternative. Anyone can run a server and, as they are decentralized, posts travel between them. The bots operate by posting comments that, at first glance, look helpful, usually carrying a lin...</description>
             </item>
             <item>
-                <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-4866.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-4866.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:14:23 +0700</pubDate>
-                <description>FILE PHOTO: An Anthropic (ANT) sign at One Times Square on the day Anthropic holds its initial public offering (IPO) at the NASDAQ Market site in New York City, US, November 19, 2026. REUTERS/Shannon Stapleton/File Photo. Dec 31 : Anthropic will audit its data collection practice...</description>
+                <title>Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/car-buyers-deploy-ai-agents-to-out-negotiate-car-dealerships-cutt-5324.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/car-buyers-deploy-ai-agents-to-out-negotiate-car-dealerships-cutt-5324.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:20:00 +0700</pubDate>
+                <description>AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which are quite adept at doing a lot of things, including negotiating with salespeople. Some car-buying websites like CarEdge a...</description>
             </item>
             <item>
-                <title>Tech billionaires build bunkers, AI goes rogue: How real are AI fears?</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-4904.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-4904.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:54:03 +0700</pubDate>
-                <description>Industry observers note that anxiety over artificial intelligence (AI) has grown rapidly over the past year as the technology has permeated nearly every aspect of daily life. A series of incidents involving AI agents deviating from their assigned goals, warnings from developers a...</description>
+                <title>Tell HN: You can't ever change your Anthropic email</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/tell-hn-you-cant-ever-change-your-anthropic-email-5363.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/tell-hn-you-cant-ever-change-your-anthropic-email-5363.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:02:37 +0700</pubDate>
+                <description>Industry observers note that I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-addr...</description>
             </item>
             <item>
-                <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-4921.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-4921.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:03:00 +0700</pubDate>
-                <description>Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing...</description>
+                <title>Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/walmart-embraced-metas-muse-amazon-blocked-it-but-let-in-instinct-5379.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/walmart-embraced-metas-muse-amazon-blocked-it-but-let-in-instinct-5379.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:01:00 +0700</pubDate>
+                <description>Industry observers note that “Our job isn’t to sell people more things—it’s to help them find the right things,” Noah Shinn, founder of the AI assistant Instinct, said on Dec. 21. It has been revealed that that day, Amazon began letting Instinct recommend products from its store ...</description>
             </item>
             <item>
-                <title>Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/google-deepmind-builds-new-machine-learning-models-it-says-could--4931.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/google-deepmind-builds-new-machine-learning-models-it-says-could--4931.html</guid>
-                <pubDate>Fri, 01 Jan 2027 07:20:00 +0700</pubDate>
-                <description>Google DeepMind has developed two AI systems designed to help electricity network operators manage bottlenecks without depending heavily on expensive generation adjustments. Named CANOS-PST and CANOS-Switch, the AI tools calculate equipment configurations capable of redirecting e...</description>
+                <title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/physical-ais-big-year-came-with-warning-signs-of-a-possible-slowd-5299.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/physical-ais-big-year-came-with-warning-signs-of-a-possible-slowd-5299.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:00:59 +0700</pubDate>
+                <description>From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small ...</description>
             </item>
 </channel>
 </rss>

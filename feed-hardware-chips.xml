@@ -5,9 +5,44 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:04:20 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 13:04:20 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:57:27 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:57:27 +0700</pubDate>
     
+            <item>
+                <title>Breaking: Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-open-source-driver-supports-using-nvidia-and-amd-gpus-wi-5307.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-open-source-driver-supports-using-nvidia-and-amd-gpus-wi-5307.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:40:00 +0700</pubDate>
+                <description>In a recent development, A sleek and affordable Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio and M4 Max Mac Studio. All that was needed was a USB4/Thunderbolt eGPU (and supporting hardware) and Jeff Geerling’s Windfall, which...</description>
+            </item>
+            <item>
+                <title>gpu-486: A PC that runs in a Vulkan compute shader</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/gpu-486-a-pc-that-runs-in-a-vulkan-compute-shader-5391.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/gpu-486-a-pc-that-runs-in-a-vulkan-compute-shader-5391.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:34:16 +0700</pubDate>
+                <description>It has been revealed that A PC that runs in a Vulkan compute shader. It boots Windows Server 2008 R2 with 224 CPUs on a GTX 1080 Ti, and FreeDOS, Linux and Windows NT 4 too. In a recent development, the processors, floating-point units, interrupt controllers, timers, disk control...</description>
+            </item>
+            <item>
+                <title>Industry News: Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-does-gaming-finally-have-its-own-db-cooper-after-4--5313.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-does-gaming-finally-have-its-own-db-cooper-after-4--5313.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+                <description>On August 18, a full three months before the console release of Grand Theft Auto 6, two video clips that looked very much like GTA 6 appeared online, along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, a...</description>
+            </item>
+            <item>
+                <title>Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/jensen-huang-donated-126-million-in-nvidia-stock-in-a-single-day--5374.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/jensen-huang-donated-126-million-in-nvidia-stock-in-a-single-day--5374.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:58:00 +0700</pubDate>
+                <description>Industry observers note that A month after getting his job back as Nvidia CEO, Jensen Huang has given away about $126 million in tech giant stock. But one-third of it went to an account the public can’t really follow. On Dec. 22, the living trust Huang shares with his wife, Lori,...</description>
+            </item>
+            <item>
+                <title>If Nvidia wants to course-correct its PR disaster, it needs to get the RTX 60 series right</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/if-nvidia-wants-to-course-correct-its-pr-disaster-it-needs-to-get-5338.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/if-nvidia-wants-to-course-correct-its-pr-disaster-it-needs-to-get-5338.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:30:00 +0700</pubDate>
+                <description>Industry observers note that if you've been following the news in recent weeks you won't have been able to escape Nvidia. The company's president and CEO, Jensen Huang, is embroiled in a scandal that saw him leave, and then return within a matter of days as the board course-corre...</description>
+            </item>
             <item>
                 <title>'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux</title>
                 <link>https://slametalbarkah.github.io/allnews5/artikel/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older--4924.html</link>
@@ -77,41 +112,6 @@
                 <guid>https://slametalbarkah.github.io/allnews5/artikel/open-source-nouveau-linux-driver-reaches-60-of-nvidias-binary-per-4081.html</guid>
                 <pubDate>Thu, 31 Dec 2026 20:20:00 +0700</pubDate>
                 <description>Industry observers note that linux fans with an Nvidia graphics card have always had a tricky choice: use the open-source Nouveau driver with limited performance, or bite the bullet and use the fast proprietary driver that often comes with installation headaches. That choice is s...</description>
-            </item>
-            <item>
-                <title>Tech Report: Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-budget-gtx-1650-unlocked-to-full-rtx-2070-core-count--4085.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-budget-gtx-1650-unlocked-to-full-rtx-2070-core-count--4085.html</guid>
-                <pubDate>Thu, 31 Dec 2026 20:00:00 +0700</pubDate>
-                <description>According to recent reports, A GeForce GTX 1650 owner, GitHub user ZuzeTt, has successfully used the free nv-uefi-unlocker tool to power on every CUDA core inside the Turing graphics card. This user's specific revision of the GeForce GTX 1650 employs the TU106 chip, the same one ...</description>
-            </item>
-            <item>
-                <title>Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-4089.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-4089.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:40:00 +0700</pubDate>
-                <description>Hong Kong Customs confiscated more than seven times as much smuggled silver in the first nine months of 2026 as in the whole of 2025, reports the South China Morning Post. The main reason behind the apparent surge in illicit silver trade is reportedly not the considerable increas...</description>
-            </item>
-            <item>
-                <title>9 Gaming Fresh Year's Resolutions You Might Actually Keep in 2027</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/9-gaming-fresh-years-resolutions-you-might-actually-keep-in-2027-4200.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/9-gaming-fresh-years-resolutions-you-might-actually-keep-in-2027-4200.html</guid>
-                <pubDate>Thu, 31 Dec 2026 19:00:22 +0700</pubDate>
-                <description>Fun game for your New Year’s Eve: Ask your fellow gamers about their New Year's resolution. We already know exactly how this will play out: Someone will say 1440p. Someone else will hold out for 4K. A Steam Deck owner will proudly announce their goal to be 1280x800, the exact res...</description>
-            </item>
-            <item>
-                <title>Breaking: Nvidia deepens Taiwan presence with US$45 million office investment</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-nvidia-deepens-taiwan-presence-with-us45-million-office--3623.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-nvidia-deepens-taiwan-presence-with-us45-million-office--3623.html</guid>
-                <pubDate>Thu, 31 Dec 2026 09:45:30 +0700</pubDate>
-                <description>Organization CEO Jensen Huang previously described Taiwan as the epicentre of the AI revolution, with the chip giant’s annual spending on the island expected to reach US$150 billion. This audio is generated by an AI tool. TAIPEI: Nvidia is deepening its presence in Taiwan with a ...</description>
-            </item>
-            <item>
-                <title>Breaking: What's in the chip bill that Trump notes he won't sign?</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-whats-in-the-chip-bill-that-trump-notes-he-wont-sign-4288.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-whats-in-the-chip-bill-that-trump-notes-he-wont-sign-4288.html</guid>
-                <pubDate>Thu, 31 Dec 2026 04:40:00 +0700</pubDate>
-                <description>A bill barring sales of advanced artificial intelligence chips to China and other U.S. rivals will become law on Friday without President Trump's signature, as Congress tightens export controls amid the ongoing Nvidia scandal. It has been revealed that the legislation reflects on...</description>
             </item>
 </channel>
 </rss>
