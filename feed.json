@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews5/feed.json",
   "items": [
     {
-      "id": "5484",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-iran-us-war-latest-explosions-reported-in-two-citie-5484.html",
-      "title": "Latest Update: Iran-US war latest: Explosions reported in two cities including Tehran hours after Trump threatened strikes",
-      "content_text": "In a recent development, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Donald Trump has confirmed fresh strikes on Iran, “the likes of which has rarely been seen in the Modern Day Military Era”, ending months of stalemate. Explosions have been heard in multiple Iranian cities, including Tehran, as the US president announced a “missile, aerial, and drone attack.” Strikes have been reported in Tehran, Tabriz, Mashhad and a",
-      "image": "https://static.independent.co.uk/2026/12/30/03/2026-12-30T030259Z_662537310_RC20IPARSFON_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY.JPG?trim=10,0,10,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-02T06:23:50+07:00",
+      "id": "5894",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-israeli-forces-launch-military-strikes-against-iran-5894.html",
+      "title": "US-Israeli forces launch military strikes against Iran",
+      "content_text": "US President Donald Trump has revealed heavy airstrikes against Iran where explosions ripped through the capital Tehran and other cities, AFP journalists and local state media mentioned. Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era”. Trump warned that if Iran follows through on frequent suggestions that it could retaliate by hitting regional energy facilities",
+      "image": "https://www.nzherald.co.nz/resizer/v2/IVBV5LHPUVBU5FWEDAFZLATWJY.jpg?auth=12e8f9acf25273e9a5ba9d1de44c69e00a263962be8248b5fec1116844a4c681&width=1200&height=675&quality=70&smart=true",
+      "date_published": "2027-01-02T12:25:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6003",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html",
+      "title": "Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables",
+      "content_text": "When building a humanoid robot BOM or comparing actuators across suppliers, raw datasheets rarely agree on units, test conditions, or what is actually included in a quoted price. Industry observers note that while compiling RoboPartsDB, an open hardware reference covering 69 SKUs across 27 primary suppliers, we ran into four recurring schema traps that break naive comparison spreadsheets. We published the normalized tabular dataset under CC BY 4.0 at https://github.com/poirot1226/robopartsdb-ope",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ybt3i0gokk0e14m1i7z.png",
+      "date_published": "2027-01-02T12:25:20+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6004",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html",
+      "title": "Options get pricier before results. I tested whether the sector matters.",
+      "content_text": "Sources indicate that options usually get pricier before a company reports. Traders call it the IV run-up. Then comes the sector story: IT does it more, metals barely move. According to recent reports, A reader bet on Substack that half of those stories would not survive a test. So I ran it. The implied volatility of the at-the-money option (Black-76, from NSE end-of-day prices), at the last close before the results and 10 trading days earlier, same expiry both times. 2,975 results announcements",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzksziorw5xjbeko6v9mt.png",
+      "date_published": "2027-01-02T12:25:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6006",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html",
+      "title": "Reverse-Engineering Cordless Tool Pack Swelling and Premature Cutoffs Into an Automated Pre-Freeze BOM and 1 kHz ACIR Validator",
+      "content_text": "When a cross-border cordless power-tool brand absorbs a spike in month-nine warranty returns—swollen shrink sleeves, mid-cut thermal shutdowns, and chargers rejecting half-full packs—the root cause almost always traces back to a silent tolerance failure before production freeze. In field tear-downs, the BMS rarely failed first. Instead, two procurement shortcuts collided inside a high-current 5S2P pack: an energy-class cell was substituted into a high-rate slot, or unbinned trays from mixed prod",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2gi8p0ytznfeursjeta0.png",
+      "date_published": "2027-01-02T12:25:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6010",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html",
+      "title": "Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want",
+      "content_text": "How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart \"Aa\" and \"BB\", which share hashCode 2112. Recent findings suggest that \"How does HashMap work internally?\" is one of the most common Java interview questions. It comes up for freshers and for developers with ten years of experience. Many candidates say \"it uses hashing\" and stop there, and that answer rarely gets the job. In this article you'll get the full answer in plain words, see it work in real code, and learn th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png",
+      "date_published": "2027-01-02T12:24:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6014",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html",
+      "title": "Backups for a Small Minecraft Server: The 3-2-1 Rule Without the Enterprise Budget",
+      "content_text": "According to recent reports, nobody thinks about backups while the server is running fine. You think about them the first time a datapack corrupts a world, a plugin upgrade eats your player data, or a griefer with a hacked client turns spawn into a crater — and the only copy of your world is the broken one. I run small Paper servers and publish plugins as Its2Pawan, and the backup setup I recommend to every small server owner fits on an index card. It is the old 3-2-1 rule, shrunk to hobby size:",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj30txo8jnrb4dva7loje.png",
+      "date_published": "2027-01-02T12:24:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6013",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html",
+      "title": "How I built a 20-page printable coloring & activity book for 2027",
+      "content_text": "I make printable workbooks under the name OYU Lab, and this week I finished a 20-page coloring & activity book for 2027 starring two original Korean country cats: Chippang & Goppang and their fifteen-member country-cat family. It's a single A4 PDF — 10 coloring pages, 6 activity pages, a 2027 wish worksheet and an answer key — built on a zero-budget, local-only toolchain. Below is what's inside, how the pages were made and checked, and a free 3-page sampler you can print today. 10 coloring pages",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6qqorbuubdo62983y6dt.png",
+      "date_published": "2027-01-02T12:24:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6015",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html",
+      "title": "Auditing Docs, QA & Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)",
+      "content_text": "Technical writers maintaining Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, or Confluence docs, QA engineers filing Jira and Linear bug reports, and support or compliance teams sharing customer screenshots on macOS run into the same two leak problems every week:. To fix the first half automatically in CI and pre-commit, we just published docs-screenshot-guard@1.0.1 (MIT, zero dependencies, Node 18+). Run it on any docs, help-center, or QA asset directory without installing dependencies:. Runn",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzu00nhiw485pnskd361z.png",
+      "date_published": "2027-01-02T12:24:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6017",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html",
+      "title": "Tech Report: Delete Email Suppression With Checked Outcomes (3 Healthtech Notification States)",
+      "content_text": "Keep suppression removal separate from delivery state when routing a healthtech contact form to the right support queue. The deciding constraint is delivery reliability: removing a block does not establish that a support acknowledgment reached its recipient. In a recent development, short answer: validate the address, authorize the change in your backend, and inspect the deletion result's email, deleted, and found fields. Preserve the support request even if notification eligibility remains unre",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Falefbilkft2qpvm9ntlu.png",
+      "date_published": "2027-01-02T12:24:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6019",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html",
+      "title": "How to Choose the Right AI Tools for Your Developer Workflow in 2027",
+      "content_text": "Industry observers note that AI tools have become a regular part of software development. Whether you are building a website, fixing bugs, writing documentation, or testing an application, there is probably an AI tool that can help. But finding the right one is not always easy. In a recent development, some tools are great at generating code but struggle with debugging. Others work well for small projects but become less useful when dealing with larger codebases. There are also tools that look i",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55jvgx41voplfuw5cigc.png",
+      "date_published": "2027-01-02T12:23:56+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6020",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/automating-bearing-housing-bom-validation-before-mixed-container--6020.html",
+      "title": "Automating Bearing Housing BOM Validation Before Mixed-Container Shipment Freeze",
+      "content_text": "Recent findings suggest that when a cement plant or aggregate quarry consolidates twenty-eight SKUs into a single 20-foot container—mixing SNL500 split plummer blocks, heavy SD3100 housings, UCP and UCF mounted units, spare H300 adapter sleeves, and three different casting alloys—manual spreadsheet review almost always misses a subtle mismatch. One wrong shaft tolerance assumption or one omitted locating ring pair turns a smooth shutdown into a three-week wait for air freight. It has been reveal",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe3ldaotpinz2sv2z3pi6.png",
+      "date_published": "2027-01-02T12:23:50+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6022",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html",
+      "title": "Enriching Domain Lists in n8n Without Headless Browsers (Python + Apify + MX Filtering)",
+      "content_text": "When you export tech giant websites from Google Maps, a directory, or an older CRM list, the messy part starts after you have the URLs:. I built a lightweight HTTP-first Apify Actor in Python (siteintel/siteintel-b2b-enricher) and put together a minimal 4-node n8n workflow (n8n-templates/google-maps-to-siteintel.json) that filters out unbillable or dead-MX domains before they reach downstream nodes. The template wires four standard nodes:. From the true output, you can append rows to Google Shee",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp9uym73t9xicu2t12at6.png",
+      "date_published": "2027-01-02T12:22:35+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5995",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html",
+      "title": "Breaking: Google rings in 2027 with a nasty surprise for Pixel 11 buyers",
+      "content_text": "It has been revealed that I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech events like MWC and IFA. Carrying both a Samsung or Pixel flagship and an iPhone as daily drivers gives me deep insight into how Android works and how it compares to iOS. I also closely follow Google’s AI efforts, explor",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/google-pixel-11-pro-back-rock.JPG?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T12:21:59+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "5918",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html",
+      "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+      "content_text": "Published - January 02, 2027 10:51 am IST - Fresh Delhi. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. Air India, Air India Express, and IndiGo's international flights were disrupted, and at least five services were cancelled on Saturday (January 2, 2027) following airspace curbs in the wake of fresh attacks by the U.S. and Israel on Iran as well as retaliatory strikes. Also read: U.S.-Israel strikes on Iran LIVE updates. At least three flights of",
+      "image": "https://th-i.thgim.com/public/news/national/252qvv/article71882681.ece/alternates/LANDSCAPE_1200/iStock-157588454.jpg",
+      "date_published": "2027-01-02T12:21:50+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6007",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/pi-web-6007.html",
+      "title": "Pi Web",
+      "content_text": "It has been revealed that local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Pi Web requires Node.js 22.19.0 or newer. Check your version with node --version, then run:. If no browser opens, go to http://127.0.0.1:30141. To install the pi-web command globally:. To patch, run pi-web stop, then pi-web update.",
+      "image": "https://opengraph.githubassets.com/7b187ca1054f1ae9484be545f736d8c7ef021e7a868853b60f09c7589bed5de1/agegr/pi-web",
+      "date_published": "2027-01-02T12:20:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5883",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-a-look-at-the-mother-of-all-bombs-that-the-us-milit-5883.html",
+      "title": "Industry News: A look at the ‘mother of all bombs’ that the US military states it used against Iran",
+      "content_text": "Follow our live coverage of US strikes on Iran here. Alexandria, Virginia: As the United States and Israel renewed major combat operations against Iran, the American military remarked it turned to a rarely used and extremely powerful weapon for the first time in the war – what has been dubbed the “mother of all bombs”. US Central Command noted on social media Friday that the military dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island in the Strait of Hormuz that Iran’s par",
+      "image": "https://static.ffx.io/images/$zoom_1.8514%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_87/t_crop_custom/q_86%2Cf_auto/f4cbcaf0f825273740574fe8e895833d069fd73e",
+      "date_published": "2027-01-02T12:19:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5924",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-again-5924.html",
+      "title": "A look at ‘mother of all bombs’ that U.S. Military says it used against Iran",
+      "content_text": "Updated  - January 02, 2027 10:42 am IST - Washington. In this image from video released by U.S. Central Command, an explosion from a GBU-43 Massive Ordnance Air Blast munition is seen on an Iranian island, according to the U.S. military, during renewed attacks, Saturday, Jan. 2, 2027. | Photo Credit: AP. As the United States and Israel renewed major combat operations against Iran, the American Military said it turned to a rarely used and extremely powerful weapon for the first time in the war —",
+      "image": "https://th-i.thgim.com/public/incoming/644mna/article71882662.ece/alternates/LANDSCAPE_1200/AP01_02_2027_000038B.jpg",
+      "date_published": "2027-01-02T12:09:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6031",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html",
+      "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
+      "content_text": "A repo-owned mechanical brake, with an audit trail, for AI coding agents. Apache-2.0, one Go binary that runs open source scanners, on your machine or in any CI. Free, no account, and your\nsource code is sent to no vendor. No language model decides a verdict. 60-second demo | Install | Compare | Honest limits | Documentation | AI coding agents | Self-hosting. Industry observers note that first, what it is not: a proof that your code is safe. It misses things, and it finds them only with rules an",
+      "image": "https://opengraph.githubassets.com/1b726e28cd3581bd5a005b1355bae77786239f6d5e786fa7230b165ed2a70e18/Nguyenybin2015/wardori",
+      "date_published": "2027-01-02T12:08:50+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "5923",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks-explain-5923.html",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "content_text": "Updated  - January 02, 2027 10:37 am IST. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. According to recent reports, the story so far: The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, on December 29. It suggests changes to the Geographical Indications of Goods (Registration and Protection) Act, 1999, dealing with who can exercise rights over a GI, overseas recognition, tightening anti",
+      "image": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
+      "date_published": "2027-01-02T12:06:54+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "5526",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/road-toll-hits-1300-for-2026-with-basic-errors-blamed-5526.html",
-      "title": "Road toll hits 1300 for 2026, with ‘basic errors’ blamed",
-      "content_text": "Australia’s road toll for 2026 has hit a tragic final tally of 1300 with the death of a man on New Year’s Eve. Emergency services were called to Edgeware Road in Sydney following reports a car had crashed into a wall at low speed about 4.10pm. An 88-year-old man was treated by paramedics but died at the scene. It brought the number of people who lost their lives on NSW roads to 336, compared to 346 in 2025. In Queensland, the final tally was 300, compared to 306 the previous year. The unofficial",
-      "image": "https://static.ffx.io/images/$zoom_0.6128472222222222%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/5abce709cea5e312bb86d0599f864456a2fc9632",
-      "date_published": "2027-01-02T06:23:46+07:00",
+      "id": "6009",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html",
+      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+      "content_text": "InfoQ Homepage\nNews\nRune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Jan 02, 2027\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read. According to recent reports, unstable Build has open-sourced Rune, a native, GPU-accelerated integrated development environment written in Go, under the GPLv3. According to the announcement by founder ernestrc, the release pairs a character-grid architecture with an optional revenue-sharing program for co",
+      "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg",
+      "date_published": "2027-01-02T12:05:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "5887",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/cummins-and-teammates-address-sandpaper-forum-as-greenberg-accept-5887.html",
+      "title": "Cummins and teammates address sandpaper forum as Greenberg accepts toll on players",
+      "content_text": "Australian captain Pat Cummins has addressed the independent Sandpaper forum, as Cricket Australia chief executive Todd Greenberg conceded the resurfacing of the 2018 scandal was bound to have taken a toll on members of the Test side. Sources speaking on the condition of anonymity due to the confidential nature of the forum’s interview process have told this masthead that Cummins, along with several other Australian players, recently fronted Fiona McLeod SC around the Boxing Day Test in Melbourn",
+      "image": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_49/t_crop_custom/q_86%2Cf_auto/6ee5c55d4659dc9677d87d2d862f57ffe3a7e898",
+      "date_published": "2027-01-02T12:03:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5721",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/this-wireless-dolby-atmos-home-theater-system-can-deliver-1588-ch-5721.html",
-      "title": "This wireless Dolby Atmos home theater system can deliver 15.8.8-channel sound in a modular setup",
-      "content_text": "I do like it when tech firms ask the big questions. Why are we here? Where in the world is Carmen Sandiego? Can you really get a high-end home theater surround system without needing a powerful AV receiver in the middle of it? Ultimea can't answer the first two questions, but it may well have answered that last one with its latest Sphere X Pro and Sphere X Pro Max systems. The Sphere X Pro and Pro Max are wireless, modular and AV receiver-free, expanding on what we've already seen in some of the",
-      "image": "https://cdn.mos.cms.futurecdn.net/HW4Q4cDi6VqAuaC6LjHvie-2048-80.jpg",
-      "date_published": "2027-01-02T06:22:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5729",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/discrete-transactions-oracle7s-no-undo-update-measured-on-734-and-5729.html",
-      "title": "Discrete Transactions: Oracle7's No-Undo Update, Measured on 7.3.4 and 26ai",
-      "content_text": "Sources indicate that in Can We Actually Achieve NOLOGGING?, I measured the redo generated by DML on 26ai. One conclusion carries over from 2013: on a permanent table, a conventional change writes undo, and that undo is itself protected by redo. Temporary undo removes this for Global Temporary Tables. For regular tables, conventional DML in 26ai has no undo-free path. Industry observers note that oracle once had one. In Oracle7, DBMS_TRANSACTION.BEGIN_DISCRETE_TRANSACTION started a transaction t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpa26l5d8crnbugpgdyfi.png",
-      "date_published": "2027-01-02T06:21:56+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5441",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/the-papers-nigel-weds-in-secret-and-power-struggle-over-oil-5441.html",
-      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
-      "content_text": "In a recent development, the Sun carries a picture of Reform UK leader Nigel Farage and his fresh wife Laure Ferrari as it says the pair wed \"in secret\". \"No1 Brexiteer hitched again..& she's French!\", the tag line reads. The paper says they told guests it was a New Year's Eve party . \"Farage's European union\" is the headline for the lead picture on the Daily Telegraph front page. Its main story however notes \"Whitehall on alert for power firm collapses\". It says officials are preparing to inter",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f86/live/4dbe5f40-0632-11f2-8d28-5bc5d2f98eb5.jpg",
-      "date_published": "2027-01-02T06:21:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5732",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-same-prompt-4-ai-video-models-first-take-the-pretties-5732.html",
-      "title": "Tech Report: Same prompt, 4 AI video models, first take: the prettiest runner ran into the sea",
-      "content_text": "I gave the same five prompts to four AI video models and kept the first finished take from each. My first pass, by looks, gave four of the five scenes to Grok. Then I watched every clip again second by second, and those four winners changed. Seedance now has three scenes, the $0.15 Omni clip has one, and one scene has no winner at all. Grok still has the prettiest pictures. It won nothing. Disclosure: I run Turbogen, a site that sells pay per clip access to all four of these models, so weigh my ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F724m386z8cq50l2cd1vf.png",
-      "date_published": "2027-01-02T06:21:38+07:00",
+      "id": "5864",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html",
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "content_text": "For some startups, the most vital artificial intelligence hire right now isn't a software engineer — it's a domain expert. London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't have a technical degree, either. \"Our software can only blueprint a brilliant event if someone who has spent years doing it teaches it what good looks like,\" Porter-Jones told CNBC. Companies are discovering that enginee",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579832-1798795561042-gettyimages-1398879410-doner5_21872retocada.jpeg?v=1798795592&w=1920&h=1080",
+      "date_published": "2027-01-02T12:01:01+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "5736",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/most-caches-in-system-design-are-an-apology-for-a-missing-index-5736.html",
-      "title": "Most caches in system design are an apology for a missing index",
-      "content_text": "In a recent development, I'm a senior software engineer. I've run more than 150 interviews, and I built a system design interview prep site on the side. The box I question most is the Redis one, because it usually appears before anyone has said how many reads there are. Here's how I decide whether a cache belongs there. Recent findings suggest that 10 million daily consumers, ten product pages each. That's about 1,200 reads per second, maybe 6,000 at peak. Those are primary key lookups, mostly o",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fihn7ifglxdod942ipt22.png",
-      "date_published": "2027-01-02T06:18:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5738",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/decoding-cs2s-new-crosshair-codes-in-30-lines-of-javascript-5738.html",
-      "title": "Decoding CS2's new crosshair codes in 30 lines of JavaScript",
-      "content_text": "On September 30, 2026, Counter-Strike 2 switched to a newly introduced crosshair code format. The old codes looked like CSGO-xxxxx-xxxxx-xxxxx-xxxxx-xxxxx. The new ones are a single string:. That one is s1mple's. We needed to read these codes in the browser for a crosshair tool on our gaming site, so here is how the format works. Sources indicate that the byte layout comes from csgo-sharecode, an MIT-licensed library by akiver. If you need a package for production, use that one. This post was wr",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv3x36sza5617lzgtqxyy.png",
-      "date_published": "2027-01-02T06:18:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5598",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-israel-strikes-on-iran-live-updates-iranian-state-media-report-5598.html",
-      "title": "U.S.-Israel strikes on Iran LIVE updates: Iranian state media reports explosions in Tehran and other cities",
-      "content_text": "Updated  - January 02, 2027 04:53 am IST. Industry observers note that the apparent attacks come after months of relative quiet in the 10-month war that started with US and Israeli strikes that killed much of the Islamic Republic’s top leadership, including its supreme leader. | Photo Credit:  \n                          Reuters. According to recent reports, iranian state media reported explosions across the nation, including the capital, Tehran, early on Saturday, as tensions between the U.S. an",
-      "image": "https://th-i.thgim.com/public/incoming/i8a078/article71881678.ece/alternates/LANDSCAPE_1200/2026-02-09T163238Z_1761789918_RC2W7FAUJW2G_RTRMADP_3_USA-IRAN-HORMUZ.JPG",
-      "date_published": "2027-01-02T06:18:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5741",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-the-empty-program-that-exposed-a-startup-regression-in-b-5741.html",
-      "title": "Breaking: The empty program that exposed a startup regression in Bibo",
-      "content_text": "It has been revealed that an empty Bibo file took 57.70 ms to run in 2.11.0 and 60.49 ms in 2.12.0. That small difference mattered because the same startup work happened on every command-line invocation. A benchmark that launches a fresh process for each program also pays that cost every time. Sources indicate that A separate set of 21 instrumented launches revealed two extra imports in 2.12.0. The median self times for bibo.bindings and __future__ were 1.27 ms and 1.62 ms. Adding those medians ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fghyq6qhth3kfjwm4uq2z.png",
-      "date_published": "2027-01-02T06:17:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5740",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-our-cad-tests-checked-every-size-and-missed-that-the--5740.html",
-      "title": "Tech Report: Our CAD Tests Checked Every Size and Missed That the Hook Was on the Wrong Side",
-      "content_text": "Three CAD models that TechDraw AI generated on 1 January 2027 passed every check we had written: one valid solid, a wide enough gap, no thin walls. All three were still wrong. The hook that should hang under the desk was in front of it. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a photo of a part into a dimensioned drawing and a written description into a 3D STEP model. This is a classic testing mistake, just in 3D. We asserted on values and never on relation",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftechdrawai.com%2Fblog%2Ffig%2Fhow-to-get-a-prototype-made%2Fheadphone-hook-3d-model.webp",
-      "date_published": "2027-01-02T06:17:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5743",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/my-2027-developer-goals-scaling-open-source-projects-shipping-bet-5743.html",
-      "title": "My 2027 Developer Goals: Scaling Open-Source Projects, Shipping Better UX, and Building with AI",
-      "content_text": "DEV Fresh Year Challenge Writing Submission 🎉. This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027. As 2026 wraps up, I wanted to take a moment to look back at what I actually shipped this year and write down concrete, measurable goals for 2027. For me, 2026 was the year I stopped leaving side projects stuck on local branches and started shipping real software to production — from Brazil, in public, and open source. According to recent reports, this past year tau",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqyleu6tb6xm2u42l6vnp.png",
-      "date_published": "2027-01-02T06:17:32+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5725",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-openais-gpt-63-astra-can-apparently-guess-what-your-5725.html",
-      "title": "Latest Update: OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen",
-      "content_text": "OpenAI's GPT-6.3 Astra has reportedly identified handwritten words using audio recordings of someone writing, without receiving photographs or other visual information. An independent researcher tested the model's ability to interpret sounds generated when a pen moves across paper, producing several correct predictions. The experiment also involved another individual whose handwriting recordings had never been supplied to the model during its initial testing. The researcher initially instructed ",
-      "image": "https://cdn.mos.cms.futurecdn.net/9f5GgcRNGY3TNmUhsNVL6X-1500-80.jpg",
-      "date_published": "2027-01-02T06:15:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5799",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/cj-carr-shakes-off-adversity-to-lead-notre-dame-past-iowa-in-coll-5799.html",
-      "title": "CJ Carr shakes off adversity to lead Notre Dame past Iowa in College Football Playoff",
-      "content_text": "ARLINGTON, Texas -- There was a moment at the beginning of the second half that could have broken Notre Dame. In a recent development, quarterback CJ Carr dropped back to throw and was pressured. He tried to get a pass off, an ill-advised decision as Iowa linebacker Cam Buffington nabbed the ball and returned it for a touchdown. When he returned to the sideline, Carr didn't even have a moment to think. Teammate after teammate came to him, a captain and one of the best players in the nation. We'v",
-      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/01/912e7a64-5209-4196-9318-da8d9bceb114/thumbnail/1200x675/8417685b0abac8cbeabcf15a3a0a3402/cj-carr-cfp-1.jpg",
-      "date_published": "2027-01-02T06:10:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5529",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/live-explosions-heard-in-iran-as-trump-reportedly-weighs-strike-5529.html",
-      "title": "Live: Explosions heard in Iran as Trump reportedly weighs strike",
-      "content_text": "Choose what information you see below by using filters. Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, an Axios reporter said in a post on X, citing sources. Here is the full statement from US President Donald Trump's Truth Social post, in which he claimed responsibility for the strikes:. In a recent development, this evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day ",
-      "image": "https://live-production.wcms.abc-cdn.net.au/3ab40ed7db551fa32ed1446101fe775c?impolicy=wcms_watermark_news&cropH=1987&cropW=3532&xPos=0&yPos=103&width=862&height=485&imformat=generic",
-      "date_published": "2027-01-02T06:08:27+07:00",
+      "id": "5868",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-for-5868.html",
+      "title": "Trump warns Iranian strikes not finished amid Burnham’s appeal for restraint",
+      "content_text": "Get our award-winning daily news email featuring exclusive stories, opinion and expert analysis. According to recent reports, I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. US President Donald Trump warned renewed military action against Iran was “not finished by a long shot” despite calls from Prime Minister Andy Burnham for “restraint on all sides”. The PM had pressed for “all alternatives to military action” against the Middle Easter",
+      "image": "https://static.standard.co.uk/2027/01/02/03/3fa89b29f759d49f74da8eff286fff3bY29udGVudHNlYXJjaGFwaSwxNzk4OTQ3NDI0-2.86809668.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T12:00:17+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "5803",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/college-basketball-picks-schedule-predictions-for-florida-vs-texa-5803.html",
-      "title": "College basketball picks, schedule: Predictions for Florida vs. Texas and more Top 25 games",
-      "content_text": "Conference play is here. Buckle up because home-court advantage is a very real thing in college hoops. Saturday's slate features 137 (!!) clashes between Division I teams. Every Big 12 team will play. Every SEC team will also suit up. Sixteen of the 18 Big Ten teams are facing off. That means we have some absolutely elite games at the top of the scouting report. The cupcakes are gone; it's big-boy hoops now. Let's dive into the weeds for Saturday's most-anticipated games. 1:30 p.m. on CBS, CBSSp",
-      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/01/5d850759-73b0-49f2-933b-3dda251c186f/thumbnail/1200x675/9db069a4647873ad067e2783b891dfa3/texas-florida.jpg",
-      "date_published": "2027-01-02T06:08:00+07:00",
+      "id": "5910",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-fonterras-high-stakes-bet-on-foodservice-growth-in--5910.html",
+      "title": "Industry News: Fonterra’s high-stakes bet on foodservice growth in China after $4.2b brand sale to Lactalis",
+      "content_text": "Industry observers note that as we look back on 2026, we’re republishing some of the NZ Herald’s best stories of the year. This was one of them - it was first published on June 25, 2026. At Shanghai’s huge National Exhibition and Convention Centre, where the Bakery China trade show sprawls across multiple halls,\nFonterra has come to make a point. The Kiwi dairy co-operative is out to prove that a leaner, more focused business model without its high-profile global consumer brands can deliver bett",
+      "image": "https://www.nzherald.co.nz/resizer/v2/ON3QTF4BPVH6LBA5TBZS2A77NE.jpg?auth=5f021f2307e070a45f7996ff57b00eecad91bfbefa90ef54abde43d31d5beda9&width=1200&height=675&quality=70&focal=729%2C618&smart=false",
+      "date_published": "2027-01-02T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "5907",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-you-should-never-ignore-heavy-legs-and-swollen-ankles-in-hot--5907.html",
+      "title": "Why you should never ignore heavy legs and swollen ankles in hot weather",
+      "content_text": "Recent findings suggest that put your legs up this summer to help encourage healthy circulation in the heat. Photo / 123rf. Without careful management, symptoms can go from aches and pains to serious and even deadly complications. As we get further into the summer months, you may be noticing that you’re more prone to developing bulging veins or swollen ankles or have heavier, achier legs. Sources indicate that these are all smaller signs\nof chronic venous disease, a condition in which the walls ",
+      "image": "https://www.nzherald.co.nz/resizer/v2/X3OEUFG25VDX3MXOS5AH6PR4F4.jpg?auth=47bfe91d6be44debf74b393d4152e32b6c49a3a189fa333f27f8b59476f80bf5&width=1200&height=675&quality=70&focal=1216%2C648&smart=false",
+      "date_published": "2027-01-02T12:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5623",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/india-committed-to-boosting-friendly-longstanding-ties-with-the-m-5623.html",
-      "title": "India: Committed to boosting friendly, longstanding ties with the Maldives",
-      "content_text": "INDIA ON Friday remarked it is “committed to friendly and longstanding” ties with the Maldives and will continue to work towards maintaining and strengthening them. The statement comes two days after Maldives President Mohamed Muizzu remarked his government will not allow a “neighbouring country to exert influence over his country or use its position to harm it”. Industry observers note that delhi’s response is being seen as an exercise in diplomatic restraint. It is aimed at tamping down the ro",
-      "image": "https://images.indianexpress.com/2027/01/Untitled-Design-20_20270101230530.png",
-      "date_published": "2027-01-02T06:05:51+07:00",
+      "id": "6035",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html",
+      "title": "Qualcomm's SME Implementation",
+      "content_text": "Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme tackles this on the CPU side by implementing Arm’s SME instruction set extension, in a similar fashion to Apple’s M4 or Arm’s C2-Ultra. SME and streaming SVE instructions go to an offcore accelerator shared by cores within a cluster. Qualcomm calls this block the Qualcomm Matrix Engine, or QMX. QMX services its cluster’s six cores via 6-way SM",
+      "image": "https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png",
+      "date_published": "2027-01-02T11:56:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5643",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/what-causes-deja-vu-why-your-brain-makes-you-feel-like-youve-been-5643.html",
-      "title": "What causes deja vu? Why your brain makes you feel like you’ve been here before",
-      "content_text": "This spooky feeling is challenging to study, but scientists have found some notable patterns. Recent findings suggest that walk on a street you’ve never been to before, but somehow it feels as if you have. A person you’ve never met suddenly seems familiar. Almost everyone experiences deja vu. Why? According to recent reports, french for “already seen,” deja vu results from a “brief mismatch” in the brain that generates “a false sense of familiarity,” remarked Dr Jean Khoury, a neurologist at the",
-      "image": "https://dam.mediacorp.sg/image/upload/s--R9XE2gLc--/c_crop,h_900,w_1600,x_0,y_386/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/28/sci-deja-vu-0.jpg?itok=oaN8wPC2",
-      "date_published": "2027-01-02T06:05:47+07:00",
+      "id": "6041",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-james-camerons-r-rated-137-minute-sci-fi-action-mas-6041.html",
+      "title": "Industry News: James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "content_text": "It has been revealed that in an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post-Avengers: Endgame movies of the Marvel Cinematic Universe, its final battle became a disconnected CGI fest that was hard to follow. For Teenage Mutant Ninja Turtles: The Secret of the Ooze, the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself before a fight could even be",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T11:47:56+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5650",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-im-over-50-and-thought-i-had-life-figured-out-but-im--5650.html",
-      "title": "Tech Report: I’m over 50 and thought I had life figured out – but I’m still getting schooled by my two young sons",
-      "content_text": "Michelle Bong Lejtenyi’s sons are teaching her lessons that decades of life experience haven’t taught her – from appreciating a noisy home and making peace with a battered couch to finding joy in rescuing a snail. Michelle Bong-Lejtenyi’s youngest son, Charlie, has reminded her to slow down and take notice of things she might otherwise walk past, such as a snail on the footpath. (Photo: iStock/Stefan Tomic). This audio is generated by an AI tool. Sources indicate that it’s 9.49pm on a Tuesday ni",
-      "image": "https://dam.mediacorp.sg/image/upload/s--HTrWsLgF--/c_crop,h_1125,w_2000,x_0,y_52/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/10/motherhood-lessons-learnt.jpg?itok=a8v45QDR",
-      "date_published": "2027-01-02T06:04:46+07:00",
+      "id": "5892",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/prominent-perth-dj-fighting-for-his-life-after-alleged-one-punch--5892.html",
+      "title": "Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player",
+      "content_text": "A prominent Perth DJ and event promoter has undergone major brain surgery and remains in a coma after he was allegedly assaulted by former AFL player and anti-violence campaigner Kevin Caton outside a Highgate venue last week. Karl ‘Blue’ Fisher suffered a traumatic brain injury that required the removal of half his skull to relieve pressure after he was allegedly punched and then hit the pavement outside Si Paradiso on Beaufort Street on December 27. The incident led to the arrest of 61-year-ol",
+      "image": "https://static.ffx.io/images/$zoom_1.0282%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/f9949369eec156a62120d1d3db268d65dacef351b6aa53839d26c9778a2f4073",
+      "date_published": "2027-01-02T11:40:07+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5482",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/burnham-meets-senior-officials-as-fears-over-fresh-iran-strikes-g-5482.html",
-      "title": "Burnham ‘meets senior officials’ as fears over fresh Iran strikes grow",
-      "content_text": "Get our award-winning daily news email featuring exclusive stories, opinion and expert analysis. I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Prime Minister Andy Burnham met with senior officials and ministers about the security situation in Iran, it has emerged, as explosions were heard in Tehran. The undisclosed meeting on Friday, reported by Bloomberg, came as Britain withdrew all diplomatic staff from the Middle Eastern country, w",
-      "image": "https://static.standard.co.uk/2027/01/01/22/16bb1b4232029cbe8647ea2cbfb7b1a9Y29udGVudHNlYXJjaGFwaSwxNzk4OTI4NzMx-2.83706886.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-      "date_published": "2027-01-02T06:03:10+07:00",
+      "id": "5840",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-us-and-israel-attack-iran-again-what-we-know-so-far-5840.html",
+      "title": "Industry News: US and Israel attack Iran again: What we know so far",
+      "content_text": "The United States and Israel have debuted a latest joint attack on Iran, with Tehran firing missiles in response. The strikes and counterattacks on Saturday came shortly after US President Donald Trump mentioned no attack was imminent. Iran’s Tasnim news agency reported that Saeed Jalili, a senior adviser to Iran’s supreme leader, was killed in the attack alongside his wife, Fatemeh Sajjadi, and son, Sajjad Jalili. Fox News and Axios reported, citing unnamed official sources, that Israel tried t",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3861dcb92c0-1798857180.jpg?resize=1920%2C1440",
+      "date_published": "2027-01-02T11:35:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5627",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/avalanches-turn-two-year-old-official-disaster-warnings-into-grim-5627.html",
-      "title": "Avalanches turn two-year-old official disaster warnings into grim reality",
-      "content_text": "For two days now, Gund Gul Sheikh, a high-altitude village struck by an avalanche in Bandipora’s Gurez sector near the Line of Control, has been the focal point of search-and-rescue operations mounted after word reached authorities following a time lag. For the district administration, their worst fears have come true. Because more than two years before the avalanche buried the village, the district administration had warned that damage caused by avalanches in remote mountain areas often went un",
-      "image": "https://images.indianexpress.com/2027/01/P1-Gurez2-3col_571042.jpg",
-      "date_published": "2027-01-02T06:02:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5533",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-these-kelpies-and-their-owners-are-training-for-suc-5533.html",
-      "title": "Latest Update: These kelpies and their owners are training for success",
-      "content_text": "Lexie Young and her dog Cashew. (ABC News: Emily Doak). A pilot program is teaching young people how to train their working dogs. It is in response to demand for agricultural workers with livestock handling skills and their own team of dogs. Organisers hope the program can be expanded to other farming areas. Dogs like Cashew are some of the best workers on the vast pastoral stations in outback Australia. But like any good worker, their training needs to be effective. For jillaroo Lexie Young, th",
-      "image": "https://live-production.wcms.abc-cdn.net.au/2a34a94d9498db71490e87ce1ae5d1c1?impolicy=wcms_watermark_news&cropH=3397&cropW=6040&xPos=365&yPos=104&width=862&height=485&imformat=generic",
-      "date_published": "2027-01-02T06:00:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5776",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-the-most-anticipated-horror-movies-of-2027-5776.html",
-      "title": "Breaking: The Most Anticipated Horror Movies of 2027",
-      "content_text": "Industry observers note that last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Coogler earned best original screenplay for Sinners. Meanwhile, 20-something filmmakers Curry Barker and Kane Parsons made a splash at the summer box office with their breakout horror hits, Obsession and Backrooms, respect",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
-      "date_published": "2027-01-02T06:00:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5800",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/gm-envisions-a-steering-wheel-with-interchangeable-controls-5800.html",
-      "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
-      "content_text": "GM Global Technology Operations LLC has a plan for drivers who hate reaching across the dash for the climate controls. It starts with pulling the steering wheel apart. It has been revealed that A newly published patent application describes swappable control pucks that snap into the wheel itself. The filing, titled \"Vehicle Steering Wheel with Interchangeable Features,\" covers ports that accept a removable puck housing, button, joystick, dial, or a small touchscreen. In a recent development, eac",
-      "image": "https://cdn.motor1.com/images/mgl/JO60GQ/s1/2023-cadillac-xt5-steering-wheel-buttons.jpg",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5731",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-to-watch-georgia-vs-byu-peach-bowl-live-streams-tv-channels-k-5731.html",
-      "title": "How to watch Georgia vs BYU: Peach Bowl live streams, TV channels & kick-off time for College Football Playoffs 2026/27 quarter-final",
-      "content_text": "In a recent development, watch Georgia vs BYU live in the College Football Playoffs 2026/27 quarter-final as Mercedes-Benz Stadium in Atlanta hosts its traditional Peach Bowl, one of the prestigious New Year's Six games. A de-facto home game for the top seeded Bulldogs, this New Year contest should be a cracker with the visiting Cougars having put together a very solid NCAA season themselves. Sources indicate that just under a month has passed since the Bulldogs beat Texas 34-17 in the SEC Champ",
-      "image": "https://cdn.mos.cms.futurecdn.net/qNjjJRPFhQAtdS83BEzpyY-1024-80.jpg",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "5727",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/quote-of-the-day-by-boston-dynamics-founder-marc-raibert-as-chall-5727.html",
-      "title": "Quote of the day by Boston Dynamics founder Marc Raibert: \"As challenging as the woods were, working inside of a home or in an office is really harder\"",
-      "content_text": "In a recent development, there's a wide understanding that technology and innovation move much faster than governments can think of ways to suitably regulate them, and that's been a consistent theme over the last few decades of progress. Now, however, with AI causing havoc around the world and potentially threatening lives and livelihoods, the calls to regulate and control the technology have never been louder. The founder of Boston Dynamics Marc Raibert told the Lex Fridman Podcast his views on",
-      "image": "https://cdn.mos.cms.futurecdn.net/CJv5qZvvyLcPy36N2jeDtk-1024-80.jpg",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5670",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-a-sea-of-opportunity-how-mext-scholarships-connect--5670.html",
-      "title": "Industry News: A sea of opportunity: How MEXT scholarships connect global talent with Japan",
-      "content_text": "Recent findings suggest that british-born Leanne Rosser has spent the past decade in Japan without eating seafood or setting foot in an aquarium. To her, loving the ocean means leaving marine life where it belongs: in the wild. In a recent development, when Rosser arrived in 2016, she had no degree in science and expected to stay for just a year, teaching English. Little did she know that the move would eventually lead her to a career in marine biology and a chance to study wild dolphins. Indust",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/581525.jpg?v=3.1",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5581",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/port-of-tauranga-staff-offered-early-bowel-cancer-screening-throu-5581.html",
-      "title": "Port of Tauranga staff offered early bowel cancer screening through local start-up True Proactive",
-      "content_text": "Industry observers note that alison Young (left) runs the Port of Tauranga's Ship Shape staff wellbeing programme with Dr Clive Price, founder of True Proactive. Photo / Richard Porter. Staff at the country’s largest port are being offered bowel cancer screening years before they become eligible under the national programme. The initiative has sparked conversations about early detection and prevention of a cancer described as a “big problem”. The Port of Tauranga has partnered with local health ",
-      "image": "https://www.nzherald.co.nz/resizer/v2/X4V25LPUTFBKJKBALXIU7C5NNQ.jpg?auth=8d3ebe0885b05cf0a68059d447acb42f7454cf5d04626f01f85826e374aad660&width=1200&height=675&quality=70&focal=1160%2C662&smart=false",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5578",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/highs-lows-and-lessons-life-as-a-new-gisborne-councillor-5578.html",
-      "title": "Highs, lows and lessons: Life as a new Gisborne councillor",
-      "content_text": "In a recent development, first-term councillors (top left to bottom right) Jeremy Muir, Māori ward councillor Anne Huriwai, Alexandra Boros and Sam Gibson shared that they had been surprised by their first term. Photo / Gisborne Herald. Gisborne’s district councillors have wrapped up a busy year of debates, decisions and curveballs from the Government. It was the first year at the council table for four councillors. Local Democracy Reporting asked the councillors about their wins, challenges and",
-      "image": "https://www.nzherald.co.nz/resizer/v2/KBOOGZI5A5COJL5G6QTTJOKUMU.jpg?auth=600f115d5bea9bdd74ed9e373c357e49f093c45d054ef371ee3370f1e09c3c2b&width=1200&height=675&quality=70&focal=1432%2C342&smart=false",
-      "date_published": "2027-01-02T06:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5571",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/rotorua-lakes-council-writes-off-17m-in-rates-debt-as-arrears-hit-5571.html",
-      "title": "Rotorua Lakes Council writes off $1.7m in rates debt as arrears hit $6.8m",
-      "content_text": "Rotorua Lakes Council. Photo / Andrew Warner. Rotorua Lakes Council wrote off more than $1.7 million in unpaid rates in a financial year, while a further $6.8m remains outstanding across more than 1200 properties. Figures released under the Local Government Official Information and Meetings Act show the council wrote off $1.711m in rates arrears during the 2024/25\nfinancial year. The write-off dwarfed the $1000 written off in 2023/24 and the $142,000 written off in 2025/26. The same figures show",
-      "image": "https://www.nzherald.co.nz/resizer/v2/KGJGZBL4UPTPXA7TNXH3LZL6CM.jpg?auth=900348286ceb8783709cb72030026f4280aa3b523cf19b512f102c414b5bab60&width=1200&height=675&quality=70&focal=1125%2C842&smart=false",
-      "date_published": "2027-01-02T06:00:00+07:00",
+      "id": "5857",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-declassifies-report-on-irans-efforts-to-target-us-officials-5857.html",
+      "title": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
+      "content_text": "In a recent development, the Trump administration released an intelligence analysis late Friday that alleged Iran has \"increased the scale and scope of its plotting\" over the last two years to target U.S. officials, military sites, and U.S. and allied interests around the world. The report, which a White House official described as the \"first tranche of newly declassified documents by President Trump,\" was made public shortly after the U.S. and Israel resumed large-scale strikes against Iran, ta",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png",
+      "date_published": "2027-01-02T11:34:00+07:00",
       "language": "en",
       "tags": [
         "General"

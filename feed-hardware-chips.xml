@@ -5,9 +5,24 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:32:02 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:32:02 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:34:57 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 12:34:57 +0700</pubDate>
     
+            <item>
+                <title>Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html</guid>
+                <pubDate>Sat, 02 Jan 2027 12:05:00 +0700</pubDate>
+                <description>InfoQ Homepage
+News
+Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Jan 02, 2027
+								
+								
+								
+									
+									2
+									min read. According to recent reports, unstable Build has open-sourced Rune, a native, GPU-accel...</description>
+            </item>
             <item>
                 <title>Tech Report: US chip curbs on China set to become law, risking renewed trade tensions</title>
                 <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-us-chip-curbs-on-china-set-to-become-law-risking-rene-5640.html</link>
@@ -105,13 +120,6 @@
                 <guid>https://slametalbarkah.github.io/allnews5/artikel/gpu-486-a-pc-that-runs-in-a-vulkan-compute-shader-5391.html</guid>
                 <pubDate>Fri, 01 Jan 2027 21:34:16 +0700</pubDate>
                 <description>It has been revealed that A PC that runs in a Vulkan compute shader. It boots Windows Server 2008 R2 with 224 CPUs on a GTX 1080 Ti, and FreeDOS, Linux and Windows NT 4 too. In a recent development, the processors, floating-point units, interrupt controllers, timers, disk control...</description>
-            </item>
-            <item>
-                <title>Industry News: Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-does-gaming-finally-have-its-own-db-cooper-after-4--5313.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-does-gaming-finally-have-its-own-db-cooper-after-4--5313.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-                <description>On August 18, a full three months before the console release of Grand Theft Auto 6, two video clips that looked very much like GTA 6 appeared online, along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, a...</description>
             </item>
 </channel>
 </rss>

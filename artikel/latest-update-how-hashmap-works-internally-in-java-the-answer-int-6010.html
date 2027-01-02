@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want</title>
+    <meta name="description" content="How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart &quot;Aa&quot; and &quot;BB&quot;, which share hashCode 2112. Recent findings suggest that &quot;How ">
+    <meta name="keywords" content="hashmap, works, internally, java, answer, interviewers">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want">
+    <meta property="og:description" content="How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart &quot;Aa&quot; and &quot;BB&quot;, which share hashCode 2112. Recent findings suggest that &quot;How ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T12:29:02+07:00">
+    <meta name="pubdate" content="2027-01-02T12:24:57+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png"], "datePublished": "2027-01-02T12:24:57+07:00", "dateModified": "2027-01-02T12:29:02+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want", "item": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Act?", "acceptedAnswer": {"@type": "Answer", "text": "How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart \"Aa\" and \"BB\", which share hashCode 2112."}}, {"@type": "Question", "name": "What are the key details about Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Act?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that \"How does HashMap work internally?\" is one of the most common Java interview questions. It comes up for freshers and for developers with ten years of experience. Many candidates say \"it uses hashing\" and stop there, and that answer rarely gets the job."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T12:24:57+07:00">
+    <meta property="article:modified_time" content="2027-01-02T12:29:02+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want">
+    <meta name="twitter:description" content="How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart &quot;Aa&quot; and &quot;BB&quot;, which share hashCode 2112. Recent findings suggest that &quot;How ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2027-01-02T12:24:57+07:00">02 Jan 2027, 12:24 (9 mins ago)</time> &bull; ⏱️ 4 min read (897 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want%20https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want&url=https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart "Aa" and "BB", which share hashCode 2112.</li><li style='margin-bottom:6px;'>Recent findings suggest that "How does HashMap work internally?" is one of the most common Java interview questions.</li><li style='margin-bottom:6px;'>In this article you'll get the full answer in plain words, see it work in real code, and learn the follow-up questions interviewers ask next.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6010"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6010"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6010"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6010">How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart "Aa" and "BB", which share hashCode 2112.</p>
+<p>Recent findings suggest that "How does HashMap work internally?" is one of the most common Java interview questions. It comes up for freshers and for developers with ten years of experience. Many candidates say "it uses hashing" and stop there, and that answer rarely gets the job.</p>
+<p>In this article you'll get the full answer in plain words, see it work in real code, and learn the follow-up questions interviewers ask next.</p>
+<p>Preparing for Java interviews? Practise questions like this one on your phone with the Yellowcoder Java Interview Prep app. Get it on Google Play.</p>
+<p>A HashMap stores key-value pairs in an array of buckets. On put(key, value), Java works out the key's hash, uses it to pick a bucket, and stores the entry there. When two keys land in the same bucket, they are kept together in that bucket. On get(key), Java goes to the same bucket and uses equals() to find the exact key.</p>
+<p>It has been revealed that that's why put and get take O(1) time on average. Now let's open it up.</p>
+<p>Inside every HashMap is an array called table. Each slot in it is a bucket. Each entry is a small Node object with four fields: hash, key, value and next.</p>
+<p>Here are steps 1 to 3 in code, using the same formula HashMap uses:.</p>
+<p>In a recent development, look at "Aa" and "BB". They have exactly the same hashCode, 2112, so they land in the same bucket. That's a collision. The map still returns the right value for each, because equals() tells them apart.</p>
+<p>Recent findings suggest that get(key) repeats the same steps. It calculates the hash, goes to the same bucket, and checks each node: first the hash, then == or equals(). If it finds a match it returns the value, otherwise null.</p>
+<p>Before Java 8, every bucket was a linked list. If many keys collided, a lookup had to walk the whole list, which is O(n).</p>
+<p>With the defaults, the resize point is 16 × 0.75 = 12. I checked this on Java 21: the table stays at 16 buckets for the first 12 entries, and the 13th entry doubles it to 32.</p>
+<p>When the table doubles, each entry either stays at the same index or moves to index + old capacity. Java only has to look at one extra bit of the hash to decide, so it never recalculates hashCode().</p>
+<p>Resizing costs time, so if you know roughly how many entries you'll store, size the map up front. On Java 19 and later, HashMap.newHashMap(1000) does the maths for you.</p>
+<p>According to recent reports, this is where most real bugs come from. The rule: if two objects are equal, they must return the same hashCode.</p>
+<p id="sec-mid-6010">Recent findings suggest that the two Employee objects are equal, but without hashCode() each one gets a different default hash. The lookup goes to the wrong bucket and finds nothing.</p>
+<p>The fix is to override both. A Java record does it for you:.</p>
+<p>The entry is still in the map, but the list's hashCode changed when "spring" was added. Java now looks in a different bucket, so the entry is lost. This is why immutable keys such as String, Integer and records are the safe choice.</p>
+<p>HashMap allows one null key (it always goes to bucket 0) and any number of null values. Hashtable and ConcurrentHashMap allow neither.</p>
+<p>Is HashMap thread-safe? No. Two threads writing at once can lose updates. Use ConcurrentHashMap when several threads share a map.</p>
+<p>Sources indicate that does HashMap keep insertion order? No. Use LinkedHashMap for insertion order and TreeMap for sorted keys.</p>
+<p>Recent findings suggest that why is the capacity always a power of two? So that (n - 1) &amp; hash works as a fast modulo and the bits spread evenly.</p>
+<p>Why is String a good key? It is immutable, and it caches its hashCode after the first call.</p>
+<p>What is the time complexity? O(1) on average. In the worst case, a bucket that became a tree gives O(log n) on Java 8 and later, and O(n) before Java 8.</p>
+<p>What if hashCode() always returns the same number? Every key lands in one bucket. The map still works, but it becomes slow.</p>
+<p>HashMap vs Hashtable? Hashtable is synchronized, older, and allows no nulls. HashMap is not synchronized and allows one null key.</p>
+<p>"HashMap stores entries in an array of buckets. On put, it takes the key's hashCode, spreads the bits, and uses (n - 1) &amp; hash to pick a bucket. Keys that collide share a bucket, and equals() finds the right one. Since Java 8, a bucket with more than 8 entries becomes a red-black tree once the table has 64 buckets. When size passes capacity × 0.75, the table doubles. That's why get and put are O(1) on average, and why keys need matching equals and hashCode and should be immutable.".</p>
+<p>It has been revealed that hashMap is only one question. Interviews also ask about ConcurrentHashMap, streams, Spring Boot, multithreading and more.</p>
+<p>It has been revealed that download the Yellowcoder Java Interview Prep app to practise Java interview questions anytime, right on your phone. Get it on Google Play.</p>
+<p id="sec-end-6010">If this helped you, follow me for the next question in the series.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-here-are-4-things-i-actually-want-ai-to-get-right-in--4185.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Here are 4 things I actually want AI to get right in 2027</a></li><li><a href="wordle-today-answer-hints-for-january-1-2027-4927.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Wordle today: Answer, hints for January 1, 2027</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/ravi_bisht/how-hashmap-works-internally-in-java-the-answer-interviewers-actually-want-4ge4" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6006. Reverse-Engineering Cordless Tool Pack Swelling and Pre</a></div>
+        <div><a href="backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6014. Backups for a Small Minecraft Server: The 3-2-1 Rule Wi &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-here-are-4-things-i-actually-want-ai-to-get-right-in--4185.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4185. Tech Report: Here are 4 things I actually want AI to get right in 2027
+        </a>
+        
+        <a href="tech-report-kirk-ferentz-didnt-need-validation-but-iowas-cfp-run--6049.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6049. Tech Report: Kirk Ferentz didn't need validation, but Iowa's CFP run proved his timeless formula still works
+        </a>
+        
+        <a href="latest-update-meet-blood-an-agent-first-programming-language-code-6011.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6011. Latest Update: Meet Blood, an agent-first programming language coders actually enjoy
+        </a>
+        
+        <a href="all-we-want-for-christmas-is-you-police-send-festive-cards-tellin-5865.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5865. ‘All we want for Christmas is you’: Police send festive cards telling suspects to hand themselves in
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="us-israeli-forces-launch-military-strikes-against-iran-5894.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5894. US-Israeli forces launch military strikes against Iran</a></li><li style="margin-bottom:5px;"><a href="normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6003. Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables</a></li><li style="margin-bottom:5px;"><a href="options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6004. Options get pricier before results. I tested whether the sector matters.</a></li><li style="margin-bottom:5px;"><a href="reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6006. Reverse-Engineering Cordless Tool Pack Swelling and Premature Cutoffs Into an Automated Pre-Freeze BOM and 1 kHz ACIR Validator</a></li><li style="margin-bottom:5px;"><a href="latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6010. Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want</a></li><li style="margin-bottom:5px;"><a href="backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6014. Backups for a Small Minecraft Server: The 3-2-1 Rule Without the Enterprise Budget</a></li><li style="margin-bottom:5px;"><a href="how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6013. How I built a 20-page printable coloring &amp; activity book for 2027</a></li><li style="margin-bottom:5px;"><a href="auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6015. Auditing Docs, QA &amp; Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)</a></li><li style="margin-bottom:5px;"><a href="tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6017. Tech Report: Delete Email Suppression With Checked Outcomes (3 Healthtech Notification States)</a></li><li style="margin-bottom:5px;"><a href="how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6019. How to Choose the Right AI Tools for Your Developer Workflow in 2027</a></li><li style="margin-bottom:5px;"><a href="automating-bearing-housing-bom-validation-before-mixed-container--6020.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6020. Automating Bearing Housing BOM Validation Before Mixed-Container Shipment Freeze</a></li><li style="margin-bottom:5px;"><a href="enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6022. Enriching Domain Lists in n8n Without Headless Browsers (Python + Apify + MX Filtering)</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

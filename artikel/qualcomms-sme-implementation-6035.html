@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualcomm's SME Implementation</title>
+    <meta name="description" content="Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme ">
+    <meta name="keywords" content="qualcomm, implementation">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Qualcomm's SME Implementation">
+    <meta property="og:description" content="Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme ">
+    <meta property="og:image" content="https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T12:29:09+07:00">
+    <meta name="pubdate" content="2027-01-02T11:56:54+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Qualcomm's SME Implementation", "image": ["https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png"], "datePublished": "2027-01-02T11:56:54+07:00", "dateModified": "2027-01-02T12:29:09+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews5/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Qualcomm's SME Implementation", "item": "https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Qualcomm's SME Implementation?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme tackles this on the CPU side by implementing Arm’s SME instruction set extension, in a similar fashion to Apple’s M4 or Arm’s C2-Ultra. SME and s"}}, {"@type": "Question", "name": "What are the key details about Qualcomm's SME Implementation?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that QMX implements a 512-bit streaming vector length (SVL), giving it a much longer vector length than the 128-bit SVE vector length (VL) used by the chip’s CPU cores. Although Qualcomm doesn’t divide QMX into different variants, P-Core and E-Core clusters get different QMX "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T11:56:54+07:00">
+    <meta property="article:modified_time" content="2027-01-02T12:29:09+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Qualcomm's SME Implementation">
+    <meta name="twitter:description" content="Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme ">
+    <meta name="twitter:image" content="https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Qualcomm's SME Implementation</h1>
+        <div class="meta-line">🌐 Source: <strong>Chipsandcheese</strong> &bull; 📅 <time datetime="2027-01-02T11:56:54+07:00">02 Jan 2027, 11:56 (37 mins ago)</time> &bull; ⏱️ 10 min read (2050 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Qualcomm's SME Implementation%20https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Qualcomm's SME Implementation&url=https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom.</li><li style='margin-bottom:6px;'>Industry observers note that QMX implements a 512-bit streaming vector length (SVL), giving it a much longer vector length than the 128-bit SVE vector length (VL) used by the chip’s CPU cores.</li><li style='margin-bottom:6px;'>Sources indicate that SME is meant to accelerate matrix outer product operations, and QMX unsurprisingly excels in that area.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6035"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Qualcomm's SME Implementation" loading="lazy" src="https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6035">Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme tackles this on the CPU side by implementing Arm’s SME instruction set extension, in a similar fashion to Apple’s M4 or Arm’s C2-Ultra. SME and streaming SVE instructions go to an offcore accelerator shared by cores within a cluster. Qualcomm calls this block the Qualcomm Matrix Engine, or QMX. QMX services its cluster’s six cores via 6-way SMT, and sits on a separate clock domain from the cores.</p>
+<p>Industry observers note that QMX implements a 512-bit streaming vector length (SVL), giving it a much longer vector length than the 128-bit SVE vector length (VL) used by the chip’s CPU cores. Although Qualcomm doesn’t divide QMX into different variants, P-Core and E-Core clusters get different QMX flavors, likely to optimize for different power and area targets.</p>
+<p>Sources indicate that SME is meant to accelerate matrix outer product operations, and QMX unsurprisingly excels in that area. On P-Core QMX blocks, UMOPA with INT8 dot products and INT32 accumulators executes at a rate of one instruction per cycle, which delivers 1024 integer MAC operations per cycle. FP32 is a lower priority in Qualcomm’s design, though throughput is still good in an absolute sense. FMOPA with FP32 values executes at one instruction every two cycles, achieving 128 floating point FMA operations per cycle.</p>
+<p>In a recent development, the E-Core QMX block executes those matrix instructions at half the P-Core rate, and achieves less than half the actual throughput due to its lower clock speed. Despite differences between the two QMX variants, using QMX is a straightforward choice if software wants to optimize matrix multiplication operations. On both cluster types, QMX matrix operations offer much higher throughput than plain NEON or SVE instructions executed on the core vector units, even if all cores in the cluster are used together. Moreover, a single core can achieve full throughput from the QMX unit, so other cores can be left free to complete unrelated tasks.</p>
+<p>Running three threads with each thread pinned to a core on a different cluster is sufficient to achieve full chip-wide QMX throughput, which comes out to 18.7 TOPS with INT8 dot products accumulating to INT32, or 2.3 FP32 TFLOPS. QMX therefore provides higher throughput than the NPU in Intel’s Meteor Lake.</p>
+<p>SME instructions are only available in a “streaming” mode, which also brings SVE vector length into alignment with SME’s streaming vector length. Matched vector lengths are needed because SME’s matrix operations take inputs from SVE vector registers, making things awkward if SVE vector register length didn’t line up with the ZA array’s dimensions. Qualcomm handles streaming mode by having QMX take over SVE vector execution.</p>
+<p>In a recent development, in theory, streaming SVE could let QMX act like a giant shared FP/vector unit. However, vector execution doesn’t appear to be a priority in QMX’s design. Both the P-Core and E-Core QMX units can only execute one SVE math instruction per cycle, meaning QMX only matches a single P-Core’s vector unit in per-cycle throughput. QMX appears to run at a slower clock than the cores it serves, which means QMX is behind even a single P-Core in a compute-bound scenario. E-Cores have weaker vector execution with just two 128-bit vector pipes, but just two E-Cores would be enough to beat the attached QMX unit.</p>
+<p>Sources indicate that clock speeds deserve a little more discussion. Qualcomm did not mention QMX clock speeds beyond stating that QMX blocks are placed on a separate clock domain, and hardware monitoring utilities so far can’t verify QMX clocks. However, microbenchmark results for both matrix and streaming SVE instructions heavily suggest that QMX runs at 3.82 GHz in P-Core clusters, and at 3.13 GHz in E-Core clusters. For example, 0.77 instructions per cycle at the P-Core’s 5 GHz clock would correspond to 1 instruction per clock at 3.82 GHz. Scaling latency figures by the same 0.77 factor brings measured latencies to integer clock cycle values. Results from testing QMX on the E-Cores show a similar pattern, though core and QMX clocks are closer together on the E-Core cluster.</p>
+<p>Qualcomm didn’t implement private caches on their QMX blocks, so SME memory accesses go directly to the cluster’s L2 cache via a 64B/cycle path. It’s a sensible decision because the vast majority of core memory accesses are caught by core-private caches, so the L2 should have plenty of bandwidth to spare. Latency is also less critical for throughput bound workloads, like the ones targeted by QMX.</p>
+<p>QMX’s bandwidth turns in the best showing within the E-Core cluster. There, QMX can sustain higher load bandwidth than an E-Core, even if the E-Core hits in its L1D. However, multiple E-Cores together can achieve higher load bandwidth than the QMX core.</p>
+<p>A single P-Core has the same per-cycle load bandwidth as QMX, and enjoys a bandwidth lead thanks to higher clocks. QMX does take a bandwidth lead when the P-Core has to go out to L2.</p>
+<p>Storing ZA contents to memory is slow compared to loads, with an average rate of less than one 64B cache line every four cycles. Stores are generally less common than loads, and SME code ideally only writes out tile contents after doing a lot of accumulations to the tile. Lower store bandwidth is therefore reasonable. Streaming SVE stores had peculiar behavior because stores to the same address can cause performance penalties if they happen too closely together.</p>
+<p id="sec-mid-6035">Recent findings suggest that having an offcore unit handle work at the CPU instruction granularity creates potential challenges for out-of-order execution. Serialization can ease those challenges, but can’t be used for common SME and streaming SVE instructions because the CPU would get “stuck” all the time. QMX therefore gets its own out-of-order execution engine that’s subordinate to the ones in the cores. That execution engine has its own renamed register files, schedulers, and memory ordering queues. P-Core QMX units have larger out-of-order structures than the E-Core QMX unit, though the E-Core QMX unit still has substantial reordering capability by any measure.</p>
+<p>It has been revealed that strangely, matrix instructions don’t have an obvious reordering capacity limit, either for register renaming or scheduling. An increasing number of FMOPA instructions between two pointer chasing loads can eventually prevent the loads from going in parallel, but only because FMOPA executes at a low rate. The same applies even when FMOPA instructions are dependent on the pointer chasing loads. QMX blocks might have a scheduler for FMOPA instructions, but if so, it’s not straightforward to measure using the method Henry Wong outlines on his blog.</p>
+<p>Qualcomm might be sending FMOPA instructions to QMX as they’re retired. Doing so would mean the QMX’s pipeline runs very far behind the core’s, but wouldn’t cause dispatch stalls. It would also let Qualcomm avoid having to rename ZA array tiles. Renaming ZA storage is likely off the table, because just keeping architected state for six cores (4 KB * 6 = 24 KB) requires substantial storage.</p>
+<p>According to recent reports, streaming SVE stores also behave strangely. Placing stores to the same address between two loads causes iteration time to move in steps that roughly correspond to every two extra stores added, except for the first four stores. Perhaps QMX combines stores to the same address, but is forced to serialize memory accesses to the same address once that combining capability is exceeded. Strangely, sending all stores to different addresses results in no measurable reordering capacity limit for stores. Perhaps stores are also sent to the QMX unit once the core determines they can be executed non-speculatively.</p>
+<p>An offcore unit will be less responsive than a core’s local execution units. While SME instructions execute seamlessly for the most part, it’s easy to find “glass jaw” performance characteristics where certain instructions or instruction sequences cause harsh performance penalties.</p>
+<p>SME instructions are only usable from “streaming” mode, which software enters with SMSTART and gets out of using SMSTOP. SMSTART clears SVE registers and makes subsequent SVE instructions use the streaming vector length. SMSTOP also clears SVE registers, makes SME instructions unavailable, and restores “normal” SVE operation. Mode switching helps support SME implementations that use an offcore accelerator, like Qualcomm’s. I imagine it also helps conserve instruction encoding space compared to adding a separate set of vector instructions for SME. However, mode transitions come with a performance cost, and shouldn’t be done frequently.</p>
+<p>On Qualcomm’s Snapdragon X2 Elite, transitions to and from streaming mode take a bit north of 50 cycles, which means each transition probably takes 20-30 cycles. An instruction with 20-30 cycle latency isn’t a problem, but SMSTART and SMSTOP appear to be serializing. If I load two vectors with floating point numbers and add them in each mode, iteration time increases to well over 200 cycles. That huge increase suggests instructions executed in streaming and non-streaming mode aren’t allowed to overlap. Likely, the core has to drain in-flight operations from one mode before switching to another, which can simplify hardware but exposes load+fadd latency even though those instructions are independent across iterations. Perhaps the core even has to wait for those instructions to retire before a mode switch, because two vector loads feeding an add shouldn’t take more than a dozen cycles or so.</p>
+<p>Recent findings suggest that if core execution units have to consume data produced by QMX or vice versa, performance is in for a rough ride. Bouncing a value between QMX’s streaming SVE vector register file and the core’s integer registers shows a round trip latency in excess of 100 cycles. Moving a value between a core’s integer and vector register files typically only takes a few cycles. Moving values through a memory location is even worse, likely because enforcing memory ordering is complicated when the core and its associated QMX block have separate load/store units and don’t share a first level cache.</p>
+<p>According to recent reports, curiously, shuffling predicate values through a memory location into the integer registers (and back) is reasonably fast in both streaming and non-streaming mode. Maybe Qualcomm tries to handle predicate generation in the cores, and sends predicate values to the QMX units.</p>
+<p>It has been revealed that I suspect the penalties above will make streaming SVE unattractive on Qualcomm’s platform. Using streaming SVE only provides a throughput advantage against a single E-Core’s vector units. Even in that ideal case, any benefit has to be weighed against mode transition overhead and penalties for operations that would normally be fast. For the P-Cores, using streaming SVE won’t accelerate vector operations at all.</p>
+<p>According to recent reports, QMX provides an option for software looking to accelerate matrix operations without the overhead of going to a GPU or NPU. 2.3 TFLOPS or 18.7 TOPS puts QMX on par with a smaller iGPU, which could be enough for smaller machine learning models. However, QMX’s decoupled nature still presents software optimization challenges. Ideally, software would run SME code from just one thread per cluster, which requires discovering CPU topology and setting affinity. Wrong thread placement could make or break SME performance to an even greater degree than thread placement on P or E cores does for regular software. Mode transition overhead can create tough choices about whether to enter streaming mode or simply use the core vector units, and isn’t a great forwarding looking solution. A hypothetical future SME implementation could have per-core matrix units with matching SVE and SME vector lengths. Mode transitions might be very cheap on such an implementation, making SME suitable even for very small work sizes. But software optimized for startup costs on current SME implementations might not take full advantage of that hypothetical implementation’s capabilities (by avoiding SME for small work sizes).</p>
+<p id="sec-end-6035">At a higher level, having QMX alongside the NPU, GPU, and core vector units means that Qualcomm is presenting software with four ways to accelerate machine learning models. Apple does this too, but I can’t help but wonder whether that’s throwing too many things at the same problem. Boosting core vector throughput, perhaps by using a wider vector width, would keep things simpler for software while helping a wider range of applications. Ultimately, software developers will decide which acceleration solutions survive, and it’ll be interesting to watch for software that can leverage SME.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="modem-citizens-unleashing-qualcomms-hidden-rf-capabilities-video-2794.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Modem Citizens: Unleashing Qualcomm&#x27;s Hidden RF Capabilities [video]</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://chipsandcheese.com/p/qualcomms-sme-implementation" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="why-you-should-never-ignore-heavy-legs-and-swollen-ankles-in-hot--5907.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5907. Why you should never ignore heavy legs and swollen ankl</a></div>
+        <div><a href="industry-news-james-camerons-r-rated-137-minute-sci-fi-action-mas-6041.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6041. Industry News: James Cameron’s R-Rated 137-Minute Sci-F &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="modem-citizens-unleashing-qualcomms-hidden-rf-capabilities-video-2794.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2794. Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities [video]
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="us-israeli-forces-launch-military-strikes-against-iran-5894.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5894. US-Israeli forces launch military strikes against Iran</a></li><li style="margin-bottom:5px;"><a href="normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6003. Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables</a></li><li style="margin-bottom:5px;"><a href="options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6004. Options get pricier before results. I tested whether the sector matters.</a></li><li style="margin-bottom:5px;"><a href="reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6006. Reverse-Engineering Cordless Tool Pack Swelling and Premature Cutoffs Into an Automated Pre-Freeze BOM and 1 kHz ACIR Validator</a></li><li style="margin-bottom:5px;"><a href="latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6010. Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want</a></li><li style="margin-bottom:5px;"><a href="backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6014. Backups for a Small Minecraft Server: The 3-2-1 Rule Without the Enterprise Budget</a></li><li style="margin-bottom:5px;"><a href="how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6013. How I built a 20-page printable coloring &amp; activity book for 2027</a></li><li style="margin-bottom:5px;"><a href="auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6015. Auditing Docs, QA &amp; Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)</a></li><li style="margin-bottom:5px;"><a href="tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6017. Tech Report: Delete Email Suppression With Checked Outcomes (3 Healthtech Notification States)</a></li><li style="margin-bottom:5px;"><a href="how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6019. How to Choose the Right AI Tools for Your Developer Workflow in 2027</a></li><li style="margin-bottom:5px;"><a href="automating-bearing-housing-bom-validation-before-mixed-container--6020.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6020. Automating Bearing Housing BOM Validation Before Mixed-Container Shipment Freeze</a></li><li style="margin-bottom:5px;"><a href="enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6022. Enriching Domain Lists in n8n Without Headless Browsers (Python + Apify + MX Filtering)</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
