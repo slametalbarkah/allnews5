@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot</title>
+    <meta name="description" content="According to recent reports, status (2026-11-30): working. A real panel's identity, display, storage, exposed Android nodes and GPT layout are all read and">
+    <meta name="keywords" content="open, stock, shelly, wall, display, read">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot">
+    <meta property="og:description" content="According to recent reports, status (2026-11-30): working. A real panel's identity, display, storage, exposed Android nodes and GPT layout are all read and">
+    <meta property="og:image" content="https://www.glassworks.dev/opengraph-image.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T20:18:06+07:00">
+    <meta name="pubdate" content="2027-01-01T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot", "image": ["https://www.glassworks.dev/opengraph-image.png"], "datePublished": "2027-01-01T07:00:00+07:00", "dateModified": "2027-01-02T20:18:06+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews5/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews5/"}, {"@type": "ListItem", "position": 2, "name": "Business & Policy", "item": "https://slametalbarkah.github.io/allnews5/category-business-policy.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot", "item": "https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, status (2026-11-30): working. A real panel's identity, display, storage, exposed Android nodes\nand GPT layout are all read and logged. Holding the external top bezel button on power-up drops\nstraight into Rockchip's RockUSB Loader — no case, no disassembly. Loader's read"}}, {"@type": "Question", "name": "What are the key details about Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot?", "acceptedAnswer": {"@type": "Answer", "text": "Device: Shelly Wall Display XL (SAWD-3A1XE10EU2), codename Blake, Rockchip RK3566, stock\nAndroid 11 (Shelly/Blake/Blake:11/RD2A.211001.002/vBlake.7a04f24:user/release-keys). Tools:\nrkdeveloptool 1.3 (macOS) and a pyusb + WinUSB RockUSB client (Windows), adb, fastboot,\ndtc, llvm-mc, tools/shelly-xl/r"}}]}</script>
+    <meta property="article:section" content="Business &amp; Policy">
+    <meta property="article:published_time" content="2027-01-01T07:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T20:18:06+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot">
+    <meta name="twitter:description" content="According to recent reports, status (2026-11-30): working. A real panel's identity, display, storage, exposed Android nodes and GPT layout are all read and">
+    <meta name="twitter:image" content="https://www.glassworks.dev/opengraph-image.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-business-policy.html" class="cat-badge">Business & Policy</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot</h1>
+        <div class="meta-line">🌐 Source: <strong>Glassworks</strong> &bull; 📅 <time datetime="2027-01-01T07:00:00+07:00">01 Jan 2027, 07:00 (1 day ago)</time> &bull; ⏱️ 23 min read (4501 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot%20https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot&url=https://slametalbarkah.github.io/allnews5/artikel/breaking-open-a-stock-shelly-wall-display-xl-to-a-read-unlocked-u-6307.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, status (2026-11-30): working.</li><li style='margin-bottom:6px;'>Device: Shelly Wall Display XL (SAWD-3A1XE10EU2), codename Blake, Rockchip RK3566, stock
+Android 11 (Shelly/Blake/Blake:11/RD2A.211001.002/vBlake.7a04f24:user/release-keys).</li><li style='margin-bottom:6px;'>What is this panel, under the stock cloud.shelly.stargate launcher — its SoC, RAM, storage,
+display, and which Android nodes a kiosk app could use?</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6307"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6307"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6307"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking open a stock Shelly Wall Display XL to a read-unlocked U-Boot" loading="lazy" src="https://www.glassworks.dev/opengraph-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6307">According to recent reports, status (2026-11-30): working. A real panel's identity, display, storage, exposed Android nodes
+and GPT layout are all read and logged. Holding the external top bezel button on power-up drops
+straight into Rockchip's RockUSB Loader — no case, no disassembly. Loader's reads over 32 MiB come
+back filled with 0xCC; a one-instruction patch to one of U-Boot's two on-flash copies removes
+that cap, and the panel was booted on the patched copy, used to archive a byte-exact stock backup,
+and restored to stock Copy A (verified byte-for-byte). In follow-up verification below, boot was
+flashed with an arm64-v8a Magisk + boot-animation image (read-back verified, leaving the patched
+boot installed on the dev unit; undo is rkdeveloptool wl 51200 boot.img from the stock backup);
+nothing was written to recovery, super, or userdata.</p>
+<p>Device: Shelly Wall Display XL (SAWD-3A1XE10EU2), codename Blake, Rockchip RK3566, stock
+Android 11 (Shelly/Blake/Blake:11/RD2A.211001.002/vBlake.7a04f24:user/release-keys). Tools:
+rkdeveloptool 1.3 (macOS) and a pyusb + WinUSB RockUSB client (Windows), adb, fastboot,
+dtc, llvm-mc, tools/shelly-xl/recon.sh.</p>
+<p>What is this panel, under the stock cloud.shelly.stargate launcher — its SoC, RAM, storage,
+display, and which Android nodes a kiosk app could use? And is there a RAM-only, unsigned way to
+reach code on it before Android boots, the way FEL does on the S1 — reachable without opening the
+case, without a cold hardware short, and without any risk of bricking the panel?</p>
+<p>Industry observers note that the box ships with USB debugging already reachable: ro.adb.secure=0 means adbd authorizes any
+host key with no on-screen prompt, ro.debuggable=0 and ro.secure=1 otherwise look like a normal
+user build, SELinux is Permissive, and ro.boot.verifiedbootstate=orange with
+ro.boot.flash.locked=0 notes verified boot is present but not enforced, with the bootloader
+unlocked. That's the S1's story all over again — a sealed-looking panel that is, underneath,
+wide open. The first pass over adb shell (tools/shelly-xl/recon.sh adb) gave the hardware
+identity, the display, the mounted partitions, and every exposed /sys and /dev node for free,
+with no case opened.</p>
+<p>It has been revealed that android-level access answers "what is this panel", but not "can we run our own code before Android
+does". The S1's answer to that question was FEL, a mask-ROM USB mode with no authentication, no
+button-free trigger, and nothing that touches flash until we tell it to. The Wall Display XL is
+Rockchip, not Allwinner, so it doesn't have FEL — but RK3566 has the same shape of thing: a
+boot-ROM MaskROM mode beneath everything, and a vendor Loader (RockUSB) stage that a
+patched/unlocked U-Boot exposes once it's running. fastboot was the first thing we ruled out as
+the way in: it enumerates, but it's stock AOSP fastboot with no partition read-back and no fastboot boot, and fastboot getvar all is known to stall this panel's U-Boot outright (recon.sh's
+fastboot recon deliberately queries one variable at a time instead). So the question became how to
+reach RockUSB without root and without opening the case.</p>
+<p>According to recent reports, it turned out there already was a button for it, just not a hidden PCB one: holding the panel's
+external top bezel button while plugging in USB-C drops the panel straight into RockUSB Loader
+mode (2207:350a), with zero ADB and zero disassembly needed. U-Boot's own embedded devicetree
+confirms why — the only hardware key it knows about at all is volumeup-key on the SARADC, and
+that's the physical button under the bezel. There's no separate fastboot key; the one key wired up
+is the key that reaches Loader.</p>
+<p>With cold, repeatable, no-disassembly access to Loader, the obvious next step was to try reading
+the whole eMMC the way we read the whole S1 over FEL's upload extension. That's where we hit a
+wall: rid/rfi/rci/ppt all answer fine, and reads below 32 MiB return real bytes, but any
+read that crosses sector 65536 (32 MiB) comes back as all 0xCC, with status=0 — not an
+error, just filler. This isn't a RockUSB protocol limit; it reads like a deliberate anti-dump guard
+Shelly's own U-Boot build adds on top of stock RockUSB.</p>
+<p>Two ways around a vendor U-Boot guard suggested themselves: drop below U-Boot into MaskROM, which
+talks straight to the boot ROM and has no reason to carry the same guard, or find and patch the
+guard itself. MaskROM first, since it's the more hardware-agnostic of the two and
+rkdeveloptool rd 3 claims to request exactly that — a warm, software-only re-entry into MaskROM,
+no case needed. It failed identically on two machines, two different USB stacks (macOS
+libusb/rkdeveloptool and Chrome WebUSB, across two different hubs), and a Windows box on a direct
+root port with WinUSB — every attempt timed out re-enumerating the device right after the MaskROM
+request. That rules out the obvious one-offs (a bad hub, something macOS- or WebUSB-specific) and
+points at Shelly's own U-Boot wedging the USB controller when it's asked to reset into MaskROM. We stopped there: the only remaining way into MaskROM is a cold one — shorting the eMMC clock
+line on the PCB during power-on — and that means opening the case and risks exactly the kind of
+permanent damage rule 1 exists to avoid, for a dump we don't strictly need, since the bezel button
+already gets us a RAM-only entry point.</p>
+<p>It has been revealed that so, patch the guard. Rather than reversing it from nothing, the SPL — the chip's own first-stage
+loader, which runs before U-Boot and so is itself unauthenticated and freely inspectable — gave the
+shape of the fix away for free. Its FIT-image loader checks only a SHA-256 hash per sub-image, no
+RSA signature, and on a bad magic or a bad hash it doesn't halt: it retries the next copy of
+the same image at a fixed offset. uboot.img's 4 MiB turned out to be exactly two 2 MiB FIT images,
+Copy A then Copy B, byte-identical in a stock panel. That SPL fallback protects against corrupt
+writes, bad FIT magic, and hash mismatches: if Copy A fails its magic or SHA-256 check, the SPL
+falls through to the untouched Copy B automatically. (Note: a defective Copy A whose SHA-256 hash
+does match will be accepted and executed by the SPL rather than falling back to Copy B, so any
+Copy A patch must stay strictly minimal, verified offline against a real dump, and never alter
+Loader entry; recovery from a valid-hash hang would require cold PCB MaskROM.) With that
+understood, finding the actual 32 MiB guard
+was a matter of searching U-Boot's own RockUSB read handler for a comparison against 65536 sectors
+right before the real block read — and there it was, one conditional branch, with a sibling write
+function nearby carrying no such check at all. One branch flipped from conditional to unconditional,
+and one SHA-256 updated to match, is the entire patch: 36 bytes, in Copy A only.</p>
+<p>adb hardware + Android inventory (2026-11-30, verified).</p>
+<p>Full output in 01-identity.txt/02-getprop.txt/03-cpu-mem-storage.txt. The kernel's uname -a
+line embeds a hostname containing the panel's Wi-Fi MAC — redacted here and in every file this
+note quotes from. Hardware: Rockchip RK3566 EVB2 LP4X V10 Board, Serial  in
+/proc/cpuinfo — also redacted; never the real value in a commit or PR. Rules out needing a
+serial console for a basic inventory: adb alone gets the SoC, RAM, storage, display and stock
+build.</p>
+<p>In a recent development, USB power on a Mac over USB-A→USB-C (2026-11-30, verified). Booting stock Android with the
+10.1" backlight on browns out a standard 0.5–1.5 A Mac USB port — the panel resets the moment the
+screen lights up. A USB-A→USB-C cable on a 5 V/3 A-capable powered USB chain holds steady; with
+the screen off (Loader/MaskROM), draw is only ~200–400 mA. Rules out a bad cable or a panel fault;
+it's a current budget problem specific to the backlight turning on. A person installing with Kiln hit the same restarts before the first boot finished (reported 2026-12-22), so Kiln's
+Connect step now names two ways out: a powered 5 V / 3 A USB hub, or the powered wall base with USB-C still connected. The USB-C port is meant for charging while the panel sits on its wall base (the maintainer's knowledge of the panel). All three Shelly Wall Displays (XL, X1i and X2i) work on their powered base with USB-C connected (the maintainer, who owns
+them, 2027-01-01), so Kiln names the base first. Curing the restarts that way is still untested.</p>
+<p>Exposed /sys and /dev nodes over adb (2026-11-30, verified).</p>
+<p>cat /system/bin/rootcmd.sh (08-init-and-scripts.txt) shows the LED/radar GPIOs the
+stock image exports at boot and chmods to 0666 (value files). Rules out needing root for
+the relay, backlight, input events or exported GPIO value files — all are world-accessible
+from a normal app's uid; a later audit of Stargate.apk in super.img also demonstrated /dev/ttyS5
+is unused on Blake (used on the Jenna / X2i SKU instead).</p>
+<p>Input device inventory (2026-11-30, verified).</p>
+<p>Confirms a 10-point capacitive touchscreen at the panel's native 1280×800, and that the
+external buttons and relay-detect line surface as ordinary function-key input events, not a
+vendor HAL.</p>
+<p>Fastboot recon, one variable at a time (2026-11-30, verified).</p>
+<p>Sources indicate that fastboot getvar all was not run — it's documented in recon.sh to stall this panel's U-Boot. Rules out stock fastboot as a partition-read path: there's no fastboot boot and no read-back
+extension here, unlike the S1's patched U-Boot.</p>
+<p>Cold entry into RockUSB Loader via the external bezel button (2026-11-30, verified).</p>
+<p>Industry observers note that confirmed on both macOS (rkdeveloptool) and Windows (WinUSB + pyusb). Rules out needing to
+open the case at all for a RAM-only bootloader session — the one physical step is holding the
+external button on power-up, the Wall Display XL's equivalent of the S1's FEL button, but with no
+disassembly required.</p>
+<p>Sources indicate that confirming the button in U-Boot's own devicetree (2026-11-30, read). Extracted the fdt
+FIT sub-image from uboot.img (data-position 0x1e4200, data-size 0x37cd) and ran it through
+dtc:.</p>
+<p>According to recent reports, volumeup-key is the only key node in the whole devicetree — no separate fastboot key, no
+recovery key. Rules out a second hidden combo: the bezel button we already found is the one
+key U-Boot can see.</p>
+<p>Reading the low 32 MiB over RockUSB (2026-11-30, verified).</p>
+<p>gpt, security, uboot, trust, misc, dtbo, vbmeta, and the first 7 MiB of boot all
+read clean. Gives the full GPT layout (below) with no partition-crossing read attempted yet.</p>
+<p>Finding the 32 MiB read wall (2026-11-30, verified).</p>
+<p>Any read that starts at or crosses sector 65536 comes back status=0, filled with 0xCC; a read
+entirely below it returns real bytes (here, boot's own ANDROID! header). Rules out a flaky
+read or a flash-controller limit — it's a sector-indexed cutoff, exactly 32 MiB, independent of
+which partition the read starts in.</p>
+<p>In a recent development, warm MaskROM re-entry — dead end (2026-11-30, verified). From Loader:.</p>
+<p>On macOS: both rkdeveloptool/libusb and Chrome WebUSB timed out re-enumerating the device on
+the first 0x0471 control chunk, across two different hubs (an Anker VL822 and a GenesysLogic
+hub). On Windows, on a direct xHCI root port with a WinUSB driver bound to the device, the
+OS's own SET_CONFIGURATION call timed out (STATUS_IO_TIMEOUT, 0xC00000B5, Device Manager
+Code 10). Four independent combinations of OS, USB stack and hub all failed the same way right
+after the MaskROM request, which rules out a hub fault, a macOS quirk, or a WebUSB-specific bug. It points at Shelly's own loader software wedging the USB controller when told to drop to
+MaskROM. Cold MaskROM (shorting the eMMC clock pin on the PCB at power-on) was not attempted —
+it needs the case open, and the bezel-button Loader path already gives RAM-only access with none
+of that risk.</p>
+<p>It has been revealed that locating the SPL's dual-copy fallback and U-Boot's read guard in disassembly (2026-11-30,
+read). SPL (idbloader-lba64.img, 241,664 B) disassembled with llvm-mc --triple=aarch64
+around the FIT image loader:.</p>
+<p>U-Boot's own RockUSB read path (uboot_bin.bin, the uboot FIT sub-image at
+data-position 0x1000, data-size 0x135650):.</p>
+<p>It has been revealed that and the write path at ub+0x13e98 (blk_dwrite), reached with no comparison at all before it. Confirms the SPL's per-copy SHA-256-only check (no CONFIG_SPL_FIT_SIGNATURE, so no RSA), the
+non-bricking two-copy fallback, and that the 32 MiB cutoff is exactly one conditional branch,
+present only on reads.</p>
+<p>It has been revealed that patching Copy A only, offline, with a byte-diff proof before touching the panel
+(2026-11-30, verified — dry run). Built both images from the same stock uboot.img:.</p>
+<p>Confirms the patch changes exactly two regions totalling 36 bytes (35 of which change value) in
+Copy A, that every other FIT sub-image (ATF, OP-TEE, the board fdt) is untouched, and that the
+recomputed hash matches what the SPL will check.</p>
+<p>It has been revealed that live proof on the panel: patch, cold-boot, dump, restore (2026-11-30, verified). Hashed both
+copies before touching anything, wrote only Copy A, read both back, cold-booted holding the
+bezel button, then restored Copy A and read both back again:.</p>
+<p>Proves the patch works on real hardware (reads past 32 MiB return real data, a full boot and
+recovery were pulled and hashed), and that it is fully reversible: the panel now holds the
+identical stock uboot.img it shipped with, verified by reading it back after the restore, not
+just by writing the original bytes.</p>
+<p>GPT partition layout (from rkdeveloptool ppt, sizes from each entry's offset to the next).</p>
+<p>The 32 MiB RockUSB read wall sits exactly at LBA 65536, inside the boot partition — boot
+itself spans LBA 0xC800–0x20800 (25–65 MiB), so only its first ~7 MiB is reachable without the
+patch.</p>
+<p>All of this is on the panel's raw storage; follow the read-only steps first every time, and never
+skip straight to the write step.</p>
+<p>Nothing in these steps writes recovery, vbmeta, trust, security, misc, dtbo, super, or
+userdata. (Kiln's Undo briefly wrote a factory-reset message to misc, but that was removed after
+testing showed it breaks Shelly Cloud provisioning: see
+Factory reset through misc.).</p>
+<p>Dead end (2026-12-06, verified on a real panel + read from Stargate.apk). Writing
+boot-recovery / recovery\n--wipe_data\n to misc does trigger stock recovery and erase
+/data on the Wall Display XL, but erasing /data breaks stock Shelly software by deleting
+Shelly's per-device cloud provisioning key (shellyCloudDeviceKey).</p>
+<p>Decompiling /system/priv-app/Stargate/Stargate.apk (2.5.0-579773b3, jadx) confirms:.</p>
+<p>In a recent development, decision: wayBack.wipe (misc) is removed from design/installer.json and misc is
+removed from XL_LAYOUT.writable (installer/src/layout.ts). Kiln's Undo restores stock boot
+and uboot_a without wiping /data; consumers who want a clean Shelly reset afterward should use
+Factory reset inside Shelly's own settings so shellyCloudDeviceKey is preserved.</p>
+<p id="sec-mid-6307">The problem (2026-12-02, superseded above). Kiln's Undo has two depths. "Keep its settings" gives the screen back to Stargate
+over adb, then restores boot and Copy A. "As it came from Shelly" only restored them and told the
+person to factory-reset from Shelly's settings. That last step couldn't be reached: the install turns
+Stargate and its placeholder off for user 0 (pm disable-user), and Glassworks stays installed as
+device owner and HOME, so the stock software started straight into a Glassworks with no root side. The disabled state lives in /data, which the restore doesn't touch.</p>
+<p>According to recent reports, what we weighed. (a) Run the keep depth's adb give-back before the factory restore as well: it
+needs a running Android, which a panel that won't start doesn't have, and a wipe undoes it anyway. (b) Have the app wipe the panel as device owner (wipeData): it has no such call, and the app may be
+what's broken. (c) Ask the panel's own recovery for the reset the way Android's Settings → Factory
+reset does: write the bootloader message (boot-recovery, recovery\n--wipe_data\n) to misc
+while Kiln still holds the panel in the Loader. It needs no Android, and nothing of ours runs during
+it. We took (c), so the only question was where in misc this panel's U-Boot reads that message. AOSP puts it at offset 0, while Rockchip's older U-Boot puts it at 16 KiB.</p>
+<p>Industry observers note that what we read. misc is GPT entry 3, LBA 0x8000, 4 MiB (the table above): under the stock
+loader's 32 MiB read wall, and clear of uboot. In the stock loader copy from a Kiln backup
+(uboot_a.img, FIT built 2025-10-17, U-Boot image 0 loaded at 0xa00000, 1,267,280 bytes):.</p>
+<p>Following the ADRP/ADD references to both strings (capstone, AArch64):.</p>
+<p>The stock boot and recovery both say header v2, Android 11.0.0, patch level 2021-10, so this
+loader reads the message at offset 0, where Kiln writes it (kiln/packages/kiln-core/src/wipe.ts). Our patched boot keeps the stock header's os_version (bootpatch's repackBootImage copies the
+stock header page and changes only the sizes and the id), and
+Undo writes the message only after the stock boot is back, so both cases agree. The check is
+scripted, read-only, for the next firmware:.</p>
+<p>Sources indicate that what it rules out. Writing the message at 16 KiB (the older Rockchip habit) would do nothing on
+this firmware. Writing it at both offsets would leave a stale boot-recovery at the one recovery
+doesn't clear.</p>
+<p>How Kiln does it. First, while Android still runs, it tries the same give-back as "Keep its
+settings" over adb: Shelly's launcher back, Glassworks' device admin dropped, the app removed. That
+is only a fallback for a reset that doesn't run (wrong offset, a recovery that ignores the message),
+so the panel would still come back on Stargate. Kiln goes on whatever comes of it, including no
+device picked, so a panel that won't start can still be undone. Then it reads misc with the backup checks, before anything is written, and
+refuses unless the first 2 KiB are all zero or already this request. Then it restores boot and
+Copy A, writes the message (the rest of misc as it was read), reads all 4 MiB back, and restarts. Recovery zeroes the message when it's done, so misc ends byte for byte as Kiln found it. A
+read-back mismatch puts back what was read. The RockUSB layout lists misc (start and size checked
+at connect) and allows writing it (writable).</p>
+<p>It has been revealed that real-panel test result (2026-12-06, verified): Running Undo → "Reset to Shelly factory
+settings" on a real Shelly Wall Display XL confirmed U-Boot reads offset 0 and stock recovery
+erases /data without prompting, after which Stargate booted directly into the blocking
+ShellyProvisioning error described above. Based on this result and the Stargate.apk audit,
+misc wiping is disabled in Kiln (wayBack.wipe removed and misc no longer writable in
+XL_LAYOUT).</p>
+<p>Observation. Upgrading a stock Wall Display XL from 2.5.0-579773b3 to 2.8.5-b566114e7
+(20261108-215335, an app-only OTA in /data/app/ — OS build stays vBlake.7a04f24) caused Kiln
+installs to stall at "Copying the app to the panel": the panel showed Glassworks' boot splash and
+boot animation, then booted to Shelly's homescreen with USB flipped back to MTP (2207:0007).</p>
+<p>Sources indicate that cause (read from Stargate 2.8.5 and services.jar, verified on hardware). Pulling the
+updated APK and framework JAR from the panel and decompiling with jadx 1.5.6:.</p>
+<p>Stargate 2.8.5 added DeviceAdminBridge.lockLauncher() (DeviceAdminBridge.java:19–77, called
+from MainActivity.java:5329,5385–5392) and ShellyDeviceAdminReceiver: on launch (with
+IGNORE_BOOT_COMPLETED defaulting to true on Blake, Constants.java:1121–1126), Stargate
+(running as android.uid.system) writes /data/system/device_owner_2.xml and
+/data/system/device_admins.xml directly and reboots (DeviceAdminBridge.java:41–43) so
+DevicePolicyManagerService loads cloud.shelly.stargate as Android Device Owner (read). Once
+loaded (verified on hardware):.</p>
+<p>ProtectedPackages.isPackageStateProtected() (ProtectedPackages.java:70–72, checked in
+PackageManagerService.setEnabledSetting()) rejects pm disable-user for any caller except
+Process.SYSTEM_UID (including root in glassworks_firstboot), so am force-stop is immediately
+undone by Android relaunching the HOME app, Stargate sets adb_enabled=0
+(MainActivity.java:5330), and dpm set-device-owner dev.glassworks.shelly_xl/dev.glassworks.AdminReceiver
+also fails (read, verified).</p>
+<p>Recent findings suggest that fix and reproduction/undo (verified on authorized test hardware, 2.8.5-b566114e7). glassworks_loader.sh boot invokes an optional frame_boot() hook at post-fs-data (before
+system_server starts). On XL:.</p>
+<p>Verified end-to-end on real 2.8.5 hardware: Shelly Device Owner cleared at post-fs-data, both
+Shelly packages disabled, ADB stayed up (sys.usb.config=adb), dpm set-device-owner dev.glassworks.shelly_xl/dev.glassworks.AdminReceiver succeeded and persisted across reboot, and
+Undo restored stock Shelly 2.8.5 cleanly.</p>
+<p>Blake-Security OTA (2026-11-07-vBlake.6038126, read). Queried
+https://updates.shelly.cloud/upgrade/Blake-Security (endpoint from
+DeviceSettings.getSecurityUpdateApp(), DeviceSettings.java:5105–5107, authenticated with
+Stargate's bundled res/raw/ca_roots via Python urllib/zipfile), inspected the 7.11 MiB zip
+central directory, META-INF/com/android/metadata, manifest.json, dynamic_partitions_op_list,
+and META-INF/com/google/android/updater-script: it only patches the odm dynamic partition
+(odm.newly introduced.dat.br, resized to 16,785,408 bytes) and does not touch uboot, boot, recovery,
+vbmeta, system, or vendor.</p>
+<p>Status (2026-12-13): fix verified to install cleanly on the dev XL; the #2291 failure itself did not reproduce there. A reporter's Wall Display XL
+(OS build vBlake.7d50f31, Stargate 2.8.6) stops after Kiln's loader stage: the Glassworks boot runs,
+frame_boot logs cleared Shelly Stargate device owner, but four seconds later dumpsys device_policy names
+cloud.shelly.stargate as Device Owner, pm disable-user is refused, and Stargate turns adb off. A factory reset
+from Shelly's settings doesn't change it. Three units from an earlier batch installed fine the same day.</p>
+<p>What we read (read unless marked).</p>
+<p>Sources indicate that confirmed root cause on vBlake.7d50f31 (read from reporter's panel, 2026-12-13). Both mechanisms are
+present on the May 2026 build:.</p>
+<p>Fix (boot frame 0.2.1), addressing both confirmed mechanisms and hardening against fallbacks:
+0. Mask /system/etc/stargate owner templates (stargate_mask_templates in frame_boot): when
+/system/etc/stargate contains Stargate owner templates (device_owner_2.xml, device_owner.xml,
+device_admins.xml, profile_owner.xml), copies any unrelated files/dotfiles from /system/etc/stargate
+into tmpfs (/dev/glassworks/stargate-etc), omits the Stargate owner templates, and bind-mounts that tmpfs
+dir over /system/etc/stargate for the current boot. When /system/etc/init/stargate.rc runs seconds later,
+init's copy builtin gets ENOENT on the source and leaves /data/system untouched—so both first
+installs and Glassworks' own Device Owner across every subsequent reboot are protected. Stock boot.img leaves
+/system/etc/stargate completely untouched for Undo.</p>
+<p>Dev XL run (2026-12-13, verified).</p>
+<p>It has been revealed that A frame bundle carries its own services/frame.sh, and firstboot runs that copy. So on a panel with an older
+bundle (the dev XL runs bundle 1.1.0), layer 3 only arrives with the next frame release. Layers 1 and 2 come from
+the boot image and work either way. A first install has no bundle, and the reporter's panel showed
+sys.glassworks.bundle.state=none, so it runs the boot image's copy with all three layers.</p>
+<p>In a recent development, observation. On a Wall Display XL running Shelly 2.8.6, running Kiln Undo (Keep your settings) left
+cloud.shelly.stargate and cloud.shelly.placeholder disabled on stock boot.img (booting to FallbackHome), and
+manually running pm enable on stock boot.img caused Stargate to reboot every 1–2 minutes with USB debugging
+disabled.</p>
+<p>Cause (read from Stargate 2.8.6 DeviceAdminBridge.java:19–77 and frame-agent/glassworks_firstboot.sh).</p>
+<p>Fix (frames/shelly-wall-display-xl/installer/src/provision.ts, verified end-to-end on real Wall Display XL 2.8.6 hardware, 2026-12-14).</p>
+<p>It has been revealed that question. A person's freshly installed XL revealed up in Home Assistant's Discovered list as localhost-2, not as
+shelly-wall-display-xl-. Our dev XL never did.</p>
+<p>Industry observers note that how we got here. The app names the mDNS service shelly-wall-display-xl-, so the first suspects were our node
+name and an NSD rename after a collision. Neither can print localhost. Home Assistant doesn't show the service name,
+though: async_step_zeroconf in its ESPHome config flow takes the device name from the SRV record's target
+(discovery_info.hostname.removesuffix(".local.")), and Android fills that with its own host name. So the question
+became who names the panel.</p>
+<p>Result. Stock Android calls the panel localhost until persist.mdns.hostname has a value. The dev XL ran
+Stargate for days before Glassworks, so the property was already there. An install that disables Stargate before it has
+set the property leaves the panel as localhost. The -2 is mDNSResponder's own suffix for a host name another device
+on the network already uses (its binary has Local Hostname %#s.local already in use; will try %#s.local instead). That a panel without the property ends up as localhost is read, not reproduced on the reporter's panel.</p>
+<p>Fix. At start the app sets persist.mdns.hostname to its ESPHome node name when the property is empty
+(ShellyXlAgent.nameHost). A name Shelly gave the panel stays. mDNSResponder reads the host name when it starts, so a
+panel whose mdnsd already runs indicates the latest name after its next restart.</p>
+<p>Recent findings suggest that other frames. A host name only helps on Shelly's Android. AOSP's mDNSResponder ignores it: mDNSPosix.c,
+GetUserSpecifiedRFC1034ComputerName, copies a fixed "Android" (read, android10-release, android11-release and
+android13-release). Newer Android's own advertiser makes up Android_ (read, MdnsAdvertiser.generateHostname),
+and NsdServiceInfo.setHostname is hidden from apps. The same PTR query on 2026-12-22 found (verified):.</p>
+<p>Industry observers note that the X1i has Shelly's Android 11 and a stargate.rc too, so its app sets the property the same way; that its
+stargate.rc reads it is untested. A name for every frame needs an mDNS responder in the app.</p>
+<p>Industry observers note that doesn't matter for: adding the panel. Home Assistant connects by address, keys the entry by the MAC, and takes the
+node name from the API once connected.</p>
+<p>A person's panel had another kiosk app from before Glassworks. Kiln disables Shelly's launchers and sets Glassworks as
+the home screen, but the other app has a BOOT_COMPLETED receiver and opened itself over Glassworks.</p>
+<p>According to recent reports, kiln can't know whether that app is still wanted, so it doesn't disable it. It looks for apps like it with read-only
+commands and names them on Done:.</p>
+<p>The commands and their output format are verified on the dev XL, which has no such app and gets no warning. Finding
+one is tested against that format only, not with a second kiosk app installed.</p>
+<p>It has been revealed that read, 2026-12-17. We expect Kiln to install Glassworks and restore stock software on an XL running Shelly
+2.8.7. Earlier updates changed how Shelly's launcher (Stargate) claimed Android device ownership,
+which affected both operations. Shelly's release notes
+don't cover that behavior, so we compared the enhancement with the 2.8.6 build tested above.</p>
+<p>In a recent development, verified on the XL, 2026-12-17. Read-only checks with ADB 37.0.3 on the dev panel, with
+$t set to the Blake transport. The Glassworks app and frame were both 1.1.8.</p>
+<p>Package comparison (read). The WallDisplayV2 feed timed out and the old CDN URL returned
+404. We used the archived 2.8.6 package
+and Shelly's 2.8.7 package
+(20261215-133330/2.8.7-ae4f77ca9). Both ZIPs matched the SHA-256 in their original vendor URLs. The archived Stargate APK matched the installed APK byte for byte.</p>
+<p>Industry observers note that to repeat the comparison, extract each ZIP outside the checkout into 286 and 287. With Android
+SDK Build Tools 36.0.0 on the path, run these commands from their parent directory.</p>
+<p>Industry observers note that untested on 2.8.7. A full check needs Kiln install, a restart to confirm Glassworks keeps device
+ownership, and Undo with settings preserved. The separate Blake-Security feed timed out, so this
+comparison covers only the WallDisplayV2 revision.</p>
+<p>Industry observers note that read, 2026-12-26 (untested on XL with a charge-only cable). A reporter held the top-right bezel
+button while connecting USB-C and saw the Shelly splash screen followed by Android Recovery's robot
+and "No command" instead of a dark RockUSB Loader screen.</p>
+<p>In Rockchip's U-Boot boot-mode check (rockchip_dnl_mode_check(), also verified by disassembly on
+the Shelly Wall Display X2i in frames/shelly-wall-display-x2i/research/hardware.md),
+holding the download/volume-up key triggers a USB PHY host/VBUS check (rockchip_u2phy_vbus_detect(),
+via rockchip_chg_get_type()):.</p>
+<p id="sec-end-6307">Kiln's Shelly XL Connect screen and README.md now call this out
+explicitly and point Windows customers to step-by-step Zadig WinUSB instructions (2207 350A).</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-sour-2729.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems</a></li><li><a href="tech-report-indias-health-insurance-claim-rules-read-as-an-api-sp-5367.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: India&#x27;s health insurance claim rules, read as an API spec</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.glassworks.dev/docs/frames/shelly-wall-display-xl/notes/hardware" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-5-google-photos-settings-i-change-on-every-upcoming-a-4920.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4920. Tech Report: 5 Google Photos settings I change on every</a></div>
+        <div><a href="from-madra-salach-to-kingfishr-10-new-albums-for-2027-6239.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6239. From Madra Salach to Kingfishr: 10 new albums for 2027 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-sour-2729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2729. Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems
+        </a>
+        
+        <a href="latest-update-hackers-are-driving-an-analog-revival-xerox-stock-t-6302.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6302. Latest Update: Hackers are driving an analog revival: Xerox stock tripled, and Kodak is bringing back microfilm
+        </a>
+        
+        <a href="indias-first-led-dome-planetarium-in-mysuru-to-open-to-public-on--6180.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6180. India’s first LED dome planetarium in Mysuru to open to public on January 3
+        </a>
+        
+        <a href="my-2027-developer-goals-scaling-open-source-projects-shipping-bet-5743.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5743. My 2027 Developer Goals: Scaling Open-Source Projects, Shipping Better UX, and Building with AI
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="pakistan-qatar-make-fresh-contacts-to-revive-us-iran-direct-talks-6322.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6322. Pakistan, Qatar make fresh contacts to revive US-Iran direct talks after renewed strikes: Sources</a></li><li style="margin-bottom:5px;"><a href="arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-6099.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6099. Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction</a></li><li style="margin-bottom:5px;"><a href="breaking-yes-you-can-easily-buy-followers-6291.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6291. Breaking: Yes, you can easily buy followers</a></li><li style="margin-bottom:5px;"><a href="tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6279. Tech Report: When LLM Cost Trackers Count Audio Tokens but Miss Their Price</a></li><li style="margin-bottom:5px;"><a href="industry-news-why-latest-memories-leak-into-old-questions-6281.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6281. Industry News: Why Latest Memories Leak Into Old Questions</a></li><li style="margin-bottom:5px;"><a href="the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-6284.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6284. The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil</a></li><li style="margin-bottom:5px;"><a href="tech-report-why-html5-canvas-exports-fail-300-dpi-checks-and-how--6286.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6286. Tech Report: Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF &amp; PNG pHYs in Pure JS)</a></li><li style="margin-bottom:5px;"><a href="nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-6290.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6290. nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS</a></li><li style="margin-bottom:5px;"><a href="industry-news-i-got-tired-of-aggregating-job-boards-by-hand-so-i--6292.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6292. Industry News: I got tired of aggregating job boards by hand, so I built a hiring-signal report</a></li><li style="margin-bottom:5px;"><a href="tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6294. Tech Report: AI Made Building Cheap. It Didn&#x27;t Make Distribution Cheap.</a></li><li style="margin-bottom:5px;"><a href="fresh-snow-and-ice-warnings-issued-across-uk-by-met-office-6119.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6119. Fresh snow and ice warnings issued across UK by Met Office</a></li><li style="margin-bottom:5px;"><a href="goose-antt-antt-rattle-verification-back-end-for-goose-6303.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6303. goose-antt: AnTT (Rattle) verification back end for Goose</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

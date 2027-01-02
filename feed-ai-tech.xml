@@ -5,114 +5,113 @@
     <link>https://slametalbarkah.github.io/allnews5/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:34:57 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 12:34:57 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:24:03 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 20:24:03 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: When LLM Cost Trackers Count Audio Tokens but Miss Their Price</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html</guid>
+                <pubDate>Sat, 02 Jan 2027 20:13:36 +0700</pubDate>
+                <description>In a local replay of a gemini-3.1-flash-lite request with 10,000 input tokens (5,000 text, 5,000 audio) and 1,000 text output tokens (B2), OpenLIT eb6bd93a with OpenTelemetry GenAI 1.4b0 recorded all 5,000 audio tokens on both the span and the OTel modality counters—and still pri...</description>
+            </item>
+            <item>
+                <title>Tech Report: AI Made Building Cheap. It Didn't Make Distribution Cheap.</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html</guid>
+                <pubDate>Sat, 02 Jan 2027 20:10:59 +0700</pubDate>
+                <description>Of 20 products that died in public, 16 died from two causes — and neither one was the code. According to recent reports, slashAI read 20 real post-mortems — from r/SideProject, r/SaaS, Indie Hackers and DEV — and sorted each one by its main cause of death. Eight died because nobo...</description>
+            </item>
+            <item>
+                <title>Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/alby-confirms-bitcoin-theft-from-cloud-wallets-tells-linked-self--6268.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/alby-confirms-bitcoin-theft-from-cloud-wallets-tells-linked-self--6268.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:30:00 +0700</pubDate>
+                <description>Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained" from some customers of its Alby Cloud hosting service, it noted today. According to recent reports, as a precaution, it also urge...</description>
+            </item>
+            <item>
+                <title>AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-data-center-firms-dangle-10000-per-household-payouts-and-10-ye-6251.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-data-center-firms-dangle-10000-per-household-payouts-and-10-ye-6251.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:20:00 +0700</pubDate>
+                <description>According to recent reports, even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comprehensive defeat that AI data centers faced during ...</description>
+            </item>
+            <item>
+                <title>Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/hackers-breach-almalinux-bug-tracker-via-suspected-zero-day-in-ma-6273.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/hackers-breach-almalinux-bug-tracker-via-suspected-zero-day-in-ma-6273.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:00:00 +0700</pubDate>
+                <description>AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution mentioned yesterday. Thos...</description>
+            </item>
+            <item>
+                <title>Latest Update: PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-pewdiepie-releases-uncensored-ai-model-he-trained-a-6255.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-pewdiepie-releases-uncensored-ai-model-he-trained-a-6255.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:30:00 +0700</pubDate>
+                <description>On Dec. 31, PewDiePie, the popular YouTuber, released Ajax, a free and uncensored AI model that will run on a normal PC. He first showed it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model into a file as small as 5.8...</description>
+            </item>
+            <item>
+                <title>Tech Report: Thinking AI is a person isn’t just weird—it’s risky</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-thinking-ai-is-a-person-isnt-just-weirdits-risky-6204.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-thinking-ai-is-a-person-isnt-just-weirdits-risky-6204.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:00:12 +0700</pubDate>
+                <description>One of the challenges for AI going mainstream is that the industry is filled with philosophers eager to debate the meaning of life. Recent findings suggest that in this case, AI’s existence. Or, as they call it, “model welfare.”. While Plato might have enjoyed the AI era, for man...</description>
+            </item>
+            <item>
+                <title>Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cle-6257.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cle-6257.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:00:00 +0700</pubDate>
+                <description>The Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in performance and price both. It ...</description>
+            </item>
+            <item>
+                <title>United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--6304.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--6304.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:29:00 +0700</pubDate>
+                <description>Recent findings suggest that as AI reshapes the workplace and layoffs mount, finding ways to stand out has become increasingly critical. But those looking to get ahead should think twice before leaning on ChatGPT for their reading, United Airlines CEO Scott Kirby says. The 59-yea...</description>
+            </item>
+            <item>
+                <title>China mulls AI rules to stop 'escape', other 'extreme risks'</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/china-mulls-ai-rules-to-stop-escape-other-extreme-risks-6214.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/china-mulls-ai-rules-to-stop-escape-other-extreme-risks-6214.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:20:02 +0700</pubDate>
+                <description>Industry observers note that A shop attendant holds an AI toy at a store in Beijing, Dec. 22, 2026. Safety concerns have made major global toymakers reluctant to infuse products with artificial intelligence — making way for Chinese upstarts, many of whom market their talking gadg...</description>
+            </item>
+            <item>
+                <title>Latest Update: As AI cranks up datacenter voltage, solid-state transformers take the strain</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-as-ai-cranks-up-datacenter-voltage-solid-state-tran-6283.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-as-ai-cranks-up-datacenter-voltage-solid-state-tran-6283.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:15:00 +0700</pubDate>
+                <description>Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them. Datacenters are planning a move to 800-volt DC power distribution in response to higher rack power densities driven by AI servers, a tricky move made possible by advances in technology. ...</description>
+            </item>
+            <item>
+                <title>How to Use Gemini to Save the Location of Anything in Google Find Hub</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-6254.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-6254.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:00:00 +0700</pubDate>
+                <description>Recent findings suggest that google’s Find Hub is available on the web, on Android, and on Wear OS, and it lets you quickly see the location of all your phones, tablets, earbuds, smartwatches, and anything else with a Google-compatible tracker. You can even use the feature to tra...</description>
+            </item>
+            <item>
+                <title>AI fever could make 2027 a good year for investing in the UK - and four shares experts tip to deliver profits</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-fever-could-make-2027-a-good-year-for-investing-in-the-uk-and--6178.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-fever-could-make-2027-a-good-year-for-investing-in-the-uk-and--6178.html</guid>
+                <pubDate>Sat, 02 Jan 2027 14:00:52 +0700</pubDate>
+                <description>By TANYA JEFFERIES, PENSIONS AND INVESTMENT EDITOR. Updated:  02:00 EST, 2 January 2027. According to recent reports, artificial intelligence is the most exciting invention of the century. So it's rather insulting some investors seem to see the UK as the kind of corporate backwat...</description>
+            </item>
+            <item>
+                <title>Are free VPNs finally safe for 2027? Inside Google's removal of 362 shady VPN extensions, TechRadar's 4,000-app audit, and Mozilla's Firefox upgrade</title>
+                <link>https://slametalbarkah.github.io/allnews5/artikel/are-free-vpns-finally-safe-for-2027-inside-googles-removal-of-362-6295.html</link>
+                <guid>https://slametalbarkah.github.io/allnews5/artikel/are-free-vpns-finally-safe-for-2027-inside-googles-removal-of-362-6295.html</guid>
+                <pubDate>Sat, 02 Jan 2027 14:00:00 +0700</pubDate>
+                <description>For years, cybersecurity advice boiled down to one rule: never trust a free VPN, because zero-cost apps almost always sold your data. In 2026, that blanket warning finally started to crack. Trusted names rolled out genuinely capable, no-cost tools this year, from Mozilla building...</description>
+            </item>
             <item>
                 <title>Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables</title>
                 <link>https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html</link>
                 <guid>https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html</guid>
                 <pubDate>Sat, 02 Jan 2027 12:25:20 +0700</pubDate>
                 <description>When building a humanoid robot BOM or comparing actuators across suppliers, raw datasheets rarely agree on units, test conditions, or what is actually included in a quoted price. Industry observers note that while compiling RoboPartsDB, an open hardware reference covering 69 SKUs...</description>
-            </item>
-            <item>
-                <title>How to Choose the Right AI Tools for Your Developer Workflow in 2027</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html</guid>
-                <pubDate>Sat, 02 Jan 2027 12:23:56 +0700</pubDate>
-                <description>Industry observers note that AI tools have become a regular part of software development. Whether you are building a website, fixing bugs, writing documentation, or testing an application, there is probably an AI tool that can help. But finding the right one is not always easy. I...</description>
-            </item>
-            <item>
-                <title>Breaking: Google rings in 2027 with a nasty surprise for Pixel 11 buyers</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html</guid>
-                <pubDate>Sat, 02 Jan 2027 12:21:59 +0700</pubDate>
-                <description>It has been revealed that I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech ...</description>
-            </item>
-            <item>
-                <title>Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html</guid>
-                <pubDate>Sat, 02 Jan 2027 12:21:50 +0700</pubDate>
-                <description>Published - January 02, 2027 10:51 am IST - Fresh Delhi. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. Air India, Air India Express, and IndiGo's international flights were disrupted, and at least five services were cancelled on Sa...</description>
-            </item>
-            <item>
-                <title>Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html</guid>
-                <pubDate>Sat, 02 Jan 2027 12:08:50 +0700</pubDate>
-                <description>A repo-owned mechanical brake, with an audit trail, for AI coding agents. Apache-2.0, one Go binary that runs open source scanners, on your machine or in any CI. Free, no account, and your
-source code is sent to no vendor. No language model decides a verdict. 60-second demo | Ins...</description>
-            </item>
-            <item>
-                <title>Domain experts: How industry experience can help you land your dream AI job</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html</guid>
-                <pubDate>Sat, 02 Jan 2027 12:01:01 +0700</pubDate>
-                <description>For some startups, the most vital artificial intelligence hire right now isn't a software engineer — it's a domain expert. London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't ...</description>
-            </item>
-            <item>
-                <title>AI Film Festival Newly introduced Zealand offers $5000 prize for AI-made films</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/ai-film-festival-newly-introduced-zealand-offers-5000-prize-for-a-5915.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/ai-film-festival-newly-introduced-zealand-offers-5000-prize-for-a-5915.html</guid>
-                <pubDate>Sat, 02 Jan 2027 10:20:43 +0700</pubDate>
-                <description>A new film festival dedicated to movies made using artificial intelligence is coming to Auckland, with a former Pixar art director leading the judging panel. Films made using artificial intelligence (AI) will compete for a $5000 prize at the inaugural AI Film Festival New Zealand...</description>
-            </item>
-            <item>
-                <title>Industry News: Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion ma</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/industry-news-cloudflare-reveals-ai-hacking-surge-in-2026-saw-it--5999.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/industry-news-cloudflare-reveals-ai-hacking-surge-in-2026-saw-it--5999.html</guid>
-                <pubDate>Sat, 02 Jan 2027 08:05:00 +0700</pubDate>
-                <description>Artificial intelligence has accelerated cyberattacks in 2026, forcing security teams to respond to incidents involving automated exploitation, stolen credentials and unauthorized data access. Cloudflare reported that requests for assistance from its incident response unit climbed...</description>
-            </item>
-            <item>
-                <title>80 TPUs in a box of old Pixels: Google's recycled phone project still has to prove it can use them</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/80-tpus-in-a-box-of-old-pixels-googles-recycled-phone-project-sti-6001.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/80-tpus-in-a-box-of-old-pixels-googles-recycled-phone-project-sti-6001.html</guid>
-                <pubDate>Sat, 02 Jan 2027 07:30:00 +0700</pubDate>
-                <description>Cellhasher, a US company which sells rack hardware for running smartphones in bulk, has shown off a box that appears to hold 80 recycled Google Pixels, and it notes Google itself requested the models inside. Its post on X lists 640 threads, 640GB of RAM, 10.24TB of storage, and 8...</description>
-            </item>
-            <item>
-                <title>I built my own subscription tracker with Google Antigravity; I never wrote a line of code</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/i-built-my-own-subscription-tracker-with-google-antigravity-i-nev-5997.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/i-built-my-own-subscription-tracker-with-google-antigravity-i-nev-5997.html</guid>
-                <pubDate>Sat, 02 Jan 2027 07:00:17 +0700</pubDate>
-                <description>Sources indicate that I write about Android, smartphones, apps, and the tech people use every day. I care a lot more about real-world usability than spec sheets—whether that means testing apps, digging into buried settings, or seeing how software updates hold up over time. I’ve p...</description>
-            </item>
-            <item>
-                <title>Tech Report: Same prompt, 4 AI video models, first take: the prettiest runner ran into the sea</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/tech-report-same-prompt-4-ai-video-models-first-take-the-pretties-5732.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/tech-report-same-prompt-4-ai-video-models-first-take-the-pretties-5732.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:21:38 +0700</pubDate>
-                <description>I gave the same five prompts to four AI video models and kept the first finished take from each. My first pass, by looks, gave four of the five scenes to Grok. Then I watched every clip again second by second, and those four winners changed. Seedance now has three scenes, the $0....</description>
-            </item>
-            <item>
-                <title>My 2027 Developer Goals: Scaling Open-Source Projects, Shipping Better UX, and Building with AI</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/my-2027-developer-goals-scaling-open-source-projects-shipping-bet-5743.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/my-2027-developer-goals-scaling-open-source-projects-shipping-bet-5743.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:17:32 +0700</pubDate>
-                <description>DEV Fresh Year Challenge Writing Submission 🎉. This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027. As 2026 wraps up, I wanted to take a moment to look back at what I actually shipped this year and write down concrete, measurable goals for 2027. F...</description>
-            </item>
-            <item>
-                <title>Latest Update: OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-openais-gpt-63-astra-can-apparently-guess-what-your-5725.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-openais-gpt-63-astra-can-apparently-guess-what-your-5725.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:15:00 +0700</pubDate>
-                <description>OpenAI's GPT-6.3 Astra has reportedly identified handwritten words using audio recordings of someone writing, without receiving photographs or other visual information. An independent researcher tested the model's ability to interpret sounds generated when a pen moves across pape...</description>
-            </item>
-            <item>
-                <title>Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/hochul-gives-openai-google-and-musks-spacex-72-hours-to-report-ai-6025.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/hochul-gives-openai-google-and-musks-spacex-72-hours-to-report-ai-6025.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:37:00 +0700</pubDate>
-                <description>As of Friday, the companies building the world’s most powerful AI have 72 hours to tell Upcoming York when something goes badly wrong. The catch is what counts as badly wrong: Three of the law’s four triggers require the damage to be done already. New York’s RAISE Act took effect...</description>
-            </item>
-            <item>
-                <title>Latest Update: Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
-                <link>https://slametalbarkah.github.io/allnews5/artikel/latest-update-anthropic-says-some-claude-user-data-was-unintentio-5687.html</link>
-                <guid>https://slametalbarkah.github.io/allnews5/artikel/latest-update-anthropic-says-some-claude-user-data-was-unintentio-5687.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
-                <description>The data includes chat titles, page addresses and device locations. Just days after Anthropic removed device fingerprinting code from Claude apps, the firm has revealed another privacy matter. In a Claude support article, Anthropic remarked it "recently discovered" that chat, pro...</description>
             </item>
 </channel>
 </rss>

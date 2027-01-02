@@ -3,225 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnews5/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnews5/"/>
-  <updated>2027-01-02T05:35:07Z</updated>
+  <updated>2027-01-02T13:24:18Z</updated>
   <id>https://slametalbarkah.github.io/allnews5/</id>
   <entry>
-    <title>US-Israeli forces launch military strikes against Iran</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/us-israeli-forces-launch-military-strikes-against-iran-5894.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/us-israeli-forces-launch-military-strikes-against-iran-5894.html</id>
-    <updated>2027-01-02T05:28:20Z</updated>
-    <summary>US President Donald Trump has revealed heavy airstrikes against Iran where explosions ripped through the capital Tehran and other cities, AFP journalists and local state media mentioned. Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial...</summary>
+    <title>Pakistan, Qatar make fresh contacts to revive US-Iran direct talks after renewed strikes: Sources</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/pakistan-qatar-make-fresh-contacts-to-revive-us-iran-direct-talks-6322.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/pakistan-qatar-make-fresh-contacts-to-revive-us-iran-direct-talks-6322.html</id>
+    <updated>2027-01-02T13:20:29Z</updated>
+    <summary>Pakistan and Qatar have made fresh diplomatic contacts to revive stalled direct talks between Washington and Tehran following renewed US and Israeli strikes on Iran, Pakistani government sources told Anadolu on Saturday. The two key mediators made contacts on Saturday to "bring t...</summary>
   </entry>
   <entry>
-    <title>Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html</id>
-    <updated>2027-01-02T05:29:01Z</updated>
-    <summary>When building a humanoid robot BOM or comparing actuators across suppliers, raw datasheets rarely agree on units, test conditions, or what is actually included in a quoted price. Industry observers note that while compiling RoboPartsDB, an open hardware reference covering 69 SKUs...</summary>
+    <title>Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-6099.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-6099.html</id>
+    <updated>2027-01-02T13:16:49Z</updated>
+    <summary>In a recent development, the Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, h...</summary>
   </entry>
   <entry>
-    <title>Options get pricier before results. I tested whether the sector matters.</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html</id>
-    <updated>2027-01-02T05:29:01Z</updated>
-    <summary>Sources indicate that options usually get pricier before a company reports. Traders call it the IV run-up. Then comes the sector story: IT does it more, metals barely move. According to recent reports, A reader bet on Substack that half of those stories would not survive a test. ...</summary>
+    <title>Breaking: Yes, you can easily buy followers</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-yes-you-can-easily-buy-followers-6291.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-yes-you-can-easily-buy-followers-6291.html</id>
+    <updated>2027-01-02T13:17:58Z</updated>
+    <summary>Sources indicate that buy followers, likes, views and members for Instagram, YouTube, Facebook, Telegram and TikTok at wholesale prices. Most orders start in minutes. Real prices per 1,000, updated from our services list and shown in US dollars with the rupee price below. Accordi...</summary>
   </entry>
   <entry>
-    <title>Reverse-Engineering Cordless Tool Pack Swelling and Premature Cutoffs Into an Automated Pre-Freeze BOM and 1 kHz ACIR Validator</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html</id>
-    <updated>2027-01-02T05:29:01Z</updated>
-    <summary>When a cross-border cordless power-tool brand absorbs a spike in month-nine warranty returns—swollen shrink sleeves, mid-cut thermal shutdowns, and chargers rejecting half-full packs—the root cause almost always traces back to a silent tolerance failure before production freeze. ...</summary>
+    <title>Tech Report: When LLM Cost Trackers Count Audio Tokens but Miss Their Price</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html</id>
+    <updated>2027-01-02T13:17:56Z</updated>
+    <summary>In a local replay of a gemini-3.1-flash-lite request with 10,000 input tokens (5,000 text, 5,000 audio) and 1,000 text output tokens (B2), OpenLIT eb6bd93a with OpenTelemetry GenAI 1.4b0 recorded all 5,000 audio tokens on both the span and the OTel modality counters—and still pri...</summary>
   </entry>
   <entry>
-    <title>Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html</id>
-    <updated>2027-01-02T05:29:02Z</updated>
-    <summary>How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart "Aa" and "BB", which share hashCode 2112. Recent findings suggest that "How does HashMap work internally?" is one of the most common Java interview questions. It comes up for freshers and for developer...</summary>
+    <title>Industry News: Why Latest Memories Leak Into Old Questions</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-why-latest-memories-leak-into-old-questions-6281.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-why-latest-memories-leak-into-old-questions-6281.html</id>
+    <updated>2027-01-02T13:17:57Z</updated>
+    <summary>A memory search asked a very small question: "deploy?" Seven letters alone were not going to find the note from three weeks ago explaining why deploys are manual. So the search padded the question with words from whatever had been written in the last hour. The last hour is usuall...</summary>
   </entry>
   <entry>
-    <title>Backups for a Small Minecraft Server: The 3-2-1 Rule Without the Enterprise Budget</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html</id>
-    <updated>2027-01-02T05:29:02Z</updated>
-    <summary>According to recent reports, nobody thinks about backups while the server is running fine. You think about them the first time a datapack corrupts a world, a plugin upgrade eats your player data, or a griefer with a hacked client turns spawn into a crater — and the only copy of y...</summary>
+    <title>The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-6284.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-6284.html</id>
+    <updated>2027-01-02T13:17:57Z</updated>
+    <summary>This article was first published in French: Le dark web cette semaine en France : 8 victimes revendiquées par 7 groupes, l'État dans la tourmente. From 25 December 2026 to 1 January 2027, 8 French victims were claimed on the dark web, by 7 different groups, including a brand-new ...</summary>
   </entry>
   <entry>
-    <title>How I built a 20-page printable coloring &amp; activity book for 2027</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html</id>
-    <updated>2027-01-02T05:29:02Z</updated>
-    <summary>I make printable workbooks under the name OYU Lab, and this week I finished a 20-page coloring &amp; activity book for 2027 starring two original Korean country cats: Chippang &amp; Goppang and their fifteen-member country-cat family. It's a single A4 PDF — 10 coloring pages, 6 activity ...</summary>
+    <title>Tech Report: Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF &amp; PNG pHYs in Pure JS)</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-why-html5-canvas-exports-fail-300-dpi-checks-and-how--6286.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-why-html5-canvas-exports-fail-300-dpi-checks-and-how--6286.html</id>
+    <updated>2027-01-02T13:17:58Z</updated>
+    <summary>If you resize an image on an HTML5  to exact 300 DPI pixel dimensions (for example, 413 x 531 px for a 35 x 45 mm passport photo) and export it with canvas.toBlob(), upload validators often still reject it as 72 DPI or 96 DPI. The pixel dimensions are right. The metadata header i...</summary>
   </entry>
   <entry>
-    <title>Auditing Docs, QA &amp; Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html</id>
-    <updated>2027-01-02T05:29:02Z</updated>
-    <summary>Technical writers maintaining Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, or Confluence docs, QA engineers filing Jira and Linear bug reports, and support or compliance teams sharing customer screenshots on macOS run into the same two leak problems every week:. To fix the fi...</summary>
+    <title>nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-6290.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-6290.html</id>
+    <updated>2027-01-02T13:17:58Z</updated>
+    <summary>Originally published on pipeawk.com. Sources indicate that A binned consumer GPU and a higher-tier SKU are often separated by a few register locks. physicsdolphin/nv-uefi-unlocker climbed to #1 on GitHub Trending on January 2, 2027 with more than 1,500 new stars in a single day. ...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Delete Email Suppression With Checked Outcomes (3 Healthtech Notification States)</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html</id>
-    <updated>2027-01-02T05:29:03Z</updated>
-    <summary>Keep suppression removal separate from delivery state when routing a healthtech contact form to the right support queue. The deciding constraint is delivery reliability: removing a block does not establish that a support acknowledgment reached its recipient. In a recent developme...</summary>
+    <title>Industry News: I got tired of aggregating job boards by hand, so I built a hiring-signal report</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-i-got-tired-of-aggregating-job-boards-by-hand-so-i--6292.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-i-got-tired-of-aggregating-job-boards-by-hand-so-i--6292.html</id>
+    <updated>2027-01-02T13:17:59Z</updated>
+    <summary>Disclosure: I built and publish the Apify Actor mentioned below. Sources indicate that last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsh...</summary>
   </entry>
   <entry>
-    <title>How to Choose the Right AI Tools for Your Developer Workflow in 2027</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html</id>
-    <updated>2027-01-02T05:29:03Z</updated>
-    <summary>Industry observers note that AI tools have become a regular part of software development. Whether you are building a website, fixing bugs, writing documentation, or testing an application, there is probably an AI tool that can help. But finding the right one is not always easy. I...</summary>
+    <title>Tech Report: AI Made Building Cheap. It Didn't Make Distribution Cheap.</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html</id>
+    <updated>2027-01-02T13:17:59Z</updated>
+    <summary>Of 20 products that died in public, 16 died from two causes — and neither one was the code. According to recent reports, slashAI read 20 real post-mortems — from r/SideProject, r/SaaS, Indie Hackers and DEV — and sorted each one by its main cause of death. Eight died because nobo...</summary>
   </entry>
   <entry>
-    <title>Automating Bearing Housing BOM Validation Before Mixed-Container Shipment Freeze</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/automating-bearing-housing-bom-validation-before-mixed-container--6020.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/automating-bearing-housing-bom-validation-before-mixed-container--6020.html</id>
-    <updated>2027-01-02T05:29:03Z</updated>
-    <summary>Recent findings suggest that when a cement plant or aggregate quarry consolidates twenty-eight SKUs into a single 20-foot container—mixing SNL500 split plummer blocks, heavy SD3100 housings, UCP and UCF mounted units, spare H300 adapter sleeves, and three different casting alloys...</summary>
+    <title>Fresh snow and ice warnings issued across UK by Met Office</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/fresh-snow-and-ice-warnings-issued-across-uk-by-met-office-6119.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/fresh-snow-and-ice-warnings-issued-across-uk-by-met-office-6119.html</id>
+    <updated>2027-01-02T13:16:52Z</updated>
+    <summary>Fresh weather warnings have been issued across the UK by the Met Office as snow and ice could cause travel disruption. Yellow warnings for snow and ice will come into force across different parts of the UK over the weekend after Storm Eric brought snow on New Year’s Day. A yellow...</summary>
   </entry>
   <entry>
-    <title>Enriching Domain Lists in n8n Without Headless Browsers (Python + Apify + MX Filtering)</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html</id>
-    <updated>2027-01-02T05:29:03Z</updated>
-    <summary>When you export tech giant websites from Google Maps, a directory, or an older CRM list, the messy part starts after you have the URLs:. I built a lightweight HTTP-first Apify Actor in Python (siteintel/siteintel-b2b-enricher) and put together a minimal 4-node n8n workflow (n8n-t...</summary>
+    <title>goose-antt: AnTT (Rattle) verification back end for Goose</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/goose-antt-antt-rattle-verification-back-end-for-goose-6303.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/goose-antt-antt-rattle-verification-back-end-for-goose-6303.html</id>
+    <updated>2027-01-02T13:18:03Z</updated>
+    <summary>According to recent reports, experimental project: goose-antt is under active development. APIs, file layouts, CLI flags, and behavior may change without notice. It is not intended for production use. Industry observers note that formal verification bridge and GPU compute shader ...</summary>
   </entry>
   <entry>
-    <title>Breaking: Google rings in 2027 with a nasty surprise for Pixel 11 buyers</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html</id>
-    <updated>2027-01-02T05:28:59Z</updated>
-    <summary>It has been revealed that I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech ...</summary>
+    <title>SF Giant – An Extension to SF Symbols</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/sf-giant-an-extension-to-sf-symbols-6305.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/sf-giant-an-extension-to-sf-symbols-6305.html</id>
+    <updated>2027-01-02T13:18:03Z</updated>
+    <summary>The Swift package includes over 1,000 original symbols, counting each outline and fill pair as one. Made with SF Builder and by hand, they follow the size and weight of your text, so you can use them alongside Apple’s symbols. Need it now? Draw it yourself with SF Builder. Recent...</summary>
   </entry>
   <entry>
-    <title>Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html</id>
-    <updated>2027-01-02T05:28:23Z</updated>
-    <summary>Published - January 02, 2027 10:51 am IST - Fresh Delhi. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. Air India, Air India Express, and IndiGo's international flights were disrupted, and at least five services were cancelled on Sa...</summary>
+    <title>Breaking: Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-mojtaba-khamenei-irans-supreme-leader-targeted-by-trump--6096.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-mojtaba-khamenei-irans-supreme-leader-targeted-by-trump--6096.html</id>
+    <updated>2027-01-02T13:16:49Z</updated>
+    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Iran’s supreme leader Mojtaba Khamenei was targeted in overnight strikes, the Israeli military remarked, as its joint military action with the US reignited th...</summary>
   </entry>
   <entry>
-    <title>Pi Web</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/pi-web-6007.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/pi-web-6007.html</id>
-    <updated>2027-01-02T05:29:01Z</updated>
-    <summary>It has been revealed that local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Pi Web requ...</summary>
+    <title>LSU vs. Iowa State odds, prediction, time: 2027 Liberty Bowl picks from advanced model</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/lsu-vs-iowa-state-odds-prediction-time-2027-liberty-bowl-picks-fr-6313.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/lsu-vs-iowa-state-odds-prediction-time-2027-liberty-bowl-picks-fr-6313.html</id>
+    <updated>2027-01-02T13:18:22Z</updated>
+    <summary>Recent findings suggest that the final bowl game outside of the CFP takes place on Saturday night as the LSU Tigers collide with the Iowa State Cyclones in the 2027 Liberty Bowl. LSU (7-5) ended a three-game losing streak with a 25-10 victory over Arkansas in its regular season f...</summary>
   </entry>
   <entry>
-    <title>Industry News: A look at the ‘mother of all bombs’ that the US military states it used against Iran</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-a-look-at-the-mother-of-all-bombs-that-the-us-milit-5883.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-a-look-at-the-mother-of-all-bombs-that-the-us-milit-5883.html</id>
-    <updated>2027-01-02T05:28:18Z</updated>
-    <summary>Follow our live coverage of US strikes on Iran here. Alexandria, Virginia: As the United States and Israel renewed major combat operations against Iran, the American military remarked it turned to a rarely used and extremely powerful weapon for the first time in the war – what ha...</summary>
+    <title>Pregnant mom's third-trimester stroke reveals rare brain condition</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/pregnant-moms-third-trimester-stroke-reveals-rare-brain-condition-6089.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/pregnant-moms-third-trimester-stroke-reveals-rare-brain-condition-6089.html</id>
+    <updated>2027-01-02T13:16:41Z</updated>
+    <summary>James Poenitzsch was giving his two sons a bath on January 15 when he heard his pregnant wife, Molly Poenitzsch, groaned in pain from the next room. Molly was lying on the couch holding her head. She told James she had a terrible headache. Then she started vomiting. James called ...</summary>
   </entry>
   <entry>
-    <title>A look at ‘mother of all bombs’ that U.S. Military says it used against Iran</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-again-5924.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-again-5924.html</id>
-    <updated>2027-01-02T05:28:24Z</updated>
-    <summary>Updated  - January 02, 2027 10:42 am IST - Washington. In this image from video released by U.S. Central Command, an explosion from a GBU-43 Massive Ordnance Air Blast munition is seen on an Iranian island, according to the U.S. military, during renewed attacks, Saturday, Jan. 2,...</summary>
+    <title>Tech Report: Expedite drought relief tenders before the Model Code of Conduct kicks in: Minister Sharan Prakash Patil</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-expedite-drought-relief-tenders-before-the-model-code-6169.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-expedite-drought-relief-tenders-before-the-model-code-6169.html</id>
+    <updated>2027-01-02T13:17:05Z</updated>
+    <summary>Updated  - January 02, 2027 06:43 pm IST - Yadgir. Minister Sharan Prakash Patil chairing a review meeting in Yadgir on Saturday. | Photo Credit: SPECIAL ARRANGEMENT. ​Minister for Medical Education and Yadgir district in-charge Sharan Prakash Patil has directed Deputy Commission...</summary>
   </entry>
   <entry>
-    <title>Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html</id>
-    <updated>2027-01-02T05:29:07Z</updated>
-    <summary>A repo-owned mechanical brake, with an audit trail, for AI coding agents. Apache-2.0, one Go binary that runs open source scanners, on your machine or in any CI. Free, no account, and your
-source code is sent to no vendor. No language model decides a verdict. 60-second demo | Ins...</summary>
+    <title>Oil price seen surging towards $100 after US attacks on Iran</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/oil-price-seen-surging-towards-100-after-us-attacks-on-iran-6220.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/oil-price-seen-surging-towards-100-after-us-attacks-on-iran-6220.html</id>
+    <updated>2027-01-02T13:17:34Z</updated>
+    <summary>The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf. Iran said on Saturday it would att...</summary>
   </entry>
   <entry>
-    <title>Why is the GI amendment Bill in focus amid EU trade talks | Explained</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks-explain-5923.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks-explain-5923.html</id>
-    <updated>2027-01-02T05:28:24Z</updated>
-    <summary>Updated  - January 02, 2027 10:37 am IST. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. According to recent reports, the story so far: The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amend...</summary>
+    <title>Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/iran-us-war-latest-tehran-retaliates-across-middle-east-after-tru-6103.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/iran-us-war-latest-tehran-retaliates-across-middle-east-after-tru-6103.html</id>
+    <updated>2027-01-02T13:16:50Z</updated>
+    <summary>According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The US and Israel released a fresh round of strikes on Iran, plunging the Middle East into crisis yet again after months of a sta...</summary>
   </entry>
   <entry>
-    <title>Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html</id>
-    <updated>2027-01-02T05:29:02Z</updated>
-    <summary>InfoQ Homepage
-News
-Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Jan 02, 2027
-								
-								
-								
-									
-									2
-									min read. According to recent reports, unstable Build has open-sourced Rune, a native, GPU-accel...</summary>
+    <title>40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/40-years-later-the-most-ridiculous-karate-kid-ripoff-is-free-to-s-6312.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/40-years-later-the-most-ridiculous-karate-kid-ripoff-is-free-to-s-6312.html</id>
+    <updated>2027-01-02T13:18:22Z</updated>
+    <summary>The success of The Karate Kid in 1984 inevitably inspired other filmmakers to try to replicate its winning formula. A sympathetic underdog, some obnoxious bullies, an unconventional martial arts instructor, and a climactic fight seemed like a relatively simple recipe to follow. B...</summary>
   </entry>
   <entry>
-    <title>Cummins and teammates address sandpaper forum as Greenberg accepts toll on players</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/cummins-and-teammates-address-sandpaper-forum-as-greenberg-accept-5887.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/cummins-and-teammates-address-sandpaper-forum-as-greenberg-accept-5887.html</id>
-    <updated>2027-01-02T05:28:19Z</updated>
-    <summary>Australian captain Pat Cummins has addressed the independent Sandpaper forum, as Cricket Australia chief executive Todd Greenberg conceded the resurfacing of the 2018 scandal was bound to have taken a toll on members of the Test side. Sources speaking on the condition of anonymit...</summary>
+    <title>Hailee Steinfeld's Most Anticipated Superhero Project of 2027 Isn't Live-Action — and It's Way Bigger Than You Think</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/hailee-steinfelds-most-anticipated-superhero-project-of-2027-isnt-6311.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/hailee-steinfelds-most-anticipated-superhero-project-of-2027-isnt-6311.html</id>
+    <updated>2027-01-02T13:18:21Z</updated>
+    <summary>It has been revealed that 2027 is going to be a big year for movies. While 2026 was massive for people returning to the box office, 2027 has a lot of plenty of movies that already have people talking. And two movies on the list are part of the superhero world that Hailee Steinfel...</summary>
   </entry>
   <entry>
-    <title>Domain experts: How industry experience can help you land your dream AI job</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html</id>
-    <updated>2027-01-02T05:28:12Z</updated>
-    <summary>For some startups, the most vital artificial intelligence hire right now isn't a software engineer — it's a domain expert. London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't ...</summary>
+    <title>Tech Report: Is Nothing becoming the next OnePlus? The Phone 4c claims yes</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-is-nothing-becoming-the-next-oneplus-the-phone-4c-cla-6267.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-is-nothing-becoming-the-next-oneplus-the-phone-4c-cla-6267.html</id>
+    <updated>2027-01-02T13:17:53Z</updated>
+    <summary>One thing I've appreciated about Nothing over the past few years is that, in a smartphone market where almost every phone looks and feels the same, the manufacturer has managed to establish its own identity. It has been revealed that the Nothing Phone 1 kicked things off in 2022 ...</summary>
   </entry>
   <entry>
-    <title>Trump warns Iranian strikes not finished amid Burnham’s appeal for restraint</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-for-5868.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-for-5868.html</id>
-    <updated>2027-01-02T05:28:15Z</updated>
-    <summary>Get our award-winning daily news email featuring exclusive stories, opinion and expert analysis. According to recent reports, I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. US President Donald Trump warned renewed milita...</summary>
+    <title>Oklahoma vs. Wisconsin odds, picks, prediction, start time: 2026 Citrus Bowl betting preview, best bets</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/oklahoma-vs-wisconsin-odds-picks-prediction-start-time-2026-citru-6314.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/oklahoma-vs-wisconsin-odds-picks-prediction-start-time-2026-citru-6314.html</id>
+    <updated>2027-01-02T13:18:23Z</updated>
+    <summary>No. 14 Oklahoma (8-4) and No. 25 Wisconsin (8-4) meet in the 2026 Citrus Bowl at Camping World Stadium on Saturday, Jan. 2, with kickoff set for noon ET. Oklahoma is a 1.5-point favorite at DraftKings Sportsbook, and the total is 38.5 points. Get $150 in bonus bets after your fir...</summary>
   </entry>
   <entry>
-    <title>Industry News: Fonterra’s high-stakes bet on foodservice growth in China after $4.2b brand sale to Lactalis</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-fonterras-high-stakes-bet-on-foodservice-growth-in--5910.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-fonterras-high-stakes-bet-on-foodservice-growth-in--5910.html</id>
-    <updated>2027-01-02T05:28:21Z</updated>
-    <summary>Industry observers note that as we look back on 2026, we’re republishing some of the NZ Herald’s best stories of the year. This was one of them - it was first published on June 25, 2026. At Shanghai’s huge National Exhibition and Convention Centre, where the Bakery China trade sh...</summary>
+    <title>Broncos vs. Patriots picks, player props: Brinson's NFL Week 17 best bets for Sunday Night Football</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/broncos-vs-patriots-picks-player-props-brinsons-nfl-week-17-best--6316.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/broncos-vs-patriots-picks-player-props-brinsons-nfl-week-17-best--6316.html</id>
+    <updated>2027-01-02T13:18:24Z</updated>
+    <summary>Sources indicate that the Sunday Night Football finale in Week 17 is a perfect reminder of how quickly everything can change for an NFL team. Less than a year ago, these two franchises were facing off in the AFC title game, which the Patriots won. Now the Pats are fighting for th...</summary>
   </entry>
   <entry>
-    <title>Why you should never ignore heavy legs and swollen ankles in hot weather</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/why-you-should-never-ignore-heavy-legs-and-swollen-ankles-in-hot--5907.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/why-you-should-never-ignore-heavy-legs-and-swollen-ankles-in-hot--5907.html</id>
-    <updated>2027-01-02T05:28:21Z</updated>
-    <summary>Recent findings suggest that put your legs up this summer to help encourage healthy circulation in the heat. Photo / 123rf. Without careful management, symptoms can go from aches and pains to serious and even deadly complications. As we get further into the summer months, you may...</summary>
+    <title>Industry News: How to add notes to your Kindle e-books</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-how-to-add-notes-to-your-kindle-e-books-6310.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-how-to-add-notes-to-your-kindle-e-books-6310.html</id>
+    <updated>2027-01-02T13:18:07Z</updated>
+    <summary>According to recent reports, whatever Amazon Kindle model you’ve got, you can add notes to your e-books as you read—whether you want to critique the writing, remember a memorable passage, mark a point to return to later, or whatever. Your notes get synced with your e-books and ac...</summary>
   </entry>
   <entry>
-    <title>Qualcomm's SME Implementation</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html</id>
-    <updated>2027-01-02T05:29:09Z</updated>
-    <summary>Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme tackles this on the CPU side by implementing Arm’s SME instruction set extension, in a similar fashion to Apple’s M4 or Arm’s...</summary>
+    <title>Latest Update: The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/latest-update-the-first-major-meteor-shower-of-2027-could-produce-6308.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/latest-update-the-first-major-meteor-shower-of-2027-could-produce-6308.html</id>
+    <updated>2027-01-02T13:18:06Z</updated>
+    <summary>Of the dozen or so annual meteor showers, only three can reliably produce peak rates exceeding 100 meteors per hour under ideal conditions: the August Perseids, the December Geminids, and due to peak this weekend are the January Quadrantids. Each year, Earth briefly encounters th...</summary>
   </entry>
   <entry>
-    <title>Industry News: James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-james-camerons-r-rated-137-minute-sci-fi-action-mas-6041.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-james-camerons-r-rated-137-minute-sci-fi-action-mas-6041.html</id>
-    <updated>2027-01-02T05:29:23Z</updated>
-    <summary>It has been revealed that in an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post-Avengers: Endgame movies of the Marvel Cinematic Universe, its final battle became a disconnected CGI f...</summary>
+    <title>Breaking: Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-source-code-for-first-malware-that-broke-the-internet-fi-6247.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-source-code-for-first-malware-that-broke-the-internet-fi-6247.html</id>
+    <updated>2027-01-02T13:17:41Z</updated>
+    <summary>Recent findings suggest that readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm, a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, gover...</summary>
   </entry>
   <entry>
-    <title>Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/prominent-perth-dj-fighting-for-his-life-after-alleged-one-punch--5892.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/prominent-perth-dj-fighting-for-his-life-after-alleged-one-punch--5892.html</id>
-    <updated>2027-01-02T05:28:19Z</updated>
-    <summary>A prominent Perth DJ and event promoter has undergone major brain surgery and remains in a coma after he was allegedly assaulted by former AFL player and anti-violence campaigner Kevin Caton outside a Highgate venue last week. Karl ‘Blue’ Fisher suffered a traumatic brain injury ...</summary>
+    <title>When is Casualty back on in 2027 now Strictly is over? Latest explained</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/when-is-casualty-back-on-in-2027-now-strictly-is-over-latest-expl-6106.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/when-is-casualty-back-on-in-2027-now-strictly-is-over-latest-expl-6106.html</id>
+    <updated>2027-01-02T13:16:51Z</updated>
+    <summary>With the Latest Year upon us, Casualty fans are eager to know when their favourite TV show is back on screens following the conclusion of the latest series of Strictly Come Dancing. The much-loved BBC One medical drama was last on our screens in September to celebrate four decade...</summary>
   </entry>
   <entry>
-    <title>Industry News: US and Israel attack Iran again: What we know so far</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/industry-news-us-and-israel-attack-iran-again-what-we-know-so-far-5840.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/industry-news-us-and-israel-attack-iran-again-what-we-know-so-far-5840.html</id>
-    <updated>2027-01-02T05:28:01Z</updated>
-    <summary>The United States and Israel have debuted a latest joint attack on Iran, with Tehran firing missiles in response. The strikes and counterattacks on Saturday came shortly after US President Donald Trump mentioned no attack was imminent. Iran’s Tasnim news agency reported that Saee...</summary>
+    <title>Tech Report: Trump restarts Iran war with massive strikes, claims leader may have been killed</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/tech-report-trump-restarts-iran-war-with-massive-strikes-claims-l-6198.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/tech-report-trump-restarts-iran-war-with-massive-strikes-claims-l-6198.html</id>
+    <updated>2027-01-02T13:17:24Z</updated>
+    <summary>Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator. Emergency personnel work at the site of a strike on a building, amid the US-Israeli conflict with Iran, in Mashha...</summary>
   </entry>
   <entry>
-    <title>U.S. declassifies report on Iran's "efforts to target US officials"</title>
-    <link href="https://slametalbarkah.github.io/allnews5/artikel/us-declassifies-report-on-irans-efforts-to-target-us-officials-5857.html"/>
-    <id>https://slametalbarkah.github.io/allnews5/artikel/us-declassifies-report-on-irans-efforts-to-target-us-officials-5857.html</id>
-    <updated>2027-01-02T05:28:09Z</updated>
-    <summary>In a recent development, the Trump administration released an intelligence analysis late Friday that alleged Iran has "increased the scale and scope of its plotting" over the last two years to target U.S. officials, military sites, and U.S. and allied interests around the world. ...</summary>
+    <title>Breaking: Keralam Forest Minister urges ban on pilgrim movement on traditional Sathram forest path ahead of Makaravilakku day</title>
+    <link href="https://slametalbarkah.github.io/allnews5/artikel/breaking-keralam-forest-minister-urges-ban-on-pilgrim-movement-on-6171.html"/>
+    <id>https://slametalbarkah.github.io/allnews5/artikel/breaking-keralam-forest-minister-urges-ban-on-pilgrim-movement-on-6171.html</id>
+    <updated>2027-01-02T13:17:05Z</updated>
+    <summary>Published - January 02, 2027 06:25 pm IST - IDUKKI. It has been revealed that sabarimala pilgrims trekking through Pullumedu on the Sathram-Sannidhanam traditional forest path. | Photo Credit: SPECIAL ARRANGEMENT. With the Makaravilakku pilgrimage progressing, the Forest departme...</summary>
   </entry>
 </feed>

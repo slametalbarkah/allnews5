@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews5/feed.json",
   "items": [
     {
-      "id": "5894",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-israeli-forces-launch-military-strikes-against-iran-5894.html",
-      "title": "US-Israeli forces launch military strikes against Iran",
-      "content_text": "US President Donald Trump has revealed heavy airstrikes against Iran where explosions ripped through the capital Tehran and other cities, AFP journalists and local state media mentioned. Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era”. Trump warned that if Iran follows through on frequent suggestions that it could retaliate by hitting regional energy facilities",
-      "image": "https://www.nzherald.co.nz/resizer/v2/IVBV5LHPUVBU5FWEDAFZLATWJY.jpg?auth=12e8f9acf25273e9a5ba9d1de44c69e00a263962be8248b5fec1116844a4c681&width=1200&height=675&quality=70&smart=true",
-      "date_published": "2027-01-02T12:25:28+07:00",
+      "id": "6322",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/pakistan-qatar-make-fresh-contacts-to-revive-us-iran-direct-talks-6322.html",
+      "title": "Pakistan, Qatar make fresh contacts to revive US-Iran direct talks after renewed strikes: Sources",
+      "content_text": "Pakistan and Qatar have made fresh diplomatic contacts to revive stalled direct talks between Washington and Tehran following renewed US and Israeli strikes on Iran, Pakistani government sources told Anadolu on Saturday. The two key mediators made contacts on Saturday to \"bring two sides to the path of diplomacy and dialogue\" amid escalating regional hostilities, the sources noted. The diplomatic efforts coincided with a phone call between Iranian Foreign Minister Abbas Araghchi and his Pakistan",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_a631190a8f687fbf54d2a601d098eb67.jpg",
+      "date_published": "2027-01-02T20:24:44+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6003",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/normalizing-69-humanoid-robot-hardware-specs-cc-by-40-unit-traps--6003.html",
-      "title": "Normalizing 69 Humanoid Robot Hardware Specs (CC BY 4.0): Unit Traps in Actuator, Reducer, and BOM Tables",
-      "content_text": "When building a humanoid robot BOM or comparing actuators across suppliers, raw datasheets rarely agree on units, test conditions, or what is actually included in a quoted price. Industry observers note that while compiling RoboPartsDB, an open hardware reference covering 69 SKUs across 27 primary suppliers, we ran into four recurring schema traps that break naive comparison spreadsheets. We published the normalized tabular dataset under CC BY 4.0 at https://github.com/poirot1226/robopartsdb-ope",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ybt3i0gokk0e14m1i7z.png",
-      "date_published": "2027-01-02T12:25:20+07:00",
+      "id": "6099",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-6099.html",
+      "title": "Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+      "content_text": "In a recent development, the Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, having taken just 13 points from 18 matches. Their form saw Gary O’Neil sacked before Christmas, and his replacement was finally confirmed this morning, with the football world collectively stunned to see Rafael Benitez c",
+      "image": "https://static.standard.co.uk/2027/01/02/12/2312574364..?trim=0,0,550,0&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T20:16:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6291",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-yes-you-can-easily-buy-followers-6291.html",
+      "title": "Breaking: Yes, you can easily buy followers",
+      "content_text": "Sources indicate that buy followers, likes, views and members for Instagram, YouTube, Facebook, Telegram and TikTok at wholesale prices. Most orders start in minutes. Real prices per 1,000, updated from our services list and shown in US dollars with the rupee price below. According to recent reports, dollar prices use the live USD–INR exchange rate. See all services →. From sign-up to real growth in four simple steps. Sources indicate that SMMSKY is an SMM panel in India built for creators, smal",
+      "image": "https://cdn.2panel.link/cdn-293838812/p3icthuq4ragw7bggf8s.jpg",
+      "date_published": "2027-01-02T20:14:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6279",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-when-llm-cost-trackers-count-audio-tokens-but-miss-th-6279.html",
+      "title": "Tech Report: When LLM Cost Trackers Count Audio Tokens but Miss Their Price",
+      "content_text": "In a local replay of a gemini-3.1-flash-lite request with 10,000 input tokens (5,000 text, 5,000 audio) and 1,000 text output tokens (B2), OpenLIT eb6bd93a with OpenTelemetry GenAI 1.4b0 recorded all 5,000 audio tokens on both the span and the OTel modality counters—and still priced all 10,000 inputs at the text rate. In a recent development, it logged $0.0040 instead of the $0.00525 reference (−23.81%). Nothing errored, every token count balanced, and an identical request with 5,000 image token",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F041jke2ai0fgds66z5em.png",
+      "date_published": "2027-01-02T20:13:36+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6004",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/options-get-pricier-before-results-i-tested-whether-the-sector-ma-6004.html",
-      "title": "Options get pricier before results. I tested whether the sector matters.",
-      "content_text": "Sources indicate that options usually get pricier before a company reports. Traders call it the IV run-up. Then comes the sector story: IT does it more, metals barely move. According to recent reports, A reader bet on Substack that half of those stories would not survive a test. So I ran it. The implied volatility of the at-the-money option (Black-76, from NSE end-of-day prices), at the last close before the results and 10 trading days earlier, same expiry both times. 2,975 results announcements",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzksziorw5xjbeko6v9mt.png",
-      "date_published": "2027-01-02T12:25:17+07:00",
+      "id": "6281",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-why-latest-memories-leak-into-old-questions-6281.html",
+      "title": "Industry News: Why Latest Memories Leak Into Old Questions",
+      "content_text": "A memory search asked a very small question: \"deploy?\" Seven letters alone were not going to find the note from three weeks ago explaining why deploys are manual. So the search padded the question with words from whatever had been written in the last hour. The last hour is usually what you are working on, so it works. The trouble showed up once the guard went in and the benchmark was run again. On a test set where recent notes have nothing to do with the question, the same padding had been filli",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcuotm4tz6mj28hiy3whi.png",
+      "date_published": "2027-01-02T20:13:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6006",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/reverse-engineering-cordless-tool-pack-swelling-and-premature-cut-6006.html",
-      "title": "Reverse-Engineering Cordless Tool Pack Swelling and Premature Cutoffs Into an Automated Pre-Freeze BOM and 1 kHz ACIR Validator",
-      "content_text": "When a cross-border cordless power-tool brand absorbs a spike in month-nine warranty returns—swollen shrink sleeves, mid-cut thermal shutdowns, and chargers rejecting half-full packs—the root cause almost always traces back to a silent tolerance failure before production freeze. In field tear-downs, the BMS rarely failed first. Instead, two procurement shortcuts collided inside a high-current 5S2P pack: an energy-class cell was substituted into a high-rate slot, or unbinned trays from mixed prod",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2gi8p0ytznfeursjeta0.png",
-      "date_published": "2027-01-02T12:25:09+07:00",
+      "id": "6284",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/the-dark-web-this-week-in-france-8-victims-claimed-by-7-groups-go-6284.html",
+      "title": "The dark web this week in France: 8 victims claimed by 7 groups, government services in turmoil",
+      "content_text": "This article was first published in French: Le dark web cette semaine en France : 8 victimes revendiquées par 7 groupes, l'État dans la tourmente. From 25 December 2026 to 1 January 2027, 8 French victims were claimed on the dark web, by 7 different groups, including a brand-new one. In the press, the week was dominated by government services: 70 incidents targeting French organisations, 62 of them with no claim at all to date. Here is what our monitoring picked up during the holiday week. It ha",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Flelabtechnique.fr%2Fwp-content%2Fuploads%2F2027%2F01%2Fdark-web-semaine-2027-01-01-une-en.webp",
+      "date_published": "2027-01-02T20:12:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6010",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-how-hashmap-works-internally-in-java-the-answer-int-6010.html",
-      "title": "Latest Update: How HashMap Works Internally in Java: The Answer Interviewers Actually Want",
-      "content_text": "How HashMap stores keys: hashCode() picks the bucket, and equals() tells apart \"Aa\" and \"BB\", which share hashCode 2112. Recent findings suggest that \"How does HashMap work internally?\" is one of the most common Java interview questions. It comes up for freshers and for developers with ten years of experience. Many candidates say \"it uses hashing\" and stop there, and that answer rarely gets the job. In this article you'll get the full answer in plain words, see it work in real code, and learn th",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1haklnz3j0d9v3xf9z1d.png",
-      "date_published": "2027-01-02T12:24:57+07:00",
+      "id": "6286",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-why-html5-canvas-exports-fail-300-dpi-checks-and-how--6286.html",
+      "title": "Tech Report: Why HTML5 Canvas Exports Fail 300 DPI Checks (and How to Fix JPEG JFIF & PNG pHYs in Pure JS)",
+      "content_text": "If you resize an image on an HTML5  to exact 300 DPI pixel dimensions (for example, 413 x 531 px for a 35 x 45 mm passport photo) and export it with canvas.toBlob(), upload validators often still reject it as 72 DPI or 96 DPI. The pixel dimensions are right. The metadata header is missing. canvas.toBlob() and toDataURL() do not let you specify print density. To fix it without uploading files to a server or recompressing pixels, you patch the binary header directly in JavaScript. Right after the ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyozq5wzqkks48kir46tg.png",
+      "date_published": "2027-01-02T20:12:22+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6014",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/backups-for-a-small-minecraft-server-the-3-2-1-rule-without-the-e-6014.html",
-      "title": "Backups for a Small Minecraft Server: The 3-2-1 Rule Without the Enterprise Budget",
-      "content_text": "According to recent reports, nobody thinks about backups while the server is running fine. You think about them the first time a datapack corrupts a world, a plugin upgrade eats your player data, or a griefer with a hacked client turns spawn into a crater — and the only copy of your world is the broken one. I run small Paper servers and publish plugins as Its2Pawan, and the backup setup I recommend to every small server owner fits on an index card. It is the old 3-2-1 rule, shrunk to hobby size:",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj30txo8jnrb4dva7loje.png",
-      "date_published": "2027-01-02T12:24:38+07:00",
+      "id": "6290",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/nv-uefi-unlocker-hits-1-on-github-after-unlocking-pascal-gpus-wit-6290.html",
+      "title": "nv-uefi-unlocker Hits #1 on GitHub After Unlocking Pascal GPUs Without Flashing VBIOS",
+      "content_text": "Originally published on pipeawk.com. Sources indicate that A binned consumer GPU and a higher-tier SKU are often separated by a few register locks. physicsdolphin/nv-uefi-unlocker climbed to #1 on GitHub Trending on January 2, 2027 with more than 1,500 new stars in a single day. The Rust-based project started as a way to lift NVIDIA's factory half-rate Tensor Core cap on GeForce RTX 20, 30, and 40 cards during UEFI boot. Over the last few days, it went straight after hardware binning. On Decembe",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxglkrdz060zy0fheckdq.png",
+      "date_published": "2027-01-02T20:12:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6013",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-i-built-a-20-page-printable-coloring-activity-book-for-2027-6013.html",
-      "title": "How I built a 20-page printable coloring & activity book for 2027",
-      "content_text": "I make printable workbooks under the name OYU Lab, and this week I finished a 20-page coloring & activity book for 2027 starring two original Korean country cats: Chippang & Goppang and their fifteen-member country-cat family. It's a single A4 PDF — 10 coloring pages, 6 activity pages, a 2027 wish worksheet and an answer key — built on a zero-budget, local-only toolchain. Below is what's inside, how the pages were made and checked, and a free 3-page sampler you can print today. 10 coloring pages",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6qqorbuubdo62983y6dt.png",
-      "date_published": "2027-01-02T12:24:38+07:00",
+      "id": "6292",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-i-got-tired-of-aggregating-job-boards-by-hand-so-i--6292.html",
+      "title": "Industry News: I got tired of aggregating job boards by hand, so I built a hiring-signal report",
+      "content_text": "Disclosure: I built and publish the Apify Actor mentioned below. Sources indicate that last month I was building a target-account list and kept doing the same boring step: open a tech giant's job board, count the roles, guess which departments were growing, write it in a spreadsheet, repeat. The raw job rows weren't the useful part. The aggregation was. So I built a small Actor that does just that aggregation for public Greenhouse, Lever, and Ashby boards. Those three all expose public, unauthen",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbghvugjprogn7xi1ggs9.png",
+      "date_published": "2027-01-02T20:12:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6015",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-6015.html",
-      "title": "Auditing Docs, QA & Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)",
-      "content_text": "Technical writers maintaining Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, or Confluence docs, QA engineers filing Jira and Linear bug reports, and support or compliance teams sharing customer screenshots on macOS run into the same two leak problems every week:. To fix the first half automatically in CI and pre-commit, we just published docs-screenshot-guard@1.0.1 (MIT, zero dependencies, Node 18+). Run it on any docs, help-center, or QA asset directory without installing dependencies:. Runn",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzu00nhiw485pnskd361z.png",
-      "date_published": "2027-01-02T12:24:26+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6017",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-delete-email-suppression-with-checked-outcomes-3-heal-6017.html",
-      "title": "Tech Report: Delete Email Suppression With Checked Outcomes (3 Healthtech Notification States)",
-      "content_text": "Keep suppression removal separate from delivery state when routing a healthtech contact form to the right support queue. The deciding constraint is delivery reliability: removing a block does not establish that a support acknowledgment reached its recipient. In a recent development, short answer: validate the address, authorize the change in your backend, and inspect the deletion result's email, deleted, and found fields. Preserve the support request even if notification eligibility remains unre",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Falefbilkft2qpvm9ntlu.png",
-      "date_published": "2027-01-02T12:24:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6019",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/how-to-choose-the-right-ai-tools-for-your-developer-workflow-in-2-6019.html",
-      "title": "How to Choose the Right AI Tools for Your Developer Workflow in 2027",
-      "content_text": "Industry observers note that AI tools have become a regular part of software development. Whether you are building a website, fixing bugs, writing documentation, or testing an application, there is probably an AI tool that can help. But finding the right one is not always easy. In a recent development, some tools are great at generating code but struggle with debugging. Others work well for small projects but become less useful when dealing with larger codebases. There are also tools that look i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55jvgx41voplfuw5cigc.png",
-      "date_published": "2027-01-02T12:23:56+07:00",
+      "id": "6294",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-ai-made-building-cheap-it-didnt-make-distribution-che-6294.html",
+      "title": "Tech Report: AI Made Building Cheap. It Didn't Make Distribution Cheap.",
+      "content_text": "Of 20 products that died in public, 16 died from two causes — and neither one was the code. According to recent reports, slashAI read 20 real post-mortems — from r/SideProject, r/SaaS, Indie Hackers and DEV — and sorted each one by its main cause of death. Eight died because nobody validated the need. Eight died because nobody knew the product existed. The code worked. The product didn't. According to recent reports, that split is the whole post in one table. Everything else — the tech stack, th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblob.blob16exe.workers.dev%2Fassets%2Fimg%2Fog%2Fai-made-building-cheap-not-distribution.png",
+      "date_published": "2027-01-02T20:10:59+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6020",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/automating-bearing-housing-bom-validation-before-mixed-container--6020.html",
-      "title": "Automating Bearing Housing BOM Validation Before Mixed-Container Shipment Freeze",
-      "content_text": "Recent findings suggest that when a cement plant or aggregate quarry consolidates twenty-eight SKUs into a single 20-foot container—mixing SNL500 split plummer blocks, heavy SD3100 housings, UCP and UCF mounted units, spare H300 adapter sleeves, and three different casting alloys—manual spreadsheet review almost always misses a subtle mismatch. One wrong shaft tolerance assumption or one omitted locating ring pair turns a smooth shutdown into a three-week wait for air freight. It has been reveal",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe3ldaotpinz2sv2z3pi6.png",
-      "date_published": "2027-01-02T12:23:50+07:00",
+      "id": "6119",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/fresh-snow-and-ice-warnings-issued-across-uk-by-met-office-6119.html",
+      "title": "Fresh snow and ice warnings issued across UK by Met Office",
+      "content_text": "Fresh weather warnings have been issued across the UK by the Met Office as snow and ice could cause travel disruption. Yellow warnings for snow and ice will come into force across different parts of the UK over the weekend after Storm Eric brought snow on New Year’s Day. A yellow snow and ice warning covering much of Scotland stretching down to the Midlands will come into force at 6pm on Saturday until midday on Sunday while a yellow ice warning for Northern Ireland will be in place from 8pm on ",
+      "image": "https://static.standard.co.uk/2027/01/02/12/9796c863835050cb658aec910f689a68Y29udGVudHNlYXJjaGFwaSwxNzk4OTc4MTEy-2.86985321.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+      "date_published": "2027-01-02T20:10:50+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6022",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/enriching-domain-lists-in-n8n-without-headless-browsers-python-ap-6022.html",
-      "title": "Enriching Domain Lists in n8n Without Headless Browsers (Python + Apify + MX Filtering)",
-      "content_text": "When you export tech giant websites from Google Maps, a directory, or an older CRM list, the messy part starts after you have the URLs:. I built a lightweight HTTP-first Apify Actor in Python (siteintel/siteintel-b2b-enricher) and put together a minimal 4-node n8n workflow (n8n-templates/google-maps-to-siteintel.json) that filters out unbillable or dead-MX domains before they reach downstream nodes. The template wires four standard nodes:. From the true output, you can append rows to Google Shee",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp9uym73t9xicu2t12at6.png",
-      "date_published": "2027-01-02T12:22:35+07:00",
+      "id": "6303",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/goose-antt-antt-rattle-verification-back-end-for-goose-6303.html",
+      "title": "goose-antt: AnTT (Rattle) verification back end for Goose",
+      "content_text": "According to recent reports, experimental project: goose-antt is under active development. APIs, file layouts, CLI flags, and behavior may change without notice. It is not intended for production use. Industry observers note that formal verification bridge and GPU compute shader compiler for Goose and AnTT. It proves pure-Goose contracts with zero axioms in antt-core, checks GPU safety properties statically, and compiles Goose compute kernels into Vulkan 1.4 SPIR-V or native Apple Silicon Metal ",
+      "image": "https://opengraph.githubassets.com/0d4983ecb24edbb5fe0871b1fea99df4e65ce94bc8ac83f03965a3f94929c1f9/da-z/goose-antt",
+      "date_published": "2027-01-02T20:08:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5995",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-google-rings-in-2027-with-a-nasty-surprise-for-pixel-11--5995.html",
-      "title": "Breaking: Google rings in 2027 with a nasty surprise for Pixel 11 buyers",
-      "content_text": "It has been revealed that I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech events like MWC and IFA. Carrying both a Samsung or Pixel flagship and an iPhone as daily drivers gives me deep insight into how Android works and how it compares to iOS. I also closely follow Google’s AI efforts, explor",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/google-pixel-11-pro-back-rock.JPG?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T12:21:59+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5918",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/air-india-ai-express-indigo-international-flights-face-disruption-5918.html",
-      "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
-      "content_text": "Published - January 02, 2027 10:51 am IST - Fresh Delhi. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. Air India, Air India Express, and IndiGo's international flights were disrupted, and at least five services were cancelled on Saturday (January 2, 2027) following airspace curbs in the wake of fresh attacks by the U.S. and Israel on Iran as well as retaliatory strikes. Also read: U.S.-Israel strikes on Iran LIVE updates. At least three flights of",
-      "image": "https://th-i.thgim.com/public/news/national/252qvv/article71882681.ece/alternates/LANDSCAPE_1200/iStock-157588454.jpg",
-      "date_published": "2027-01-02T12:21:50+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "6007",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/pi-web-6007.html",
-      "title": "Pi Web",
-      "content_text": "It has been revealed that local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Pi Web requires Node.js 22.19.0 or newer. Check your version with node --version, then run:. If no browser opens, go to http://127.0.0.1:30141. To install the pi-web command globally:. To patch, run pi-web stop, then pi-web update.",
-      "image": "https://opengraph.githubassets.com/7b187ca1054f1ae9484be545f736d8c7ef021e7a868853b60f09c7589bed5de1/agegr/pi-web",
-      "date_published": "2027-01-02T12:20:43+07:00",
+      "id": "6305",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/sf-giant-an-extension-to-sf-symbols-6305.html",
+      "title": "SF Giant – An Extension to SF Symbols",
+      "content_text": "The Swift package includes over 1,000 original symbols, counting each outline and fill pair as one. Made with SF Builder and by hand, they follow the size and weight of your text, so you can use them alongside Apple’s symbols. Need it now? Draw it yourself with SF Builder. Recent findings suggest that apple’s hare and SF Giant’s bee use the same type-safe syntax. Add a slash or a badge, put one symbol inside another, or layer them with .on. If a symbol name doesn’t exist, Swift catches it when y",
+      "image": "https://sfgiant.app/social.png?v=91f6ffd1",
+      "date_published": "2027-01-02T20:06:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5883",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-a-look-at-the-mother-of-all-bombs-that-the-us-milit-5883.html",
-      "title": "Industry News: A look at the ‘mother of all bombs’ that the US military states it used against Iran",
-      "content_text": "Follow our live coverage of US strikes on Iran here. Alexandria, Virginia: As the United States and Israel renewed major combat operations against Iran, the American military remarked it turned to a rarely used and extremely powerful weapon for the first time in the war – what has been dubbed the “mother of all bombs”. US Central Command noted on social media Friday that the military dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island in the Strait of Hormuz that Iran’s par",
-      "image": "https://static.ffx.io/images/$zoom_1.8514%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_87/t_crop_custom/q_86%2Cf_auto/f4cbcaf0f825273740574fe8e895833d069fd73e",
-      "date_published": "2027-01-02T12:19:08+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5924",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-again-5924.html",
-      "title": "A look at ‘mother of all bombs’ that U.S. Military says it used against Iran",
-      "content_text": "Updated  - January 02, 2027 10:42 am IST - Washington. In this image from video released by U.S. Central Command, an explosion from a GBU-43 Massive Ordnance Air Blast munition is seen on an Iranian island, according to the U.S. military, during renewed attacks, Saturday, Jan. 2, 2027. | Photo Credit: AP. As the United States and Israel renewed major combat operations against Iran, the American Military said it turned to a rarely used and extremely powerful weapon for the first time in the war —",
-      "image": "https://th-i.thgim.com/public/incoming/644mna/article71882662.ece/alternates/LANDSCAPE_1200/AP01_02_2027_000038B.jpg",
-      "date_published": "2027-01-02T12:09:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6031",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/show-hn-wardori-fail-closed-appsec-brake-for-ai-agents-go-apache--6031.html",
-      "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
-      "content_text": "A repo-owned mechanical brake, with an audit trail, for AI coding agents. Apache-2.0, one Go binary that runs open source scanners, on your machine or in any CI. Free, no account, and your\nsource code is sent to no vendor. No language model decides a verdict. 60-second demo | Install | Compare | Honest limits | Documentation | AI coding agents | Self-hosting. Industry observers note that first, what it is not: a proof that your code is safe. It misses things, and it finds them only with rules an",
-      "image": "https://opengraph.githubassets.com/1b726e28cd3581bd5a005b1355bae77786239f6d5e786fa7230b165ed2a70e18/Nguyenybin2015/wardori",
-      "date_published": "2027-01-02T12:08:50+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5923",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks-explain-5923.html",
-      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
-      "content_text": "Updated  - January 02, 2027 10:37 am IST. According to recent reports, representational image. | Photo Credit: Getty Images/iStockphoto. According to recent reports, the story so far: The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, on December 29. It suggests changes to the Geographical Indications of Goods (Registration and Protection) Act, 1999, dealing with who can exercise rights over a GI, overseas recognition, tightening anti",
-      "image": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
-      "date_published": "2027-01-02T12:06:54+07:00",
+      "id": "6096",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-mojtaba-khamenei-irans-supreme-leader-targeted-by-trump--6096.html",
+      "title": "Breaking: Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Iran’s supreme leader Mojtaba Khamenei was targeted in overnight strikes, the Israeli military remarked, as its joint military action with the US reignited the conflict. US president Donald Trump, in a telephone interview with The Upcoming York Times, confirmed that Friday strikes targeted a meeting between Khamenei and the head of the Islamic Revolutionary Guard Corps. The p",
+      "image": "https://static.independent.co.uk/2026/03/09/19/09/Mojtaba-Khamenei-xtx3ulkr.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T20:04:18+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "6009",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contributo-6009.html",
-      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
-      "content_text": "InfoQ Homepage\nNews\nRune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Jan 02, 2027\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read. According to recent reports, unstable Build has open-sourced Rune, a native, GPU-accelerated integrated development environment written in Go, under the GPLv3. According to the announcement by founder ernestrc, the release pairs a character-grid architecture with an optional revenue-sharing program for co",
-      "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg",
-      "date_published": "2027-01-02T12:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "5887",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/cummins-and-teammates-address-sandpaper-forum-as-greenberg-accept-5887.html",
-      "title": "Cummins and teammates address sandpaper forum as Greenberg accepts toll on players",
-      "content_text": "Australian captain Pat Cummins has addressed the independent Sandpaper forum, as Cricket Australia chief executive Todd Greenberg conceded the resurfacing of the 2018 scandal was bound to have taken a toll on members of the Test side. Sources speaking on the condition of anonymity due to the confidential nature of the forum’s interview process have told this masthead that Cummins, along with several other Australian players, recently fronted Fiona McLeod SC around the Boxing Day Test in Melbourn",
-      "image": "https://static.ffx.io/images/$zoom_0.26475%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_49/t_crop_custom/q_86%2Cf_auto/6ee5c55d4659dc9677d87d2d862f57ffe3a7e898",
-      "date_published": "2027-01-02T12:03:34+07:00",
+      "id": "6313",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/lsu-vs-iowa-state-odds-prediction-time-2027-liberty-bowl-picks-fr-6313.html",
+      "title": "LSU vs. Iowa State odds, prediction, time: 2027 Liberty Bowl picks from advanced model",
+      "content_text": "Recent findings suggest that the final bowl game outside of the CFP takes place on Saturday night as the LSU Tigers collide with the Iowa State Cyclones in the 2027 Liberty Bowl. LSU (7-5) ended a three-game losing streak with a 25-10 victory over Arkansas in its regular season finale to finish 10th in the SEC. Iowa State (6-6) has alternated wins and losses over its last six and needed a victory over Kansas State to become bowl eligible its last time out. ISU is 1-2 all-time in the Liberty Bowl",
+      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/02/73eb9334-d40c-48a6-8664-93fbbbb5466d/thumbnail/1200x675/10b52d39c694d223b326c0ceee81633b/lane-kiffin-lsu-tigers-imagn-images.jpg",
+      "date_published": "2027-01-02T20:03:44+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5864",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-5864.html",
-      "title": "Domain experts: How industry experience can help you land your dream AI job",
-      "content_text": "For some startups, the most vital artificial intelligence hire right now isn't a software engineer — it's a domain expert. London-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Hannah Porter-Jones. She doesn't have a technical degree, either. \"Our software can only blueprint a brilliant event if someone who has spent years doing it teaches it what good looks like,\" Porter-Jones told CNBC. Companies are discovering that enginee",
-      "image": "https://image.cnbcfm.com/api/v1/image/108579832-1798795561042-gettyimages-1398879410-doner5_21872retocada.jpeg?v=1798795592&w=1920&h=1080",
-      "date_published": "2027-01-02T12:01:01+07:00",
+      "id": "6089",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/pregnant-moms-third-trimester-stroke-reveals-rare-brain-condition-6089.html",
+      "title": "Pregnant mom's third-trimester stroke reveals rare brain condition",
+      "content_text": "James Poenitzsch was giving his two sons a bath on January 15 when he heard his pregnant wife, Molly Poenitzsch, groaned in pain from the next room. Molly was lying on the couch holding her head. She told James she had a terrible headache. Then she started vomiting. James called the midwife who was supposed to deliver their third child in a few weeks. Their first thought was that Molly had caught a virus. Then Molly began to speak erratically. She couldn't form full sentences or answer simple qu",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/18/679a2bf7-dae9-4062-aa19-8c2cb3b190f9/thumbnail/1200x630/edb4c7ab3d26da4bbddd484749c71b60/20260130-213931.jpg",
+      "date_published": "2027-01-02T20:02:25+07:00",
       "language": "en",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "5868",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-for-5868.html",
-      "title": "Trump warns Iranian strikes not finished amid Burnham’s appeal for restraint",
-      "content_text": "Get our award-winning daily news email featuring exclusive stories, opinion and expert analysis. According to recent reports, I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. US President Donald Trump warned renewed military action against Iran was “not finished by a long shot” despite calls from Prime Minister Andy Burnham for “restraint on all sides”. The PM had pressed for “all alternatives to military action” against the Middle Easter",
-      "image": "https://static.standard.co.uk/2027/01/02/03/3fa89b29f759d49f74da8eff286fff3bY29udGVudHNlYXJjaGFwaSwxNzk4OTQ3NDI0-2.86809668.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-      "date_published": "2027-01-02T12:00:17+07:00",
+      "id": "6169",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-expedite-drought-relief-tenders-before-the-model-code-6169.html",
+      "title": "Tech Report: Expedite drought relief tenders before the Model Code of Conduct kicks in: Minister Sharan Prakash Patil",
+      "content_text": "Updated  - January 02, 2027 06:43 pm IST - Yadgir. Minister Sharan Prakash Patil chairing a review meeting in Yadgir on Saturday. | Photo Credit: SPECIAL ARRANGEMENT. ​Minister for Medical Education and Yadgir district in-charge Sharan Prakash Patil has directed Deputy Commissioner Rahul Pandve and the Chief Executive Officer Jubin Mohapatra of the Yadgir Zilla Panchayat to personally supervise drinking water projects and conduct spot inspections to ensure their effective implementation, and to ",
+      "image": "https://th-i.thgim.com/public/incoming/q82msx/article71883596.ece/alternates/LANDSCAPE_1200/YDRKN_2_1_2027_17_52_18_4_IMG_20270102_WA0036.JPG",
+      "date_published": "2027-01-02T20:01:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6220",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/oil-price-seen-surging-towards-100-after-us-attacks-on-iran-6220.html",
+      "title": "Oil price seen surging towards $100 after US attacks on Iran",
+      "content_text": "The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf. Iran said on Saturday it would attack any ship in the Gulf, threatening a months-old arrangement under which the majority of tankers sailed out of the Gulf under US protection. Qatar suspended oil and gas loadings on Saturday and Oman, which has become a",
+      "image": "https://i.dawn.com/large/2027/01/021756354ba3327.webp",
+      "date_published": "2027-01-02T20:00:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6103",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/iran-us-war-latest-tehran-retaliates-across-middle-east-after-tru-6103.html",
+      "title": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
+      "content_text": "According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The US and Israel released a fresh round of strikes on Iran, plunging the Middle East into crisis yet again after months of a stalemate in the war. Explosions were heard in multiple Iranian cities, including the capital Tehran, before Donald Trump confirmed a “missile, aerial and drone attack” in a Truth Social post. The US president claimed, with",
+      "image": "https://static.independent.co.uk/2027/01/02/05/2027-01-02T040626Z_479705474_RC23KPAZVAEF_RTRMADP_3_IRAN-CRISIS-USA.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T20:00:24+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "5910",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-fonterras-high-stakes-bet-on-foodservice-growth-in--5910.html",
-      "title": "Industry News: Fonterra’s high-stakes bet on foodservice growth in China after $4.2b brand sale to Lactalis",
-      "content_text": "Industry observers note that as we look back on 2026, we’re republishing some of the NZ Herald’s best stories of the year. This was one of them - it was first published on June 25, 2026. At Shanghai’s huge National Exhibition and Convention Centre, where the Bakery China trade show sprawls across multiple halls,\nFonterra has come to make a point. The Kiwi dairy co-operative is out to prove that a leaner, more focused business model without its high-profile global consumer brands can deliver bett",
-      "image": "https://www.nzherald.co.nz/resizer/v2/ON3QTF4BPVH6LBA5TBZS2A77NE.jpg?auth=5f021f2307e070a45f7996ff57b00eecad91bfbefa90ef54abde43d31d5beda9&width=1200&height=675&quality=70&focal=729%2C618&smart=false",
-      "date_published": "2027-01-02T12:00:00+07:00",
+      "id": "6312",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/40-years-later-the-most-ridiculous-karate-kid-ripoff-is-free-to-s-6312.html",
+      "title": "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
+      "content_text": "The success of The Karate Kid in 1984 inevitably inspired other filmmakers to try to replicate its winning formula. A sympathetic underdog, some obnoxious bullies, an unconventional martial arts instructor, and a climactic fight seemed like a relatively simple recipe to follow. But one movie released two years later took that formula in some truly bizarre directions, including replacing Mr. Miyagi with the ghost of Bruce Lee. It has been revealed that now streaming for free on Tubi, 1986's No Re",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/no-retreat-no-surrender.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6311",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/hailee-steinfelds-most-anticipated-superhero-project-of-2027-isnt-6311.html",
+      "title": "Hailee Steinfeld's Most Anticipated Superhero Project of 2027 Isn't Live-Action — and It's Way Bigger Than You Think",
+      "content_text": "It has been revealed that 2027 is going to be a big year for movies. While 2026 was massive for people returning to the box office, 2027 has a lot of plenty of movies that already have people talking. And two movies on the list are part of the superhero world that Hailee Steinfeld is a part of. Playing both Kate Bishop in the Marvel Cinematic Universe and Gwen Stacy in the Across the Spider-Verse franchise, Steinfeld is beloved among fans of the Marvel world. And that shows in people's excitemen",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23073043/moira_poster.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6267",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-is-nothing-becoming-the-next-oneplus-the-phone-4c-cla-6267.html",
+      "title": "Tech Report: Is Nothing becoming the next OnePlus? The Phone 4c claims yes",
+      "content_text": "One thing I've appreciated about Nothing over the past few years is that, in a smartphone market where almost every phone looks and feels the same, the manufacturer has managed to establish its own identity. It has been revealed that the Nothing Phone 1 kicked things off in 2022 with its semi-transparent design and Glyph interface. Since then, the company has carved out an identity on the software front as well, with     Nothing OS offering a largely stock Android experience while maintaining a ",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/nothing-becoming-oneplus-ap-17ad3d4c7f1ecd2456a767d5343082c1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T20:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "6314",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/oklahoma-vs-wisconsin-odds-picks-prediction-start-time-2026-citru-6314.html",
+      "title": "Oklahoma vs. Wisconsin odds, picks, prediction, start time: 2026 Citrus Bowl betting preview, best bets",
+      "content_text": "No. 14 Oklahoma (8-4) and No. 25 Wisconsin (8-4) meet in the 2026 Citrus Bowl at Camping World Stadium on Saturday, Jan. 2, with kickoff set for noon ET. Oklahoma is a 1.5-point favorite at DraftKings Sportsbook, and the total is 38.5 points. Get $150 in bonus bets after your first $5 wager by signing up for DraftKings Sportsbook here:. Recent findings suggest that we'll look at the latest Wisconsin vs. Oklahoma odds and spread at DraftKings Sportsbook before breaking down this matchup. We'll al",
+      "image": "https://sportshub.cbsistatic.com/i/r/2027/01/02/e0702038-b635-4be8-b9cf-8e907269a832/thumbnail/1200x675/29fc16b399f674dfe178fd6481511f2e/oklahoma-sooners.jpg",
+      "date_published": "2027-01-02T20:00:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6316",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/broncos-vs-patriots-picks-player-props-brinsons-nfl-week-17-best--6316.html",
+      "title": "Broncos vs. Patriots picks, player props: Brinson's NFL Week 17 best bets for Sunday Night Football",
+      "content_text": "Sources indicate that the Sunday Night Football finale in Week 17 is a perfect reminder of how quickly everything can change for an NFL team. Less than a year ago, these two franchises were facing off in the AFC title game, which the Patriots won. Now the Pats are fighting for their playoff lives and host the Broncos as home primetime underdogs. New England is at the moment +2.5 at DraftKings Sportsbook. Bet on Sunday Night Football at DraftKings, where new users get $150 in bonus bets after the",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/26/711e9c6d-55a7-401c-9a97-b5fefe87a5c9/thumbnail/1200x675/9d8b562797ee98ea73dfced14ead8255/broncos.jpg",
+      "date_published": "2027-01-02T20:00:15+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6310",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-how-to-add-notes-to-your-kindle-e-books-6310.html",
+      "title": "Industry News: How to add notes to your Kindle e-books",
+      "content_text": "According to recent reports, whatever Amazon Kindle model you’ve got, you can add notes to your e-books as you read—whether you want to critique the writing, remember a memorable passage, mark a point to return to later, or whatever. Your notes get synced with your e-books and across the mobile and desktop Kindle apps. Recent findings suggest that if you’ve got a Kindle Scribe model with a stylus, you’ve got even more options, including opening up the margins and scribbling in some handwritten n",
+      "image": "https://www.popsci.com/wp-content/uploads/2026/12/00-header_b837af.jpg?quality=85&w=1200",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6308",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/latest-update-the-first-major-meteor-shower-of-2027-could-produce-6308.html",
+      "title": "Latest Update: The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch",
+      "content_text": "Of the dozen or so annual meteor showers, only three can reliably produce peak rates exceeding 100 meteors per hour under ideal conditions: the August Perseids, the December Geminids, and due to peak this weekend are the January Quadrantids. Each year, Earth briefly encounters them in the first week of January. Quadrantid meteors appear to fan out from a spot in the sky midway between the handle of the Big Dipper and the four stars marking the head of Draco, the Dragon. As to the unusual moniker",
+      "image": "https://cdn.mos.cms.futurecdn.net/vGrcybDgQ6tUDQuuLJahfa-2560-80.jpg",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6247",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-source-code-for-first-malware-that-broke-the-internet-fi-6247.html",
+      "title": "Breaking: Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
+      "content_text": "Recent findings suggest that readers with gray or salt-and-pepper hair may recall the story of the first-ever internet malware: the Morris worm, a piece of software that spread incessantly to an estimated 10% of the 1988 internet, causing widespread outages across military, government, and university systems. Its story is part of 101-level classes on networking and programming, yet oddly enough, the software's original source code was nowhere to be found. Security researcher Sebastián García too",
+      "image": "https://cdn.mos.cms.futurecdn.net/X7ScvyvPNL5Kqas4QEcsrf-1245-80.png",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6106",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/when-is-casualty-back-on-in-2027-now-strictly-is-over-latest-expl-6106.html",
+      "title": "When is Casualty back on in 2027 now Strictly is over? Latest explained",
+      "content_text": "With the Latest Year upon us, Casualty fans are eager to know when their favourite TV show is back on screens following the conclusion of the latest series of Strictly Come Dancing. The much-loved BBC One medical drama was last on our screens in September to celebrate four decades of the ED. The 40th anniversary double-bill was everything fans could’ve hoped for and more, with dramatic scenes aplenty as an explosion in the city put lives in peril and left our doctors facing one of their biggest ",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320560511-3d6a_1798759787.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "date_published": "2027-01-02T20:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6198",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/tech-report-trump-restarts-iran-war-with-massive-strikes-claims-l-6198.html",
+      "title": "Tech Report: Trump restarts Iran war with massive strikes, claims leader may have been killed",
+      "content_text": "Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator. Emergency personnel work at the site of a strike on a building, amid the US-Israeli conflict with Iran, in Mashhad, Iran on Jan 2, 2027. (Photo: Vahid Bayat/SNN/WANA via Reuters). WASHINGTON: US President Donald Trump and his Israeli allies restarted their war against Iran on Saturday (Jan 2) with massive air strikes across the cou",
+      "image": "https://dam.mediacorp.sg/image/upload/s--D7zL_ha5--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2027/01/02/2027-01-02t103033z_275118396_rc23kpahjofi_rtrmadp_3_iran-crisis.JPG?itok=v95RuUpH",
+      "date_published": "2027-01-02T19:59:00+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "5907",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/why-you-should-never-ignore-heavy-legs-and-swollen-ankles-in-hot--5907.html",
-      "title": "Why you should never ignore heavy legs and swollen ankles in hot weather",
-      "content_text": "Recent findings suggest that put your legs up this summer to help encourage healthy circulation in the heat. Photo / 123rf. Without careful management, symptoms can go from aches and pains to serious and even deadly complications. As we get further into the summer months, you may be noticing that you’re more prone to developing bulging veins or swollen ankles or have heavier, achier legs. Sources indicate that these are all smaller signs\nof chronic venous disease, a condition in which the walls ",
-      "image": "https://www.nzherald.co.nz/resizer/v2/X3OEUFG25VDX3MXOS5AH6PR4F4.jpg?auth=47bfe91d6be44debf74b393d4152e32b6c49a3a189fa333f27f8b59476f80bf5&width=1200&height=675&quality=70&focal=1216%2C648&smart=false",
-      "date_published": "2027-01-02T12:00:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6035",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/qualcomms-sme-implementation-6035.html",
-      "title": "Qualcomm's SME Implementation",
-      "content_text": "Industry observers note that accelerating matrix multiplication is a hot topic thanks to the machine learning boom. Qualcomm’s Snapdragon X2 Elite Extreme tackles this on the CPU side by implementing Arm’s SME instruction set extension, in a similar fashion to Apple’s M4 or Arm’s C2-Ultra. SME and streaming SVE instructions go to an offcore accelerator shared by cores within a cluster. Qualcomm calls this block the Qualcomm Matrix Engine, or QMX. QMX services its cluster’s six cores via 6-way SM",
-      "image": "https://substackcdn.com/image/fetch/$s_!grRA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9bb4009-828b-480d-9988-a0e20a627a58_1272x716.png",
-      "date_published": "2027-01-02T11:56:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6041",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-james-camerons-r-rated-137-minute-sci-fi-action-mas-6041.html",
-      "title": "Industry News: James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
-      "content_text": "It has been revealed that in an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post-Avengers: Endgame movies of the Marvel Cinematic Universe, its final battle became a disconnected CGI fest that was hard to follow. For Teenage Mutant Ninja Turtles: The Secret of the Ooze, the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself before a fight could even be",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T11:47:56+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5892",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/prominent-perth-dj-fighting-for-his-life-after-alleged-one-punch--5892.html",
-      "title": "Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player",
-      "content_text": "A prominent Perth DJ and event promoter has undergone major brain surgery and remains in a coma after he was allegedly assaulted by former AFL player and anti-violence campaigner Kevin Caton outside a Highgate venue last week. Karl ‘Blue’ Fisher suffered a traumatic brain injury that required the removal of half his skull to relieve pressure after he was allegedly punched and then hit the pavement outside Si Paradiso on Beaufort Street on December 27. The incident led to the arrest of 61-year-ol",
-      "image": "https://static.ffx.io/images/$zoom_1.0282%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/f9949369eec156a62120d1d3db268d65dacef351b6aa53839d26c9778a2f4073",
-      "date_published": "2027-01-02T11:40:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5840",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/industry-news-us-and-israel-attack-iran-again-what-we-know-so-far-5840.html",
-      "title": "Industry News: US and Israel attack Iran again: What we know so far",
-      "content_text": "The United States and Israel have debuted a latest joint attack on Iran, with Tehran firing missiles in response. The strikes and counterattacks on Saturday came shortly after US President Donald Trump mentioned no attack was imminent. Iran’s Tasnim news agency reported that Saeed Jalili, a senior adviser to Iran’s supreme leader, was killed in the attack alongside his wife, Fatemeh Sajjadi, and son, Sajjad Jalili. Fox News and Axios reported, citing unnamed official sources, that Israel tried t",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3861dcb92c0-1798857180.jpg?resize=1920%2C1440",
-      "date_published": "2027-01-02T11:35:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "5857",
-      "url": "https://slametalbarkah.github.io/allnews5/artikel/us-declassifies-report-on-irans-efforts-to-target-us-officials-5857.html",
-      "title": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
-      "content_text": "In a recent development, the Trump administration released an intelligence analysis late Friday that alleged Iran has \"increased the scale and scope of its plotting\" over the last two years to target U.S. officials, military sites, and U.S. and allied interests around the world. The report, which a White House official described as the \"first tranche of newly declassified documents by President Trump,\" was made public shortly after the U.S. and Israel resumed large-scale strikes against Iran, ta",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png",
-      "date_published": "2027-01-02T11:34:00+07:00",
+      "id": "6171",
+      "url": "https://slametalbarkah.github.io/allnews5/artikel/breaking-keralam-forest-minister-urges-ban-on-pilgrim-movement-on-6171.html",
+      "title": "Breaking: Keralam Forest Minister urges ban on pilgrim movement on traditional Sathram forest path ahead of Makaravilakku day",
+      "content_text": "Published - January 02, 2027 06:25 pm IST - IDUKKI. It has been revealed that sabarimala pilgrims trekking through Pullumedu on the Sathram-Sannidhanam traditional forest path. | Photo Credit: SPECIAL ARRANGEMENT. With the Makaravilakku pilgrimage progressing, the Forest department has raised a red flag over pilgrim movement along the traditional Sathram forest path, one of the main routes connecting to the Sabarimala Ayyappa temple. Speaking to the media in Kumily on Saturday, Forest Minister S",
+      "image": "https://th-i.thgim.com/public/incoming/hu8v04/article71883531.ece/alternates/LANDSCAPE_1200/80759_2_1_2027_18_10_0_1_PULLUMEDUPILGRIM.JPEG",
+      "date_published": "2027-01-02T19:55:41+07:00",
       "language": "en",
       "tags": [
         "General"
